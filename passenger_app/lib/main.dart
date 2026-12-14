@@ -2,25 +2,21 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
 import 'app/app.dart';
-import 'core/config/app_config.dart';
-import 'core/network/api_client.dart';
-import 'core/storage/auth_storage.dart';
-import 'features/auth/auth_controller.dart';
+import 'app/app_state.dart';
+import 'core/storage/preferences_store.dart';
+import 'prototype/repositories/demo_repository.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  final baseUrl = await AppConfig.loadBaseUrl();
-  final storage = AuthStorage();
-  final api = ApiClient(baseUrl: baseUrl, storage: storage);
-  final auth = AuthController(api: api, storage: storage);
-  await auth.restore();
+  final prefs = await PreferencesStore.load();
+  final appState = AppState(prefs);
+  const repo = DemoRepository();
 
   runApp(
     MultiProvider(
       providers: [
-        Provider<ApiClient>.value(value: api),
-        Provider<AuthStorage>.value(value: storage),
-        ChangeNotifierProvider<AuthController>.value(value: auth),
+        ChangeNotifierProvider<AppState>.value(value: appState),
+        Provider<DemoRepository>.value(value: repo),
       ],
       child: const SmartMsrtcApp(),
     ),

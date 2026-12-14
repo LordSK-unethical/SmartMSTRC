@@ -1,179 +1,171 @@
 import 'package:flutter/material.dart';
-import 'package:provider/provider.dart';
 
-import '../../app/theme/app_theme.dart';
-import '../../core/errors/api_exception.dart';
-import '../../core/network/api_client.dart';
-import '../../shared/models/models.dart';
+import '../../core/design_system/app_tokens.dart';
+import '../../prototype/data/demo_data.dart';
 import '../../shared/widgets/common_widgets.dart';
-import '../auth/auth_controller.dart';
-import '../auth/login_screen.dart';
+import '../../shared/widgets/motion.dart';
 
-/// Passenger's ticket records (GET /tickets/mine).
-/// Tickets are records priced from observed fares; payment is not integrated
-/// and the UI says so wherever a ticket is shown.
-class TicketsScreen extends StatefulWidget {
+class TicketsScreen extends StatelessWidget {
   const TicketsScreen({super.key, this.embedded = false});
-
-  /// True when hosted as a shell tab (shell provides the AppBar).
   final bool embedded;
 
   @override
-  State<TicketsScreen> createState() => _TicketsScreenState();
-}
-
-class _TicketsScreenState extends State<TicketsScreen> {
-  Future<List<Ticket>>? _future;
-
-  @override
-  void initState() {
-    super.initState();
-    if (context.read<AuthController>().isAuthenticated) {
-      _future = _load();
-    }
-  }
-
-  Future<List<Ticket>> _load() async {
-    final api = context.read<ApiClient>();
-    final data = await api.get('/tickets/mine',
-        query: {'limit': '50'}, authenticated: true);
-    return [for (final t in asList(data)) Ticket.fromJson(asMap(t))];
-  }
-
-  Future<void> _cancel(Ticket ticket) async {
-    final api = context.read<ApiClient>();
-    try {
-      await api.patch('/tickets/${ticket.ticketId}/cancel',
-          body: const {}, authenticated: true);
-      if (!mounted) return;
-      setState(() => _future = _load());
-    } on ApiException catch (e) {
-      if (!mounted) return;
-      ScaffoldMessenger.of(context)
-          .showSnackBar(SnackBar(content: Text(e.userMessage)));
-    }
-  }
-
-  void _showDetail(Ticket ticket) {
-    showDialog<void>(
-      context: context,
-      builder: (context) => AlertDialog(
-        title: Text('Ticket ${ticket.ticketId}'),
-        content: Column(
-          mainAxisSize: MainAxisSize.min,
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Text('Route: ${ticket.routeId}'),
-            Text('Status: ${ticket.status}'),
-            Text('Passengers: ${ticket.adultCount}'),
-            Text(
-                'Fare basis: ${ticket.totalFare == null ? 'Not recorded' : '₹${ticket.totalFare} ${ticket.currency ?? ''}'}'),
-            const SizedBox(height: 8),
-            Chip(
-              avatar: const Icon(Icons.info_outline, size: 16),
-              label:
-                  Text('Payment: ${ticket.paymentStatus} (no payment taken)'),
-            ),
-            if (ticket.issuedAt != null) Text('Issued: ${ticket.issuedAt}'),
-          ],
-        ),
-        actions: [
-          if (ticket.status == 'issued')
-            TextButton(
-              onPressed: () async {
-                Navigator.of(context).pop();
-                await _cancel(ticket);
-              },
-              child: const Text('Cancel ticket'),
-            ),
-          TextButton(
-            onPressed: () => Navigator.of(context).pop(),
-            child: const Text('Close'),
+  Widget build(BuildContext context) {
+    final body = DefaultTabController(
+      length: 2,
+      child: Column(
+        children: [
+          const Padding(
+            padding: EdgeInsets.fromLTRB(AppSpacing.md, AppSpacing.sm, AppSpacing.md, 0),
+            child: StatusBanner(message: 'Demo ticket records for UI review only. Not valid for travel. No real booking or payment.', icon: Icons.info_outline),
+          ),
+          const TabBar(tabs: [Tab(text: 'Upcoming'), Tab(text: 'Past')]),
+          Expanded(
+            child: TabBarView(children: [
+              _TicketList(tickets: DemoData.tickets.where((t) => t.status.toLowerCase().contains('upcoming')).toList(), emptyTitle: 'No upcoming tickets', emptyMsg: 'When ticketing is available, your upcoming trips will appear here.'),
+              _TicketList(tickets: DemoData.tickets.where((t) => !t.status.toLowerCase().contains('upcoming')).toList(), emptyTitle: 'No past tickets', emptyMsg: 'Completed trips will appear here once ticketing is available.'),
+            ]),
           ),
         ],
       ),
     );
+    if (embedded) return body;
+    return Scaffold(appBar: AppBar(title: const Text('My Tickets')), body: AppPage(child: body));
   }
+}
+
+class _TicketList extends StatelessWidget {
+  const _TicketList({required this.tickets, required this.emptyTitle, required this.emptyMsg});
+  final List<DemoTicket> tickets;
+  final String emptyTitle;
+  final String emptyMsg;
+  @override
+  Widget build(BuildContext context) {
+    if (tickets.isEmpty) {
+      return Reveal(child: EmptyView(icon: Icons.confirmation_number_outlined, title: emptyTitle, message: emptyMsg));
+    }
+    return ListView.separated(
+      padding: const EdgeInsets.all(AppSpacing.page),
+      itemCount: tickets.length,
+      separatorBuilder: (_, __) => const SizedBox(height: AppSpacing.sm),
+      itemBuilder: (context, i) => StaggeredReveal(index: i, child: _TicketCard(ticket: tickets[i])),
+    );
+  }
+}
+
+class _TicketCard extends StatelessWidget {
+  const _TicketCard({required this.ticket});
+  final DemoTicket ticket;
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    final upcoming = ticket.status.toLowerCase().contains('upcoming');
+    return Card(
+      child: InkWell(
+        borderRadius: BorderRadius.circular(AppRadii.card),
+        onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => TicketDetailScreen(ticket: ticket))),
+        child: Padding(
+          padding: const EdgeInsets.all(AppSpacing.page),
+          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Row(children: [
+              Icon(Icons.confirmation_number_outlined, color: scheme.primary),
+              const SizedBox(width: AppSpacing.xs),
+              Expanded(child: Text(ticket.id, style: Theme.of(context).textTheme.titleSmall)),
+              const DemoBadge(),
+            ]),
+            const SizedBox(height: AppSpacing.sm),
+            Text(ticket.route, style: Theme.of(context).textTheme.titleMedium),
+            const SizedBox(height: 4),
+            Text('${ticket.dateLabel} • ${ticket.seats}', style: Theme.of(context).textTheme.bodySmall?.copyWith(color: scheme.onSurfaceVariant)),
+            const SizedBox(height: AppSpacing.sm),
+            Row(children: [
+              Container(
+                padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+                decoration: BoxDecoration(color: (upcoming ? scheme.secondary : scheme.outline).withOpacity(0.12), borderRadius: BorderRadius.circular(AppRadii.pill)),
+                child: Text(ticket.status, style: TextStyle(fontSize: 12, fontWeight: FontWeight.w600, color: upcoming ? scheme.secondary : scheme.onSurfaceVariant)),
+              ),
+              const Spacer(),
+              Text('View details', style: TextStyle(color: scheme.primary, fontWeight: FontWeight.w600)),
+              Icon(Icons.chevron_right, color: scheme.primary, size: 18),
+            ]),
+          ]),
+        ),
+      ),
+    );
+  }
+}
+
+class TicketDetailScreen extends StatelessWidget {
+  const TicketDetailScreen({super.key, required this.ticket});
+  final DemoTicket ticket;
 
   @override
   Widget build(BuildContext context) {
-    final signedIn = context.watch<AuthController>().isAuthenticated;
-    final Widget body = !signedIn
-        ? Center(
-            child: Padding(
-              padding: const EdgeInsets.all(AppTheme.space4),
-              child: Column(
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  const Text('Sign in to view your ticket records.',
-                      textAlign: TextAlign.center),
-                  const SizedBox(height: 12),
-                  FilledButton(
-                    onPressed: () async {
-                      final auth = context.read<AuthController>();
-                      await Navigator.of(context).push(
-                        MaterialPageRoute(builder: (_) => const LoginScreen()),
-                      );
-                      if (auth.isAuthenticated) {
-                        setState(() => _future = _load());
-                      }
-                    },
-                    child: const Text('Sign in'),
-                  ),
-                ],
+    final scheme = Theme.of(context).colorScheme;
+    return Scaffold(
+      appBar: AppBar(title: const Text('Ticket details')),
+      body: AppPage(
+        child: ListView(
+          padding: const EdgeInsets.all(AppSpacing.page),
+          children: [
+            const StatusBanner(message: 'Demonstration ticket only. Not valid for boarding or payment.', icon: Icons.warning_amber_rounded),
+            const SizedBox(height: AppSpacing.md),
+            Card(
+              child: Padding(
+                padding: const EdgeInsets.all(AppSpacing.page),
+                child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  Row(children: [Expanded(child: Text(ticket.route, style: Theme.of(context).textTheme.titleLarge)), const DemoBadge(label: 'DEMO TICKET')]),
+                  const SizedBox(height: AppSpacing.md),
+                  _row(context, 'Ticket ID', ticket.id),
+                  _row(context, 'Passenger', ticket.passenger),
+                  _row(context, 'Date', ticket.dateLabel),
+                  _row(context, 'Seats', ticket.seats),
+                  _row(context, 'Status', ticket.status),
+                  _row(context, 'Fare', 'Not available'),
+                  const Divider(),
+                  _row(context, 'Payment', 'Not connected'),
+                ]),
               ),
             ),
-          )
-        : FutureBuilder<List<Ticket>>(
-            future: _future ??= _load(),
-            builder: (context, snapshot) {
-              if (snapshot.connectionState == ConnectionState.waiting) {
-                return const LoadingView(message: 'Loading tickets…');
-              }
-              if (snapshot.hasError) {
-                final e = snapshot.error;
-                return ErrorView(
-                  message: e is ApiException
-                      ? e.userMessage
-                      : 'Could not load tickets.',
-                  onRetry: () => setState(() => _future = _load()),
-                );
-              }
-              final tickets = snapshot.data ?? const [];
-              if (tickets.isEmpty) {
-                return const EmptyView(
-                  icon: Icons.confirmation_number_outlined,
-                  title: 'No tickets yet',
-                  message:
-                      'Issue a ticket from an observed fare on a route page.',
-                );
-              }
-              return ListView(
-                padding: const EdgeInsets.symmetric(vertical: AppTheme.space3),
-                children: [
-                  for (final ticket in tickets)
-                    Card(
-                      child: ListTile(
-                        leading: const Icon(Icons.confirmation_number_outlined,
-                            color: AppTheme.primary),
-                        title: Text(ticket.routeId),
-                        subtitle: Text(
-                          '${ticket.status} • ${ticket.adultCount} adult(s) • '
-                          '${ticket.totalFare == null ? 'Fare not recorded' : '₹${ticket.totalFare}'} • '
-                          'payment: ${ticket.paymentStatus}',
-                        ),
-                        trailing: const Icon(Icons.chevron_right),
-                        onTap: () => _showDetail(ticket),
-                      ),
+            const SizedBox(height: AppSpacing.md),
+            Card(
+              child: Padding(
+                padding: const EdgeInsets.all(AppSpacing.lg),
+                child: Column(children: [
+                  Container(
+                    width: 160,
+                    height: 160,
+                    decoration: BoxDecoration(
+                      color: scheme.surfaceContainerHighest,
+                      borderRadius: BorderRadius.circular(AppRadii.md),
+                      border: Border.all(color: scheme.outline),
                     ),
-                ],
-              );
-            },
-          );
-    if (widget.embedded) return body;
-    return Scaffold(
-      appBar: AppBar(title: const Text('My tickets')),
-      body: body,
+                    child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
+                      Icon(Icons.qr_code_2, size: 72, color: scheme.outline),
+                      const SizedBox(height: 8),
+                      Text('Demo QR placeholder', style: TextStyle(color: scheme.onSurfaceVariant, fontSize: 12)),
+                    ]),
+                  ),
+                  const SizedBox(height: AppSpacing.sm),
+                  const Text('Not a valid ticket QR. For visual layout only.', textAlign: TextAlign.center, style: TextStyle(fontSize: 12)),
+                ]),
+              ),
+            ),
+            const SizedBox(height: AppSpacing.md),
+            Text(ticket.note, style: Theme.of(context).textTheme.bodySmall?.copyWith(color: scheme.onSurfaceVariant)),
+          ],
+        ),
+      ),
+    );
+  }
+
+  Widget _row(BuildContext context, String l, String v) {
+    return Padding(
+      padding: const EdgeInsets.symmetric(vertical: 6),
+      child: Row(children: [
+        SizedBox(width: 110, child: Text(l, style: TextStyle(color: Theme.of(context).colorScheme.onSurfaceVariant))),
+        Expanded(child: Text(v, style: const TextStyle(fontWeight: FontWeight.w500))),
+      ]),
     );
   }
 }

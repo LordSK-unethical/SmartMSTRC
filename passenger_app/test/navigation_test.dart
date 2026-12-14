@@ -1,85 +1,47 @@
-import 'dart:convert';
-
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:http/http.dart' as http;
-import 'package:http/testing.dart';
-import 'package:passenger_app/app/app.dart';
-import 'package:passenger_app/core/network/api_client.dart';
-import 'package:passenger_app/core/storage/auth_storage.dart';
-import 'package:passenger_app/features/auth/auth_controller.dart';
 import 'package:provider/provider.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
-Widget _testApp() {
-  final api = ApiClient(
-    baseUrl: 'http://test.invalid/api/v1',
-    httpClient: MockClient((request) async {
-      final path = request.url.path;
-      dynamic data = <dynamic>[];
-      if (path.endsWith('/health')) {
-        data = {
-          'status': 'healthy',
-          'application': 'Smart MSRTC',
-          'environment': 'local'
-        };
-      }
-      return http.Response(
-        jsonEncode(
-            {'success': true, 'message': 'ok', 'data': data, 'meta': null}),
-        200,
-        headers: {'content-type': 'application/json'},
-      );
-    }),
-  );
-  final storage = AuthStorage();
-  final auth = AuthController(api: api, storage: storage);
+import 'package:passenger_app/app/app_state.dart';
+import 'package:passenger_app/core/storage/preferences_store.dart';
+import 'package:passenger_app/features/shell/main_shell.dart';
+import 'package:passenger_app/prototype/repositories/demo_repository.dart';
+
+Future<Widget> _shell() async {
+  SharedPreferences.setMockInitialValues({'smrt.onboarded': true});
+  final prefs = await PreferencesStore.load();
+  final state = AppState(prefs);
   return MultiProvider(
     providers: [
-      Provider<ApiClient>.value(value: api),
-      ChangeNotifierProvider<AuthController>.value(value: auth),
+      ChangeNotifierProvider<AppState>.value(value: state),
+      Provider<DemoRepository>.value(value: const DemoRepository()),
     ],
-    child: const SmartMsrtcApp(),
+    child: MaterialApp(theme: ThemeData(useMaterial3: true), home: const MainShell()),
   );
 }
 
 void main() {
-  testWidgets('shell shows five destinations and switches tabs',
-      (tester) async {
-    await tester.pumpWidget(_testApp());
+  testWidgets('Bottom nav switches 5 tabs', (tester) async {
+    await tester.pumpWidget(await _shell());
     await tester.pumpAndSettle();
 
-    // Home is the landing tab with the journey planner entry point.
-    expect(find.text('Smart MSRTC'), findsWidgets);
-    expect(find.widgetWithText(NavigationBar, 'Home'), findsOneWidget);
-    expect(find.widgetWithText(NavigationBar, 'Explore'), findsOneWidget);
-    expect(find.widgetWithText(NavigationBar, 'My Tickets'), findsOneWidget);
-    expect(find.widgetWithText(NavigationBar, 'Notifications'), findsOneWidget);
-    expect(find.widgetWithText(NavigationBar, 'Profile'), findsOneWidget);
-
-    // Explore tab: route search is present.
+    expect(find.text('Plan your journey'), findsOneWidget);
     await tester.tap(find.text('Explore'));
     await tester.pumpAndSettle();
-    expect(find.text('Search routes (name or place)'), findsOneWidget);
+    expect(find.text('Explore Maharashtra'), findsOneWidget);
 
-    // My Tickets as guest: honest sign-in prompt, no fake tickets.
-    await tester.tap(find.text('My Tickets'));
+    await tester.tap(find.text('Tickets'));
     await tester.pumpAndSettle();
-    expect(find.text('Sign in to view your ticket records.'), findsOneWidget);
+    expect(find.text('Upcoming'), findsOneWidget);
+    expect(find.text('Past'), findsOneWidget);
 
-    // Notifications: genuine empty state.
-    await tester.tap(find.byIcon(Icons.notifications_outlined).first);
+    await tester.tap(find.text('Alerts'));
     await tester.pumpAndSettle();
-    expect(find.text('No notifications'), findsOneWidget);
+    expect(find.textContaining('unread'), findsOneWidget);
 
-    // Profile as guest: signed-out state + backend connection controls.
     await tester.tap(find.text('Profile'));
     await tester.pumpAndSettle();
-    expect(find.text('You are signed out.'), findsOneWidget);
-    expect(find.text('Backend connection'), findsOneWidget);
-
-    // Back to Home restores planner.
-    await tester.tap(find.text('Home'));
-    await tester.pumpAndSettle();
-    expect(find.text('Search journeys'), findsWidgets);
+    expect(find.text('Guest traveller'), findsOneWidget);
   });
 }

@@ -1,46 +1,80 @@
 import 'package:flutter/material.dart';
-
-/// Shared loading / error / empty states and small atoms used across features.
+import '../../core/design_system/app_tokens.dart';
 
 class LoadingView extends StatelessWidget {
   const LoadingView({super.key, this.message = 'Loading…'});
   final String message;
-
   @override
   Widget build(BuildContext context) => Center(
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          children: [
-            const CircularProgressIndicator(),
-            const SizedBox(height: 16),
-            Text(message, style: Theme.of(context).textTheme.bodyMedium),
-          ],
+        child: Padding(
+          padding: const EdgeInsets.all(AppSpacing.xl),
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              const CircularProgressIndicator(),
+              const SizedBox(height: AppSpacing.md),
+              Text(message, style: Theme.of(context).textTheme.bodyMedium),
+            ],
+          ),
         ),
       );
 }
 
+class SkeletonCard extends StatelessWidget {
+  const SkeletonCard({super.key, this.height = 84});
+  final double height;
+  @override
+  Widget build(BuildContext context) {
+    final color = Theme.of(context).colorScheme.surfaceContainerHighest;
+    return Container(
+      height: height,
+      decoration: BoxDecoration(
+        color: color,
+        borderRadius: BorderRadius.circular(AppRadii.card),
+      ),
+    );
+  }
+}
+
+class SkeletonList extends StatelessWidget {
+  const SkeletonList({super.key, this.count = 4});
+  final int count;
+  @override
+  Widget build(BuildContext context) => ListView.separated(
+        padding: const EdgeInsets.all(AppSpacing.md),
+        physics: const NeverScrollableScrollPhysics(),
+        shrinkWrap: true,
+        itemCount: count,
+        separatorBuilder: (_, __) => const SizedBox(height: AppSpacing.sm),
+        itemBuilder: (_, __) => const SkeletonCard(),
+      );
+}
+
 class ErrorView extends StatelessWidget {
-  const ErrorView({super.key, required this.message, this.onRetry});
+  const ErrorView({super.key, required this.message, this.onRetry, this.title});
   final String message;
   final VoidCallback? onRetry;
-
+  final String? title;
   @override
   Widget build(BuildContext context) => Center(
         child: Padding(
-          padding: const EdgeInsets.all(24),
+          padding: const EdgeInsets.all(AppSpacing.xl),
           child: Column(
             mainAxisSize: MainAxisSize.min,
             children: [
-              Icon(Icons.cloud_off_outlined,
-                  size: 48, color: Theme.of(context).colorScheme.error),
-              const SizedBox(height: 12),
-              Text(
-                message,
-                textAlign: TextAlign.center,
-                style: Theme.of(context).textTheme.bodyLarge,
-              ),
+              Icon(Icons.error_outline,
+                  size: 52, color: Theme.of(context).colorScheme.error),
+              const SizedBox(height: AppSpacing.sm),
+              Text(title ?? 'Something went wrong',
+                  textAlign: TextAlign.center,
+                  style: Theme.of(context).textTheme.titleMedium),
+              const SizedBox(height: AppSpacing.xs),
+              Text(message,
+                  textAlign: TextAlign.center,
+                  style: Theme.of(context).textTheme.bodyMedium
+                      ?.copyWith(color: Theme.of(context).colorScheme.onSurfaceVariant)),
               if (onRetry != null) ...[
-                const SizedBox(height: 16),
+                const SizedBox(height: AppSpacing.md),
                 FilledButton.icon(
                   onPressed: onRetry,
                   icon: const Icon(Icons.refresh),
@@ -54,87 +88,151 @@ class ErrorView extends StatelessWidget {
 }
 
 class EmptyView extends StatelessWidget {
-  const EmptyView(
-      {super.key, required this.title, required this.message, this.icon});
+  const EmptyView({
+    super.key,
+    required this.title,
+    required this.message,
+    this.icon,
+    this.actionLabel,
+    this.onAction,
+  });
   final String title;
   final String message;
   final IconData? icon;
+  final String? actionLabel;
+  final VoidCallback? onAction;
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    return Center(
+      child: Padding(
+        padding: const EdgeInsets.all(AppSpacing.xl),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Icon(icon ?? Icons.inbox_outlined, size: 52, color: scheme.outline),
+            const SizedBox(height: AppSpacing.sm),
+            Text(title,
+                textAlign: TextAlign.center,
+                style: Theme.of(context).textTheme.titleMedium),
+            const SizedBox(height: AppSpacing.xs),
+            Text(message,
+                textAlign: TextAlign.center,
+                style: Theme.of(context)
+                    .textTheme
+                    .bodyMedium
+                    ?.copyWith(color: scheme.onSurfaceVariant)),
+            if (actionLabel != null && onAction != null) ...[
+              const SizedBox(height: AppSpacing.md),
+              FilledButton(onPressed: onAction, child: Text(actionLabel!)),
+            ],
+          ],
+        ),
+      ),
+    );
+  }
+}
 
+class StatusBanner extends StatelessWidget {
+  const StatusBanner({
+    super.key,
+    required this.message,
+    this.icon = Icons.info_outline,
+    this.color,
+    this.actionLabel,
+    this.onAction,
+  });
+  final String message;
+  final IconData icon;
+  final Color? color;
+  final String? actionLabel;
+  final VoidCallback? onAction;
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    final bg = (color ?? scheme.primary).withOpacity( 0.08);
+    final fg = color ?? scheme.primary;
+    return Container(
+      padding: const EdgeInsets.all(AppSpacing.sm),
+      decoration: BoxDecoration(
+        color: bg,
+        borderRadius: BorderRadius.circular(AppRadii.md),
+        border: Border.all(color: fg.withOpacity( 0.25)),
+      ),
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Icon(icon, color: fg, size: 20),
+          const SizedBox(width: AppSpacing.xs),
+          Expanded(child: Text(message, style: TextStyle(color: scheme.onSurface, fontSize: 13))),
+          if (actionLabel != null && onAction != null)
+            TextButton(onPressed: onAction, child: Text(actionLabel!)),
+        ],
+      ),
+    );
+  }
+}
+
+class DemoBadge extends StatelessWidget {
+  const DemoBadge({super.key, this.label = 'DEMO'});
+  final String label;
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    return Container(
+      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
+      decoration: BoxDecoration(
+        color: scheme.tertiary.withOpacity( 0.16),
+        borderRadius: BorderRadius.circular(AppRadii.pill),
+        border: Border.all(color: scheme.tertiary.withOpacity( 0.4)),
+      ),
+      child: Text(label,
+          style: TextStyle(
+              fontSize: 10,
+              fontWeight: FontWeight.w700,
+              color: scheme.tertiary,
+              letterSpacing: 0.4)),
+    );
+  }
+}
+
+class SectionHeader extends StatelessWidget {
+  const SectionHeader({super.key, required this.title, this.action, this.onAction});
+  final String title;
+  final String? action;
+  final VoidCallback? onAction;
+  @override
+  Widget build(BuildContext context) => Row(
+        children: [
+          Expanded(
+            child: Text(title, style: Theme.of(context).textTheme.titleMedium),
+          ),
+          if (action != null)
+            TextButton(onPressed: onAction, child: Text(action!)),
+        ],
+      );
+}
+
+class AppPage extends StatelessWidget {
+  const AppPage({super.key, required this.child, this.padding});
+  final Widget child;
+  final EdgeInsets? padding;
   @override
   Widget build(BuildContext context) => Center(
-        child: Padding(
-          padding: const EdgeInsets.all(24),
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              Icon(icon ?? Icons.inbox_outlined, size: 48, color: Colors.grey),
-              const SizedBox(height: 12),
-              Text(title,
-                  textAlign: TextAlign.center,
-                  style: Theme.of(context).textTheme.titleMedium),
-              const SizedBox(height: 6),
-              Text(message,
-                  textAlign: TextAlign.center,
-                  style: Theme.of(context).textTheme.bodyMedium),
-            ],
-          ),
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(maxWidth: AppBreakpoints.contentMaxWidth),
+          child: padding == null
+              ? child
+              : Padding(padding: padding!, child: child),
         ),
       );
 }
 
-/// Honest "data not recorded" marker — never a placeholder that looks real.
 class UnknownValue extends StatelessWidget {
-  const UnknownValue({super.key, this.label = 'Not recorded'});
-
+  const UnknownValue({super.key, this.label = 'Not available'});
   final String label;
-
   @override
-  Widget build(BuildContext context) => Text(
-        label,
-        style: TextStyle(
-          color: Theme.of(context).colorScheme.outline,
-          fontStyle: FontStyle.italic,
-        ),
-      );
-}
-
-class DataSourceChip extends StatelessWidget {
-  const DataSourceChip({super.key, required this.source});
-
-  final String? source;
-
-  @override
-  Widget build(BuildContext context) {
-    final label = switch (source) {
-      'database' => 'Dataset',
-      'mock' => 'Mock data (dev)',
-      _ => 'Source: ${source ?? 'unknown'}',
-    };
-    return Chip(
-      avatar: const Icon(Icons.storage_outlined, size: 16),
-      label: Text(label),
-      visualDensity: VisualDensity.compact,
-    );
-  }
-}
-
-class CoordinateStatusChip extends StatelessWidget {
-  const CoordinateStatusChip({super.key, required this.status});
-
-  final String? status;
-
-  @override
-  Widget build(BuildContext context) {
-    final (icon, label) = switch (status) {
-      'verified' => (Icons.verified_outlined, 'Location verified (OSM)'),
-      'provisional' => (Icons.help_outline, 'Location provisional'),
-      'quarantined' => (Icons.block, 'Location quarantined'),
-      _ => (Icons.location_off_outlined, 'Location not recorded'),
-    };
-    return Chip(
-      avatar: Icon(icon, size: 16),
-      label: Text(label),
-      visualDensity: VisualDensity.compact,
-    );
-  }
+  Widget build(BuildContext context) => Text(label,
+      style: TextStyle(
+          color: Theme.of(context).colorScheme.outline, fontStyle: FontStyle.italic));
 }

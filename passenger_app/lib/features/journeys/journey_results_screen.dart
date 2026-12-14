@@ -1,166 +1,136 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
-import '../../app/theme/app_theme.dart';
-import '../../core/errors/api_exception.dart';
-import '../../core/network/api_client.dart';
-import '../../shared/models/models.dart';
+import '../../core/design_system/app_tokens.dart';
+import '../../prototype/repositories/demo_repository.dart';
 import '../../shared/widgets/common_widgets.dart';
+import '../../shared/widgets/motion.dart';
+import '../../core/design_system/app_motion.dart';
+import 'journey_detail_screen.dart';
 
-/// Journey results backed by GET /journeys (backend-authoritative planning).
 class JourneyResultsScreen extends StatefulWidget {
-  const JourneyResultsScreen({
-    super.key,
-    required this.from,
-    required this.to,
-    this.maxLegs = 2,
-  });
-
+  const JourneyResultsScreen({super.key, required this.from, required this.to});
   final String from;
   final String to;
-  final int maxLegs;
 
   @override
   State<JourneyResultsScreen> createState() => _JourneyResultsScreenState();
 }
 
 class _JourneyResultsScreenState extends State<JourneyResultsScreen> {
-  late Future<_Results> _future;
+  bool _loading = true;
+  String _filter = 'all'; // all | direct | transfer
+  List<DemoJourneyPlan> _plans = const [];
 
   @override
   void initState() {
     super.initState();
-    _future = _load();
+    _load();
   }
 
-  Future<_Results> _load() async {
-    final api = context.read<ApiClient>();
-    final data = asMap(await api.get('/journeys', query: {
-      'from': widget.from,
-      'to': widget.to,
-      'legs': '${widget.maxLegs}',
-      'limit': '20',
-    }));
-    return _Results(
-      plans: [
-        for (final p in asList(data['results'])) JourneyPlan.fromJson(asMap(p))
-      ],
-      note: data['note'] as String?,
-    );
+  Future<void> _load() async {
+    setState(() => _loading = true);
+    final repo = context.read<DemoRepository>();
+    await Future<void>.delayed(const Duration(milliseconds: 500));
+    final plans = repo.planJourney(widget.from, widget.to, maxLegs: 2);
+    if (!mounted) return;
+    setState(() {
+      _plans = plans;
+      _loading = false;
+    });
   }
 
   @override
   Widget build(BuildContext context) {
+    final filtered = _plans.where((p) {
+      if (_filter == 'direct') return p.isDirect;
+      if (_filter == 'transfer') return !p.isDirect;
+      return true;
+    }).toList();
+
     return Scaffold(
-      appBar: AppBar(title: Text('${widget.from} → ${widget.to}')),
-      body: FutureBuilder<_Results>(
-        future: _future,
-        builder: (context, snapshot) {
-          if (snapshot.connectionState == ConnectionState.waiting) {
-            return const LoadingView(message: 'Finding journeys…');
-          }
-          if (snapshot.hasError) {
-            final error = snapshot.error;
-            final message = error is ApiException
-                ? error.userMessage
-                : 'Could not load journeys. Please try again.';
-            return ErrorView(
-              message: message,
-              onRetry: () => setState(() => _future = _load()),
-            );
-          }
-          final results = snapshot.data!;
-          if (results.plans.isEmpty) {
-            return EmptyView(
-              icon: Icons.route_outlined,
-              title: 'No journey found',
-              message: results.note ??
-                  'No direct or one-transfer journey exists in the available dataset for this pair.',
-            );
-          }
-          return ListView(
-            padding: const EdgeInsets.symmetric(vertical: AppTheme.space3),
-            children: [
-              Padding(
-                padding:
-                    const EdgeInsets.symmetric(horizontal: AppTheme.space4),
-                child: Text(
-                  '${results.plans.length} journey option(s) • '
-                  '${widget.maxLegs == 2 ? 'direct first, then one-transfer' : 'direct only'}',
-                ),
-              ),
-              const SizedBox(height: AppTheme.space2),
-              for (final plan in results.plans) JourneyPlanCard(plan: plan),
-            ],
-          );
-        },
-      ),
-    );
-  }
-}
-
-class _Results {
-  const _Results({required this.plans, this.note});
-  final List<JourneyPlan> plans;
-  final String? note;
-}
-
-/// Renders one plan (1 or 2 legs). Pure presentation — planning logic stays
-/// on the backend.
-class JourneyPlanCard extends StatelessWidget {
-  const JourneyPlanCard({super.key, required this.plan});
-
-  final JourneyPlan plan;
-
-  @override
-  Widget build(BuildContext context) {
-    return Card(
-      child: Padding(
-        padding: const EdgeInsets.all(AppTheme.space4),
+      appBar: AppBar(title: const Text('Journey options')),
+      body: AppPage(
         child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Row(
-              children: [
-                Icon(
-                  plan.legCount == 1 ? Icons.directions_bus : Icons.swap_horiz,
-                  color: AppTheme.primary,
-                ),
-                const SizedBox(width: 8),
-                Expanded(
-                  child: Text(
-                    plan.legCount == 1 ? 'Direct journey' : 'One transfer',
-                    style: Theme.of(context).textTheme.titleMedium,
+            Padding(
+              padding: const EdgeInsets.fromLTRB(AppSpacing.md, AppSpacing.sm, AppSpacing.md, 0),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text('${widget.from} → ${widget.to}',
+                      style: Theme.of(context).textTheme.titleMedium),
+                  const SizedBox(height: AppSpacing.xs),
+                  const StatusBanner(
+                    message: 'Demo results from local sample routes. No official schedules, fares, or seat availability.',
+                    icon: Icons.info_outline,
                   ),
-                ),
-                if (plan.legCount > 1)
-                  Chip(
-                    label: Text(
-                        'Change at ${plan.legs.first.destinationStop.stopName ?? plan.transferStopId ?? ''}'),
-                    visualDensity: VisualDensity.compact,
-                  ),
-              ],
-            ),
-            const SizedBox(height: AppTheme.space3),
-            for (var i = 0; i < plan.legs.length; i++) ...[
-              if (i > 0)
-                const Padding(
-                  padding: EdgeInsets.symmetric(vertical: 4),
-                  child: Row(
+                  const SizedBox(height: AppSpacing.sm),
+                  Wrap(
+                    spacing: AppSpacing.xs,
                     children: [
-                      Icon(Icons.compare_arrows, size: 18),
-                      SizedBox(width: 8),
-                      Text('Transfer here'),
+                      ChoiceChip(
+                        label: const Text('All'),
+                        selected: _filter == 'all',
+                        onSelected: (_) => setState(() => _filter = 'all'),
+                      ),
+                      ChoiceChip(
+                        label: const Text('Direct'),
+                        selected: _filter == 'direct',
+                        onSelected: (_) => setState(() => _filter = 'direct'),
+                      ),
+                      ChoiceChip(
+                        label: const Text('1 transfer'),
+                        selected: _filter == 'transfer',
+                        onSelected: (_) => setState(() => _filter = 'transfer'),
+                      ),
                     ],
                   ),
-                ),
-              _LegView(leg: plan.legs[i]),
-            ],
-            const SizedBox(height: AppTheme.space2),
-            const Text(
-              'Route-based suggestion from observed services. Departure times '
-              'are not guaranteed — check the service list on the route page.',
-              style: TextStyle(fontSize: 12),
+                ],
+              ),
+            ),
+            Expanded(
+              child: AnimatedSwitcher(
+                duration: AppMotion.duration(context, AppMotion.normal),
+                switchInCurve: AppMotion.enter,
+                switchOutCurve: AppMotion.exit,
+                child: _loading
+                    ? const SkeletonList(key: ValueKey('loading'))
+                    : filtered.isEmpty
+                        ? EmptyView(
+                            key: const ValueKey('empty'),
+                            icon: Icons.route_outlined,
+                            title: 'No journey found',
+                            message:
+                                'No direct or one-transfer sample route matches this pair. Try a different origin or destination.',
+                            actionLabel: 'Change search',
+                            onAction: () => Navigator.of(context).pop(),
+                          )
+                        : RefreshIndicator(
+                            key: ValueKey('results-${filtered.length}-$_filter'),
+                            onRefresh: _load,
+                            child: ListView.separated(
+                              padding: const EdgeInsets.all(AppSpacing.page),
+                              itemCount: filtered.length,
+                              separatorBuilder: (_, __) => const SizedBox(height: AppSpacing.sm),
+                              itemBuilder: (context, i) {
+                                final plan = filtered[i];
+                                return StaggeredReveal(
+                                  index: i,
+                                  child: _JourneyCard(plan: plan, onTap: () {
+                                    Navigator.of(context).push(MaterialPageRoute(
+                                      builder: (_) => JourneyDetailScreen(
+                                        from: widget.from,
+                                        to: widget.to,
+                                        plan: plan,
+                                      ),
+                                    ));
+                                  }),
+                                );
+                              },
+                            ),
+                          ),
+              ),
             ),
           ],
         ),
@@ -169,65 +139,82 @@ class JourneyPlanCard extends StatelessWidget {
   }
 }
 
-class _LegView extends StatelessWidget {
-  const _LegView({required this.leg});
-
-  final JourneyLeg leg;
+class _JourneyCard extends StatelessWidget {
+  const _JourneyCard({required this.plan, required this.onTap});
+  final DemoJourneyPlan plan;
+  final VoidCallback onTap;
 
   @override
   Widget build(BuildContext context) {
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
-        Text(
-          leg.routeName ?? leg.routeId,
-          style: Theme.of(context).textTheme.titleSmall,
-        ),
-        const SizedBox(height: 4),
-        _StopLine(stop: leg.boardingStop, isBoarding: true),
-        if (leg.intermediateStops.isNotEmpty)
-          ExpansionTile(
-            tilePadding: EdgeInsets.zero,
-            title: Text('${leg.intermediateStops.length} intermediate stop(s)'),
+    final scheme = Theme.of(context).colorScheme;
+    final first = plan.legs.first;
+    final last = plan.legs.last;
+    return Card(
+      child: InkWell(
+        borderRadius: BorderRadius.circular(AppRadii.card),
+        onTap: onTap,
+        child: Padding(
+          padding: const EdgeInsets.all(AppSpacing.page),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              for (final stop in leg.intermediateStops)
-                ListTile(
-                  dense: true,
-                  leading: Text('${stop.stopSequence}'),
-                  title: Text(stop.stopName ?? stop.stopId),
-                  subtitle: stop.district != null ? Text(stop.district!) : null,
-                ),
+              Row(
+                children: [
+                  Icon(plan.isDirect ? Icons.directions_bus : Icons.swap_horiz,
+                      color: scheme.primary),
+                  const SizedBox(width: AppSpacing.xs),
+                  Expanded(
+                    child: Text(
+                      plan.isDirect ? 'Direct journey' : '1 transfer',
+                      style: Theme.of(context).textTheme.titleMedium,
+                    ),
+                  ),
+                  const DemoBadge(label: 'SAMPLE'),
+                ],
+              ),
+              const SizedBox(height: AppSpacing.sm),
+              Text('${first.boarding} → ${last.alighting}',
+                  style: Theme.of(context).textTheme.bodyLarge),
+              const SizedBox(height: AppSpacing.xs),
+              Wrap(
+                spacing: AppSpacing.xs,
+                runSpacing: AppSpacing.xs,
+                children: [
+                  _meta(context, Icons.route, '${plan.legs.length} leg(s)'),
+                  _meta(context, Icons.signpost_outlined,
+                      plan.isDirect ? first.route.name : 'Via ${plan.transferStop}'),
+                  _meta(context, Icons.schedule, 'Time: not available'),
+                ],
+              ),
+              const SizedBox(height: AppSpacing.xs),
+              Row(
+                children: [
+                  Text('Fare: not available',
+                      style: Theme.of(context)
+                          .textTheme
+                          .bodySmall
+                          ?.copyWith(color: scheme.onSurfaceVariant, fontStyle: FontStyle.italic)),
+                  const Spacer(),
+                  Text('View details',
+                      style: TextStyle(color: scheme.primary, fontWeight: FontWeight.w600)),
+                  Icon(Icons.chevron_right, color: scheme.primary),
+                ],
+              ),
             ],
           ),
-        _StopLine(stop: leg.destinationStop, isBoarding: false),
-        const SizedBox(height: 4),
-        Text(
-          leg.observedServiceCount > 0
-              ? '${leg.observedServiceCount} observed service(s) on this route (single-date observations)'
-              : 'No observed services recorded for this route yet',
-          style: Theme.of(context).textTheme.bodySmall,
         ),
-      ],
+      ),
     );
   }
-}
 
-class _StopLine extends StatelessWidget {
-  const _StopLine({required this.stop, required this.isBoarding});
-
-  final JourneyStop stop;
-  final bool isBoarding;
-
-  @override
-  Widget build(BuildContext context) {
+  Widget _meta(BuildContext context, IconData icon, String text) {
+    final scheme = Theme.of(context).colorScheme;
     return Row(
+      mainAxisSize: MainAxisSize.min,
       children: [
-        Icon(isBoarding ? Icons.play_arrow : Icons.stop_circle_outlined,
-            size: 18),
-        const SizedBox(width: 8),
-        Expanded(child: Text(stop.stopName ?? stop.stopId)),
-        if (stop.coordinateStatus != null)
-          CoordinateStatusChip(status: stop.coordinateStatus),
+        Icon(icon, size: 14, color: scheme.onSurfaceVariant),
+        const SizedBox(width: 4),
+        Flexible(child: Text(text, style: TextStyle(fontSize: 12, color: scheme.onSurfaceVariant))),
       ],
     );
   }

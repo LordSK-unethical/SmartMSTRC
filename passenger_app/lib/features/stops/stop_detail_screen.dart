@@ -1,206 +1,96 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
-import '../../app/theme/app_theme.dart';
-import '../../core/errors/api_exception.dart';
-import '../../core/network/api_client.dart';
-import '../../shared/models/models.dart';
+import '../../core/design_system/app_tokens.dart';
+import '../../prototype/repositories/demo_repository.dart';
 import '../../shared/widgets/common_widgets.dart';
 import '../journeys/journey_results_screen.dart';
+import '../journeys/location_picker_screen.dart';
+import '../routes/route_detail_screen.dart';
 
-/// Stop detail backed by GET /stops/{id}, including coordinate provenance.
-/// Routes serving a stop are not exposed by the API yet (documented gap);
-/// the screen says so instead of approximating by name matching.
-class StopDetailScreen extends StatefulWidget {
-  const StopDetailScreen({super.key, required this.stopId});
-
-  final String stopId;
-
-  @override
-  State<StopDetailScreen> createState() => _StopDetailScreenState();
-}
-
-class _StopDetailScreenState extends State<StopDetailScreen> {
-  late Future<StopDetail> _future;
-
-  @override
-  void initState() {
-    super.initState();
-    _future = _load();
-  }
-
-  Future<StopDetail> _load() async {
-    final api = context.read<ApiClient>();
-    final data = await api.get('/stops/${widget.stopId}');
-    return StopDetail.fromJson(asMap(data));
-  }
-
-  Future<void> _planFromHere(StopDetail stop) async {
-    final destination = TextEditingController();
-    final confirmed = await showDialog<bool>(
-      context: context,
-      builder: (context) => AlertDialog(
-        title: const Text('Plan a journey from here'),
-        content: TextField(
-          controller: destination,
-          decoration: const InputDecoration(
-            labelText: 'Destination place or stop name',
-            prefixIcon: Icon(Icons.flag_outlined),
-          ),
-          autofocus: true,
-        ),
-        actions: [
-          TextButton(
-            onPressed: () => Navigator.of(context).pop(false),
-            child: const Text('Cancel'),
-          ),
-          FilledButton(
-            onPressed: () => Navigator.of(context).pop(true),
-            child: const Text('Search journeys'),
-          ),
-        ],
-      ),
-    );
-    if (confirmed != true || destination.text.trim().isEmpty || !mounted) {
-      return;
-    }
-    await Navigator.of(context).push(
-      MaterialPageRoute(
-        builder: (_) => JourneyResultsScreen(
-          from: stop.displayName,
-          to: destination.text.trim(),
-          maxLegs: 2,
-        ),
-      ),
-    );
-  }
-
-  Widget _kv(String label, String? value) => Padding(
-        padding: const EdgeInsets.symmetric(vertical: 3),
-        child: Row(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            SizedBox(
-                width: 150,
-                child: Text(label,
-                    style: const TextStyle(fontWeight: FontWeight.w600))),
-            Expanded(child: Text(value ?? 'Not recorded')),
-          ],
-        ),
-      );
+class StopDetailScreen extends StatelessWidget {
+  const StopDetailScreen({super.key, this.stopId, this.stopName});
+  final String? stopId;
+  final String? stopName;
 
   @override
   Widget build(BuildContext context) {
+    final repo = context.read<DemoRepository>();
+    final stop = stopId != null ? repo.stopById(stopId!) : (stopName != null ? repo.stopByName(stopName!) : null);
+    final scheme = Theme.of(context).colorScheme;
+    final name = stop?.name ?? stopName ?? 'Stop';
+    final routes = repo.routesServingStop(name);
     return Scaffold(
       appBar: AppBar(title: const Text('Stop details')),
-      body: FutureBuilder<StopDetail>(
-        future: _future,
-        builder: (context, snapshot) {
-          if (snapshot.connectionState == ConnectionState.waiting) {
-            return const LoadingView(message: 'Loading stop…');
-          }
-          if (snapshot.hasError) {
-            final e = snapshot.error;
-            return ErrorView(
-              message: e is ApiException
-                  ? e.userMessage
-                  : 'Could not load this stop.',
-              onRetry: () => setState(() => _future = _load()),
-            );
-          }
-          final stop = snapshot.data!;
-          return ListView(
-            padding: const EdgeInsets.all(AppTheme.space4),
-            children: [
-              Text(stop.displayName,
-                  style: Theme.of(context).textTheme.headlineSmall),
-              const SizedBox(height: 8),
-              Wrap(
-                spacing: 8,
-                runSpacing: 4,
-                children: [
-                  CoordinateStatusChip(status: stop.coordinateStatus),
-                  if (stop.stopType != null) Chip(label: Text(stop.stopType!)),
-                  if (stop.stopCode != null)
-                    Chip(label: Text('Code: ${stop.stopCode}')),
-                ],
+      body: AppPage(
+        child: ListView(
+          padding: const EdgeInsets.all(AppSpacing.page),
+          children: [
+            Card(
+              child: Padding(
+                padding: const EdgeInsets.all(AppSpacing.page),
+                child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  Row(children: [Icon(Icons.location_on, color: scheme.primary), const SizedBox(width: AppSpacing.xs), Expanded(child: Text(name, style: Theme.of(context).textTheme.titleLarge))]),
+                  if (stop?.nameMr != null) Padding(padding: const EdgeInsets.only(top: 4), child: Text(stop!.nameMr!, style: Theme.of(context).textTheme.bodyMedium?.copyWith(color: scheme.onSurfaceVariant))),
+                  const SizedBox(height: AppSpacing.sm),
+                  Wrap(spacing: 8, runSpacing: 8, children: [
+                    if (stop?.type != null) Chip(label: Text(stop!.type!)),
+                    if (stop?.district != null) Chip(label: Text(stop!.district!)),
+                    Chip(label: Text(stop == null ? 'Sample record' : 'Demo record')),
+                  ]),
+                ]),
               ),
-              const SizedBox(height: AppTheme.space4),
-              Card(
-                margin: EdgeInsets.zero,
-                child: Padding(
-                  padding: const EdgeInsets.all(AppTheme.space4),
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      _kv('Official name', stop.officialName),
-                      _kv('English name', stop.nameEn),
-                      _kv('Marathi name', stop.nameMr),
-                      _kv('District', stop.district),
-                      _kv('Taluka', stop.taluka),
-                      _kv('City / town', stop.cityOrTown),
-                      _kv('State', stop.state),
-                      _kv('Verification', stop.verificationStatus),
-                      if (stop.aliases.isNotEmpty)
-                        _kv('Also known as', stop.aliases.join(', ')),
-                    ],
-                  ),
-                ),
-              ),
-              const SizedBox(height: AppTheme.space3),
-              Card(
-                margin: EdgeInsets.zero,
-                child: Padding(
-                  padding: const EdgeInsets.all(AppTheme.space4),
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Text('Location provenance',
-                          style: Theme.of(context).textTheme.titleMedium),
-                      const SizedBox(height: 6),
-                      if (stop.hasCoordinates &&
-                          stop.latitude != null &&
-                          stop.longitude != null)
-                        Text(
-                            'Coordinates: ${stop.latitude!.toStringAsFixed(5)}, '
-                            '${stop.longitude!.toStringAsFixed(5)}')
-                      else
-                        const Text(
-                            'No usable coordinate is recorded for this stop.'),
-                      _kv('Coordinate status', stop.coordinateStatus),
-                      _kv('How obtained', stop.coordinateVerificationStatus),
-                      _kv('Source', stop.coordinateSource),
-                    ],
-                  ),
-                ),
-              ),
-              const SizedBox(height: AppTheme.space3),
-              const Card(
-                margin: EdgeInsets.zero,
-                child: ListTile(
-                  leading: Icon(Icons.info_outline),
-                  title: Text('Routes serving this stop'),
-                  subtitle: Text(
-                    'The API does not expose a routes-by-stop endpoint yet, so '
-                    'serving routes are not listed here. Use the journey planner '
-                    'to find buses from this stop.',
-                  ),
-                ),
-              ),
-              const SizedBox(height: AppTheme.space3),
-              FilledButton.icon(
-                icon: const Icon(Icons.route_outlined),
-                label: const Text('Plan a journey from this stop'),
-                onPressed: () => _planFromHere(stop),
-              ),
-              if (stop.notes != null) ...[
-                const SizedBox(height: AppTheme.space3),
-                Text(stop.notes!, style: Theme.of(context).textTheme.bodySmall),
-              ],
-            ],
-          );
-        },
+            ),
+            const SizedBox(height: AppSpacing.md),
+            Card(child: Column(children: [
+              _row(context, 'District', stop?.district),
+              const Divider(height: 1),
+              _row(context, 'Taluka', stop?.taluka),
+              const Divider(height: 1),
+              _row(context, 'Coordinate status', stop?.coordinateStatus ?? 'Not recorded'),
+              const Divider(height: 1),
+              _row(context, 'Coordinates', (stop?.latitude != null) ? '${stop!.latitude}, ${stop.longitude} (demo)' : 'Not available'),
+            ])),
+            const SizedBox(height: AppSpacing.md),
+            SectionHeader(title: 'Routes through this stop (${routes.length})'),
+            const SizedBox(height: AppSpacing.sm),
+            if (routes.isEmpty)
+              const Card(child: Padding(padding: EdgeInsets.all(AppSpacing.md), child: Text('No sample routes linked to this stop in the prototype data.')))
+            else
+              ...routes.map((r) => Card(
+                    margin: const EdgeInsets.only(bottom: AppSpacing.xs),
+                    child: ListTile(
+                      leading: Icon(Icons.alt_route, color: scheme.primary),
+                      title: Text(r.name),
+                      subtitle: Text('${r.origin} → ${r.destination}'),
+                      trailing: const Icon(Icons.chevron_right),
+                      onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => RouteDetailScreen(routeId: r.id))),
+                    ),
+                  )),
+            const SizedBox(height: AppSpacing.md),
+            FilledButton.icon(
+              icon: const Icon(Icons.directions),
+              label: const Text('Plan journey from here'),
+              onPressed: () async {
+                final dest = await Navigator.of(context).push(
+                  MaterialPageRoute(builder: (_) => const LocationPickerScreen(title: 'Select destination')),
+                );
+                if (dest != null && context.mounted) {
+                  Navigator.of(context).push(MaterialPageRoute(builder: (_) => JourneyResultsScreen(from: name, to: dest.name)));
+                }
+              },
+            ),
+            const SizedBox(height: AppSpacing.sm),
+            const StatusBanner(message: 'Stop information shown from local demonstration records. Real-time arrivals are not connected.', icon: Icons.info_outline),
+          ],
+        ),
       ),
     );
   }
+
+  Widget _row(BuildContext context, String label, String? value) => Padding(
+        padding: const EdgeInsets.symmetric(horizontal: AppSpacing.md, vertical: 14),
+        child: Row(children: [Expanded(child: Text(label)), Text(value ?? 'Not available', style: TextStyle(color: Theme.of(context).colorScheme.onSurfaceVariant))]),
+      );
 }
+
