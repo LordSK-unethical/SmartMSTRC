@@ -16,3 +16,4 @@ Data Collection/*backup*/
 .tmp/
 passenger_app/.dart_tool/
 passenger_app/build/
+opencode-android-sdk/

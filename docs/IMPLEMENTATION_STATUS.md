@@ -23,7 +23,7 @@ TESTING · VERIFIED · BLOCKED · DEFERRED. Evidence links test runs/docs.
 | 5 | Multi-leg journey planner | VERIFIED | synthetic PG tests + real Baramati→Pune→Nashik plans |
 | 5 | Trips/tickets/occupancy foundations | VERIFIED | PG workflow test; mock-mode 503 test |
 | 5 | Passenger API contract doc | VERIFIED | PASSENGER_API_CONTRACT.md from live OpenAPI |
-| 6 | Flutter passenger app | PLANNED | `passenger_app/`; SDK in /tmp/opencode |
-| 6 | Android build/run verification | PLANNED | APK build if SDK install succeeds; emulator if available |
+| 6 | Flutter passenger app | IMPLEMENTED | analyze clean; 8/8 tests; debug APK built; Chrome-runtime launch verified (FINAL_VERIFICATION_REPORT §G) |
+| 6 | Android build/run verification | BLOCKED (partial) | APK built ✓; emulator image download stalled/off-tmpfs, stopped; browser-runtime launch verified instead |
 | — | Token revocation / rate limiting | DEFERRED | needs token-version + shared-counter design (DEFECT D-H3/D-H4) |
 | — | Live GPS, payments, push | DEFERRED | external integrations; honest unavailable states in app |
