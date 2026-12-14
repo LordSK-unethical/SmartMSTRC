@@ -59,6 +59,7 @@ def _json_response(
     status_code: int,
     body: dict[str, object],
     headers: Mapping[str, str] | None = None,
+    settings: Settings | None = None,
 ) -> JSONResponse:
     """Build an error response, echo the request id and any extra headers.
 
@@ -67,11 +68,11 @@ def _json_response(
     explicitly set on the exception are added, so unrelated responses are
     unaffected.
     """
-    settings: Settings = get_settings()
+    resolved: Settings = settings or get_settings()
     merged: dict[str, str] = dict(headers) if headers else {}
     request_id = _request_id(request)
     if request_id:
-        merged[settings.request_id_header] = request_id
+        merged[resolved.request_id_header] = request_id
     return JSONResponse(status_code=status_code, content=body, headers=merged)
 
 
@@ -89,8 +90,12 @@ def _summarize_validation_errors(exc: RequestValidationError) -> list[dict[str, 
     return summary
 
 
-def register_exception_handlers(app: FastAPI) -> None:
-    """Register all global exception handlers on ``app``."""
+def register_exception_handlers(app: FastAPI, settings: Settings | None = None) -> None:
+    """Register all global exception handlers on ``app``.
+
+    ``settings`` (captured by the app factory) is used for the request-id
+    header name instead of the process-wide cached settings.
+    """
 
     @app.exception_handler(AppException)
     async def _handle_app_exception(request: Request, exc: AppException) -> JSONResponse:
@@ -106,6 +111,7 @@ def register_exception_handlers(app: FastAPI) -> None:
             exc.status_code,
             _error_body(exc.code, exc.message, exc.details),
             headers=exc.headers,
+            settings=settings,
         )
 
     @app.exception_handler(StarletteHTTPException)
@@ -118,7 +124,13 @@ def register_exception_handlers(app: FastAPI) -> None:
             exc.status_code,
             request.url.path,
         )
-        return _json_response(request, exc.status_code, _error_body(code, message))
+        return _json_response(
+            request,
+            exc.status_code,
+            _error_body(code, message),
+            headers=exc.headers,
+            settings=settings,
+        )
 
     @app.exception_handler(RequestValidationError)
     async def _handle_validation_error(
@@ -130,6 +142,7 @@ def register_exception_handlers(app: FastAPI) -> None:
             request,
             HTTPStatus.UNPROCESSABLE_ENTITY,
             _error_body("VALIDATION_ERROR", VALIDATION_ERROR_MESSAGE, details),
+            settings=settings,
         )
 
     @app.exception_handler(Exception)
@@ -141,4 +154,5 @@ def register_exception_handlers(app: FastAPI) -> None:
             request,
             HTTPStatus.INTERNAL_SERVER_ERROR,
             _error_body("INTERNAL_ERROR", INTERNAL_ERROR_MESSAGE),
+            settings=settings,
         )

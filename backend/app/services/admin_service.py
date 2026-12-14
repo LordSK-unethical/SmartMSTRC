@@ -30,7 +30,7 @@ _LAST_ADMIN_MESSAGE = (
 
 @dataclass(frozen=True, slots=True)
 class DashboardSummary:
-    """Aggregate counts drawn from the mock user provider."""
+    """Aggregate counts drawn from the configured user provider."""
 
     total: int
     by_role: dict[UserRole, int]
@@ -100,7 +100,8 @@ class AdminService:
             raise BadRequestError(_LAST_ADMIN_MESSAGE, details={"user_id": user_id})
 
         updated = self._provider.update_status(user_id, status)
-        assert updated is not None  # guarded by get_user above
+        if updated is None:  # deleted concurrently after get_user above
+            raise NotFoundError(f"User '{user_id}' was not found.", details={"user_id": user_id})
         self._audit(
             actor_id=actor_id,
             action="change_status",
@@ -129,7 +130,8 @@ class AdminService:
             raise BadRequestError(_LAST_ADMIN_MESSAGE, details={"user_id": user_id})
 
         updated = self._provider.update_role(user_id, role)
-        assert updated is not None  # guarded by get_user above
+        if updated is None:  # deleted concurrently after get_user above
+            raise NotFoundError(f"User '{user_id}' was not found.", details={"user_id": user_id})
         self._audit(
             actor_id=actor_id,
             action="change_role",
@@ -140,7 +142,7 @@ class AdminService:
         return updated
 
     def dashboard(self) -> DashboardSummary:
-        """Return aggregate counts, explicitly drawn from the mock provider."""
+        """Return aggregate counts from the configured user provider."""
         by_role = self._provider.count_by_role()
         by_status = self._provider.count_by_status()
         return DashboardSummary(

@@ -47,7 +47,7 @@ router = APIRouter()
         "Argon2id hash."
     ),
 )
-async def register(
+def register(
     payload: RegisterRequest,
     request: Request,
     settings: SettingsDep,
@@ -76,7 +76,7 @@ async def register(
         "be enumerated. A correct password on a non-active account returns 403."
     ),
 )
-async def login(
+def login(
     payload: LoginRequest,
     request: Request,
     settings: SettingsDep,
@@ -102,7 +102,7 @@ async def login(
     summary="Get the current user",
     description="Return the authenticated caller's safe profile. Requires a valid access token.",
 )
-async def read_current_user(
+def read_current_user(
     current: CurrentUser,
     request: Request,
     settings: SettingsDep,
@@ -126,7 +126,7 @@ async def read_current_user(
         "can never escalate privileges."
     ),
 )
-async def update_current_user(
+def update_current_user(
     payload: UpdateProfileRequest,
     current: CurrentUser,
     request: Request,
@@ -157,7 +157,7 @@ async def update_current_user(
         "the password policy. The new password is stored only as an Argon2id hash."
     ),
 )
-async def change_password(
+def change_password(
     payload: ChangePasswordRequest,
     current: CurrentUser,
     request: Request,
@@ -187,7 +187,7 @@ async def change_password(
         "explicitly rather than claiming a revocation that did not happen."
     ),
 )
-async def logout(
+def logout(
     current: CurrentUser,
     request: Request,
     settings: SettingsDep,

@@ -38,7 +38,7 @@ router = APIRouter()
         "apart from provisional or unavailable ones."
     ),
 )
-async def list_stops(
+def list_stops(
     request: Request,
     settings: SettingsDep,
     service: Annotated[StopService, Depends(get_stop_service)],
@@ -80,7 +80,7 @@ async def list_stops(
         "coordinate never removes a stop from the results."
     ),
 )
-async def search_stops(
+def search_stops(
     request: Request,
     settings: SettingsDep,
     service: Annotated[StopService, Depends(get_stop_service)],
@@ -115,7 +115,7 @@ async def search_stops(
         "whenever the dataset holds no usable coordinate."
     ),
 )
-async def get_stop(
+def get_stop(
     stop_id: str,
     request: Request,
     settings: SettingsDep,

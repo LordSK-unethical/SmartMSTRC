@@ -37,7 +37,7 @@ router = APIRouter()
         "districts."
     ),
 )
-async def list_divisions(
+def list_divisions(
     request: Request,
     settings: SettingsDep,
     service: Annotated[DivisionService, Depends(get_division_service)],
@@ -60,7 +60,7 @@ async def list_divisions(
     summary="Get division details",
     description="Return a single division with its region, state and provenance.",
 )
-async def get_division(
+def get_division(
     division_id: str,
     request: Request,
     settings: SettingsDep,
@@ -83,7 +83,7 @@ async def get_division(
         "association comes only from a depot's recorded ``division`` field."
     ),
 )
-async def list_division_depots(
+def list_division_depots(
     division_id: str,
     request: Request,
     settings: SettingsDep,

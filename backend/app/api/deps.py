@@ -8,6 +8,7 @@ can replace them via ``app.dependency_overrides``.
 
 from __future__ import annotations
 
+import contextlib
 from collections.abc import Callable
 from typing import Annotated
 
@@ -60,35 +61,103 @@ _DEPOT_PROVIDER: DepotProvider = MockDepotProvider()
 _DISTRICT_PROVIDER: DistrictProvider = MockDistrictProvider()
 _DIVISION_PROVIDER: DivisionProvider = MockDivisionProvider()
 
-SettingsDep = Annotated[Settings, Depends(get_settings)]
+
+def get_request_settings(request: Request) -> Settings:
+    """Return the settings captured by ``create_app`` for this application.
+
+    Reading ``app.state.settings`` (set in ``create_app``) makes a custom
+    ``Settings(...)`` passed to the factory authoritative for every
+    dependency and endpoint alike.
+    """
+    settings = getattr(request.app.state, "settings", None)
+    return settings if isinstance(settings, Settings) else get_settings()
 
 
-def get_route_provider() -> RouteProvider:
-    return _ROUTE_PROVIDER
+SettingsDep = Annotated[Settings, Depends(get_request_settings)]
+
+_ReadProviders = tuple[
+    RouteProvider,
+    StopProvider,
+    ServiceProvider,
+    FareProvider,
+    DepotProvider,
+    DistrictProvider,
+    DivisionProvider,
+]
+
+_POSTGRES_PROVIDER_CACHE: dict[str, _ReadProviders] = {}
 
 
-def get_stop_provider() -> StopProvider:
-    return _STOP_PROVIDER
+def _postgres_providers(settings: Settings) -> _ReadProviders:
+    """Build (and cache per database URL) the PostgreSQL provider set."""
+    from app.database.session import get_session_factory
+    from app.providers.postgres import (
+        PostgresDepotProvider,
+        PostgresDistrictProvider,
+        PostgresDivisionProvider,
+        PostgresFareProvider,
+        PostgresRouteProvider,
+        PostgresServiceProvider,
+        PostgresStopProvider,
+    )
+
+    assert settings.database_url is not None  # validated in Settings
+    cached = _POSTGRES_PROVIDER_CACHE.get(settings.database_url)
+    if cached is None:
+        factory = get_session_factory(settings.database_url)
+        cached = (
+            PostgresRouteProvider(factory),
+            PostgresStopProvider(factory),
+            PostgresServiceProvider(factory),
+            PostgresFareProvider(factory),
+            PostgresDepotProvider(factory),
+            PostgresDistrictProvider(factory),
+            PostgresDivisionProvider(factory),
+        )
+        _POSTGRES_PROVIDER_CACHE[settings.database_url] = cached
+    return cached
 
 
-def get_service_provider() -> ServiceProvider:
-    return _SERVICE_PROVIDER
+def _read_providers(settings: Settings) -> _ReadProviders:
+    if settings.data_provider == "postgres":
+        return _postgres_providers(settings)
+    return (
+        _ROUTE_PROVIDER,
+        _STOP_PROVIDER,
+        _SERVICE_PROVIDER,
+        _FARE_PROVIDER,
+        _DEPOT_PROVIDER,
+        _DISTRICT_PROVIDER,
+        _DIVISION_PROVIDER,
+    )
 
 
-def get_fare_provider() -> FareProvider:
-    return _FARE_PROVIDER
+def get_route_provider(settings: SettingsDep) -> RouteProvider:
+    return _read_providers(settings)[0]
 
 
-def get_depot_provider() -> DepotProvider:
-    return _DEPOT_PROVIDER
+def get_stop_provider(settings: SettingsDep) -> StopProvider:
+    return _read_providers(settings)[1]
 
 
-def get_district_provider() -> DistrictProvider:
-    return _DISTRICT_PROVIDER
+def get_service_provider(settings: SettingsDep) -> ServiceProvider:
+    return _read_providers(settings)[2]
 
 
-def get_division_provider() -> DivisionProvider:
-    return _DIVISION_PROVIDER
+def get_fare_provider(settings: SettingsDep) -> FareProvider:
+    return _read_providers(settings)[3]
+
+
+def get_depot_provider(settings: SettingsDep) -> DepotProvider:
+    return _read_providers(settings)[4]
+
+
+def get_district_provider(settings: SettingsDep) -> DistrictProvider:
+    return _read_providers(settings)[5]
+
+
+def get_division_provider(settings: SettingsDep) -> DivisionProvider:
+    return _read_providers(settings)[6]
 
 
 def get_route_service(
@@ -157,24 +226,76 @@ def get_division_service(
 # on this singleton: they override ``get_user_provider`` with a fresh, isolated
 # ``MockUserProvider`` so no state leaks between tests.
 _USER_PROVIDER: UserProvider | None = None
+_USER_PROVIDER_KEY: tuple[str, str | None] | None = None
+
+
+def _validate_seed_password(settings: Settings) -> None:
+    """Refuse a seed administrator whose password violates the policy.
+
+    Development-only path (the settings model already rejects seed settings
+    outside local environments). The offending value is never included.
+    """
+    from app.core.security import PasswordPolicyError, validate_password
+
+    if settings.seed_admin_password:
+        try:
+            validate_password(settings.seed_admin_password, settings=settings)
+        except PasswordPolicyError as exc:
+            raise RuntimeError(f"Seed administrator password rejected: {exc}") from exc
 
 
 def get_user_provider(settings: SettingsDep) -> UserProvider:
-    """Return the process-wide mock user provider, built on first use.
+    """Return the process-wide user provider for the selected backend.
 
-    A development administrator is seeded only when ``seed_admin_email`` and
-    ``seed_admin_password`` are both configured (never in production, where the
-    settings model refuses to start with them set).
+    ``mock`` builds the in-memory provider (seeded only when both seed
+    settings are configured); ``postgres`` builds the SQLAlchemy provider
+    bound to ``database_url`` and seeds the development administrator if
+    configured and absent. The cached instance is keyed by
+    ``(data_provider, database_url)`` so a different settings object never
+    silently reuses a provider built from other settings.
     """
-    global _USER_PROVIDER
-    if _USER_PROVIDER is None:
-        _USER_PROVIDER = MockUserProvider(
-            seed=build_seed_users(
-                admin_email=settings.seed_admin_email,
-                admin_password=settings.seed_admin_password,
+    global _USER_PROVIDER, _USER_PROVIDER_KEY
+    key = (settings.data_provider, settings.database_url)
+    if _USER_PROVIDER is None or key != _USER_PROVIDER_KEY:
+        _validate_seed_password(settings)
+        if settings.data_provider == "postgres":
+            from app.database.session import get_session_factory
+            from app.providers.postgres import PostgresUserProvider
+
+            assert settings.database_url is not None  # validated in Settings
+            provider = PostgresUserProvider(get_session_factory(settings.database_url))
+            _ensure_postgres_seed_admin(provider, settings)
+            _USER_PROVIDER = provider
+        else:
+            _USER_PROVIDER = MockUserProvider(
+                seed=build_seed_users(
+                    admin_email=settings.seed_admin_email,
+                    admin_password=settings.seed_admin_password,
+                )
             )
-        )
+        _USER_PROVIDER_KEY = key
     return _USER_PROVIDER
+
+
+def _ensure_postgres_seed_admin(provider: UserProvider, settings: Settings) -> None:
+    """Create the configured development administrator in PostgreSQL if absent."""
+    from app.core.security import hash_password
+    from app.domain.models import UserRole, UserStatus
+    from app.interfaces.user_provider import DuplicateUserError
+
+    if not (settings.seed_admin_email and settings.seed_admin_password):
+        return
+    if provider.get_user_by_email(settings.seed_admin_email) is not None:
+        return
+    with contextlib.suppress(DuplicateUserError):  # race with another worker
+        provider.create_user(
+            email=settings.seed_admin_email,
+            full_name="Development Administrator",
+            phone=None,
+            password_hash=hash_password(settings.seed_admin_password),
+            role=UserRole.ADMINISTRATOR,
+            status=UserStatus.ACTIVE,
+        )
 
 
 def get_auth_service(
@@ -219,7 +340,7 @@ def data_meta(request: Request, settings: Settings) -> ResponseMeta:
     """Build response metadata for a single-object response."""
     return ResponseMeta(
         request_id=getattr(request.state, "request_id", None),
-        data_source=settings.data_source,
+        data_source=settings.effective_data_source,
     )
 
 
@@ -230,7 +351,7 @@ def paginated_meta(
     return ResponseMeta(
         request_id=getattr(request.state, "request_id", None),
         pagination=pagination_meta(params.page, params.limit, total),
-        data_source=settings.data_source,
+        data_source=settings.effective_data_source,
     )
 
 

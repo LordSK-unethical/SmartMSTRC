@@ -45,7 +45,7 @@ router = APIRouter()
         "Requires administrator authorization. Password hashes are never included."
     ),
 )
-async def list_users(
+def list_users(
     admin: AdminUser,
     request: Request,
     settings: SettingsDep,
@@ -75,7 +75,7 @@ async def list_users(
     summary="Get user details",
     description="Return a single user account. Requires administrator authorization.",
 )
-async def get_user(
+def get_user(
     user_id: str,
     admin: AdminUser,
     request: Request,
@@ -100,7 +100,7 @@ async def get_user(
         "administrator authorization."
     ),
 )
-async def update_user(
+def update_user(
     user_id: str,
     payload: AdminUpdateUserRequest,
     admin: AdminUser,
@@ -132,7 +132,7 @@ async def update_user(
         "cannot be deactivated. Requires administrator authorization."
     ),
 )
-async def change_user_status(
+def change_user_status(
     user_id: str,
     payload: UpdateUserStatusRequest,
     admin: AdminUser,
@@ -158,7 +158,7 @@ async def change_user_status(
         "escalation. The last active administrator cannot be demoted."
     ),
 )
-async def change_user_role(
+def change_user_role(
     user_id: str,
     payload: UpdateUserRoleRequest,
     admin: AdminUser,
@@ -184,29 +184,34 @@ async def change_user_role(
         "operational statistics."
     ),
 )
-async def dashboard(
+def dashboard(
     admin: AdminUser,
     request: Request,
     settings: SettingsDep,
     service: Annotated[AdminService, Depends(get_admin_service)],
 ) -> SuccessResponse[AdminDashboardData]:
     summary = service.dashboard()
+    is_postgres = settings.data_provider == "postgres"
     data = AdminDashboardData(
         total_users=summary.total,
         by_role=RoleCounts(
-            passenger=summary.by_role[UserRole.PASSENGER],
-            conductor=summary.by_role[UserRole.CONDUCTOR],
-            administrator=summary.by_role[UserRole.ADMINISTRATOR],
+            passenger=summary.by_role.get(UserRole.PASSENGER, 0),
+            conductor=summary.by_role.get(UserRole.CONDUCTOR, 0),
+            administrator=summary.by_role.get(UserRole.ADMINISTRATOR, 0),
         ),
         by_status=StatusCounts(
-            active=summary.by_status[UserStatus.ACTIVE],
-            suspended=summary.by_status[UserStatus.SUSPENDED],
-            disabled=summary.by_status[UserStatus.DISABLED],
+            active=summary.by_status.get(UserStatus.ACTIVE, 0),
+            suspended=summary.by_status.get(UserStatus.SUSPENDED, 0),
+            disabled=summary.by_status.get(UserStatus.DISABLED, 0),
         ),
-        data_source="mock_provider",
+        data_source="postgres" if is_postgres else "mock_provider",
         note=(
-            "Counts are from the in-process mock user provider and are not "
-            "persistent or representative of real MSRTC operations."
+            "Counts are from the persistent PostgreSQL user provider."
+            if is_postgres
+            else (
+                "Counts are from the in-process mock user provider and are not "
+                "persistent or representative of real MSRTC operations."
+            )
         ),
     )
     return SuccessResponse(

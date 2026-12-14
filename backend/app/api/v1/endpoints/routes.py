@@ -41,7 +41,7 @@ router = APIRouter()
         "Filter values are restricted to the vocabularies present in the dataset."
     ),
 )
-async def list_routes(
+def list_routes(
     request: Request,
     settings: SettingsDep,
     service: Annotated[RouteService, Depends(get_route_service)],
@@ -93,7 +93,7 @@ async def list_routes(
     summary="Get route details",
     description="Return a single route with its metadata and provenance.",
 )
-async def get_route(
+def get_route(
     route_id: str,
     request: Request,
     settings: SettingsDep,
@@ -117,7 +117,7 @@ async def get_route(
         "more than once) and the sequence is never re-sorted."
     ),
 )
-async def get_route_stops(
+def get_route_stops(
     route_id: str,
     request: Request,
     settings: SettingsDep,
@@ -147,7 +147,7 @@ async def get_route_stops(
         "returned; geometry is never fabricated."
     ),
 )
-async def get_route_geometry(
+def get_route_geometry(
     route_id: str,
     request: Request,
     settings: SettingsDep,

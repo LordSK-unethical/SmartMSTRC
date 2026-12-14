@@ -8,9 +8,9 @@ the database is connected.
 
 from __future__ import annotations
 
-from fastapi import APIRouter
+from fastapi import APIRouter, Request
 
-from app.core.config import get_settings
+from app.api.deps import get_request_settings
 from app.schemas.common import (
     HealthData,
     LivenessData,
@@ -31,9 +31,9 @@ DATABASE_NOT_CONFIGURED = "not_configured"
     summary="General health",
     description="Return basic application health information.",
 )
-async def health() -> SuccessResponse[HealthData]:
+def health(request: Request) -> SuccessResponse[HealthData]:
     """Report basic, non-dependency application health."""
-    settings = get_settings()
+    settings = get_request_settings(request)
     return SuccessResponse(
         message=f"{settings.app_name} API is running",
         data=HealthData(
@@ -54,7 +54,7 @@ async def health() -> SuccessResponse[HealthData]:
         "respond. Does not depend on the database."
     ),
 )
-async def liveness() -> SuccessResponse[LivenessData]:
+def liveness() -> SuccessResponse[LivenessData]:
     """Report that the application process is alive."""
     return SuccessResponse(
         message="Application process is alive",
@@ -72,7 +72,7 @@ async def liveness() -> SuccessResponse[LivenessData]:
         "this stage (for example the database)."
     ),
 )
-async def readiness() -> SuccessResponse[ReadinessData]:
+def readiness() -> SuccessResponse[ReadinessData]:
     """Report readiness for the currently supported infrastructure."""
     checks = [
         ReadinessCheck(

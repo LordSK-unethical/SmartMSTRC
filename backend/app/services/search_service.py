@@ -65,14 +65,23 @@ class SearchService:
             )
             if match is None:
                 continue
-            service_count = self._services.list_services(
-                route_id=route.route_id, page=1, page_size=1
-            ).total
-            matches.append(_with_service_count(match, service_count))
+            matches.append(match)
 
         # Deterministic ordering: earliest boarding, then route id.
         matches.sort(key=lambda item: (item.boarding_stop.stop_sequence, item.route.route_id))
-        return tuple(matches[:limit])
+
+        # Service counts are queried only for the matches actually returned,
+        # after sorting and slicing — never for discarded candidates.
+        limited = matches[:limit]
+        return tuple(
+            _with_service_count(
+                match,
+                self._services.list_services(
+                    route_id=match.route.route_id, page=1, page_size=1
+                ).total,
+            )
+            for match in limited
+        )
 
     def _resolve_stops(self, query: str, *, role: str) -> tuple[Stop, ...]:
         stops = self._stops.find_stops_by_name(query)

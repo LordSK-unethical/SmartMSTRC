@@ -30,7 +30,7 @@ router = APIRouter()
         "assumed. Results are ordered deterministically and capped by `limit`."
     ),
 )
-async def search_journeys(
+def search_journeys(
     request: Request,
     settings: SettingsDep,
     service: Annotated[SearchService, Depends(get_search_service)],
@@ -47,7 +47,8 @@ async def search_journeys(
         Query(ge=1, description="Maximum number of journeys to return."),
     ] = None,
 ) -> SuccessResponse[SearchData]:
-    effective_limit = limit if limit is not None else settings.search_max_results
+    requested = limit if limit is not None else settings.search_max_results
+    effective_limit = min(requested, settings.search_max_results)
     matches = service.search_journeys(
         origin=from_place,
         destination=to_place,

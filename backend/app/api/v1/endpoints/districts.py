@@ -38,7 +38,7 @@ router = APIRouter()
         "historical names."
     ),
 )
-async def list_districts(
+def list_districts(
     request: Request,
     settings: SettingsDep,
     service: Annotated[DistrictService, Depends(get_district_service)],
@@ -65,7 +65,7 @@ async def list_districts(
         "than estimated."
     ),
 )
-async def get_district(
+def get_district(
     district_id: str,
     request: Request,
     settings: SettingsDep,
@@ -89,7 +89,7 @@ async def get_district(
         "cross-district relationships are preserved."
     ),
 )
-async def list_district_routes(
+def list_district_routes(
     district_id: str,
     request: Request,
     settings: SettingsDep,
@@ -118,7 +118,7 @@ async def list_district_routes(
         "``district`` field; the association is never guessed from a name."
     ),
 )
-async def list_district_depots(
+def list_district_depots(
     district_id: str,
     request: Request,
     settings: SettingsDep,

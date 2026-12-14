@@ -70,4 +70,10 @@ class UserService:
         except PasswordPolicyError as exc:
             raise BadRequestError(str(exc), details={"field": "new_password"}) from exc
 
+        if verify_password(new_password, stored_hash):
+            raise BadRequestError(
+                "The new password must differ from the current password.",
+                details={"field": "new_password"},
+            )
+
         self._provider.update_password_hash(user.user_id, hash_password(new_password))

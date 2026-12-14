@@ -74,9 +74,9 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     # Keep the resolved settings accessible to handlers and future dependencies.
     app.state.settings = settings
 
-    register_exception_handlers(app)
+    register_exception_handlers(app, settings)
     _configure_cors(app, settings)
-    app.add_middleware(RequestLoggingMiddleware)
+    app.add_middleware(RequestLoggingMiddleware, settings=settings)
 
     app.include_router(api_router, prefix=settings.api_v1_prefix)
 
@@ -87,7 +87,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         summary="Project identity",
         description="Return basic identity information about the Smart MSRTC backend.",
     )
-    async def root() -> SuccessResponse[RootInfo]:
+    def root() -> SuccessResponse[RootInfo]:
         return SuccessResponse(
             message=f"{settings.app_name} backend is running",
             data=RootInfo(

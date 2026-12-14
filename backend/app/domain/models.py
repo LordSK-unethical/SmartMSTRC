@@ -180,6 +180,22 @@ class Route:
     notes: str | None = None
 
 
+def _strip_unusable_coordinates(
+    record: object, *, status: CoordinateStatus | None, has_confidence: bool = False
+) -> None:
+    """Null coordinates whose status forbids exposing them as a location.
+
+    Enforced here, in the domain layer, so *every* provider (mock today,
+    PostgreSQL tomorrow) inherits the invariant: a ``quarantined`` or
+    ``unavailable`` coordinate is never served as a usable location.
+    """
+    if status in (CoordinateStatus.QUARANTINED, CoordinateStatus.UNAVAILABLE):
+        object.__setattr__(record, "latitude", None)
+        object.__setattr__(record, "longitude", None)
+        if has_confidence and status is CoordinateStatus.UNAVAILABLE:
+            object.__setattr__(record, "location_confidence", None)
+
+
 @dataclass(frozen=True, slots=True)
 class RouteStop:
     """A single entry in a route's ordered stop sequence (dataset dictionary §3.3).
@@ -209,6 +225,9 @@ class RouteStop:
     coordinate_status: CoordinateStatus | None = None
     coordinate_verification_status: str | None = None
 
+    def __post_init__(self) -> None:
+        _strip_unusable_coordinates(self, status=self.coordinate_status)
+
 
 @dataclass(frozen=True, slots=True)
 class RouteGeometry:
@@ -224,6 +243,7 @@ class RouteGeometry:
     geometry_class: GeometryClass
     official_geometry: bool
     geometry_type: str | None
+    #: ``(longitude, latitude)`` pairs — GeoJSON order. Never (lat, lon).
     coordinates: tuple[tuple[float, float], ...]
     source: str | None = None
     note: str | None = None
@@ -259,6 +279,9 @@ class Stop:
     aliases: tuple[str, ...] = ()
     source_ids: tuple[str, ...] = ()
     notes: str | None = None
+
+    def __post_init__(self) -> None:
+        _strip_unusable_coordinates(self, status=self.coordinate_status, has_confidence=True)
 
 
 @dataclass(frozen=True, slots=True)
@@ -395,6 +418,9 @@ class Depot:
     manual_review: bool | None
     source_ids: tuple[str, ...] = ()
     notes: str | None = None
+
+    def __post_init__(self) -> None:
+        _strip_unusable_coordinates(self, status=self.coordinate_status)
 
 
 @dataclass(frozen=True, slots=True)

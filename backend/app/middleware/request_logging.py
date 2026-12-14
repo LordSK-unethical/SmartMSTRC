@@ -19,8 +19,9 @@ import uuid
 from starlette.middleware.base import BaseHTTPMiddleware, RequestResponseEndpoint
 from starlette.requests import Request
 from starlette.responses import Response
+from starlette.types import ASGIApp
 
-from app.core.config import get_settings
+from app.core.config import Settings, get_settings
 from app.core.logging import get_logger, request_id_ctx
 from app.core.security import redact_mapping
 
@@ -30,8 +31,12 @@ logger = get_logger("app.request")
 class RequestLoggingMiddleware(BaseHTTPMiddleware):
     """Log every request and attach a request id to the response."""
 
+    def __init__(self, app: ASGIApp, settings: Settings | None = None) -> None:
+        super().__init__(app)
+        self._settings = settings
+
     async def dispatch(self, request: Request, call_next: RequestResponseEndpoint) -> Response:
-        settings = get_settings()
+        settings = self._settings or get_settings()
         header_name = settings.request_id_header
 
         incoming_id = (request.headers.get(header_name) or "").strip()

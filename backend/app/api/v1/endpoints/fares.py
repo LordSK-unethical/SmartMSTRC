@@ -36,7 +36,7 @@ router = APIRouter()
         "never extrapolated."
     ),
 )
-async def list_fares(
+def list_fares(
     request: Request,
     settings: SettingsDep,
     service: Annotated[FareService, Depends(get_fare_service)],
@@ -75,7 +75,7 @@ async def list_fares(
         "never invented."
     ),
 )
-async def get_fare(
+def get_fare(
     fare_id: str,
     request: Request,
     settings: SettingsDep,

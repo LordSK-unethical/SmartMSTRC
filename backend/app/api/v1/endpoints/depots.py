@@ -37,7 +37,7 @@ router = APIRouter()
         "``coordinate_status`` filters by how the depot's coordinate is classified."
     ),
 )
-async def list_depots(
+def list_depots(
     request: Request,
     settings: SettingsDep,
     service: Annotated[DepotService, Depends(get_depot_service)],
@@ -77,7 +77,7 @@ async def list_depots(
         "verified point."
     ),
 )
-async def get_depot(
+def get_depot(
     depot_id: str,
     request: Request,
     settings: SettingsDep,
@@ -103,7 +103,7 @@ async def get_depot(
         "unknown depot returns a structured 404."
     ),
 )
-async def list_depot_routes(
+def list_depot_routes(
     depot_id: str,
     request: Request,
     settings: SettingsDep,

@@ -105,6 +105,14 @@ class Settings(BaseSettings):
     # currently served data comes from a mock provider and not the database.
     data_source: str = "mock"
 
+    # --- Phase 4: provider selection ---------------------------------------
+    # Which provider implementation backs the interfaces: ``mock`` (in-process,
+    # development/tests, default) or ``postgres`` (SQLAlchemy/PostgreSQL).
+    data_provider: str = "mock"
+    # PostgreSQL connection URL (e.g. postgresql+psycopg://user:pass@host/db).
+    # Required when data_provider="postgres"; never logged, never committed.
+    database_url: str | None = None
+
     # --- Stage 3: authentication ------------------------------------------
     # HMAC signing secret for JWT access tokens. The development default is a
     # clearly-labelled placeholder accepted only for local development; any
@@ -175,6 +183,21 @@ class Settings(BaseSettings):
             self.docs_enabled = self.is_local_environment
         return self
 
+    @field_validator("data_provider")
+    @classmethod
+    def _validate_data_provider(cls, value: str) -> str:
+        normalized = value.strip().casefold()
+        if normalized not in ("mock", "postgres"):
+            raise ValueError("data_provider must be one of: mock, postgres")
+        return normalized
+
+    @model_validator(mode="after")
+    def _validate_provider_configuration(self) -> Settings:
+        """The postgres provider is unusable without a database URL."""
+        if self.data_provider == "postgres" and not (self.database_url or "").strip():
+            raise ValueError("database_url must be set when data_provider is 'postgres'")
+        return self
+
     @model_validator(mode="after")
     def _validate_security_configuration(self) -> Settings:
         """Enforce a coherent password policy and reject insecure non-local setups.
@@ -206,6 +229,18 @@ class Settings(BaseSettings):
                 "seed_admin_email / seed_admin_password must not be set outside local development"
             )
         return self
+
+    @property
+    def effective_data_source(self) -> str:
+        """``meta.data_source`` label for the currently selected provider.
+
+        An explicitly configured ``data_source`` always wins; otherwise the
+        label follows ``data_provider`` so responses never mislabel the
+        postgres-backed dataset as mock (or vice versa).
+        """
+        if "data_source" in self.model_fields_set:
+            return self.data_source
+        return "database" if self.data_provider == "postgres" else "mock"
 
     @property
     def cors_origins_list(self) -> list[str]:
