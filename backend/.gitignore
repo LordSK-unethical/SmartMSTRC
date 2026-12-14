@@ -29,3 +29,11 @@ htmlcov/
 .vscode/
 *.swp
 .DS_Store
+passenger_app/build/
+passenger_app/.dart_tool/
+passenger_app/.flutter-plugins
+passenger_app/.flutter-plugins-dependencies
+passenger_app/.packages
+passenger_app/android/app/build/
+passenger_app/android/.gradle/
+passenger_app/android/local.properties

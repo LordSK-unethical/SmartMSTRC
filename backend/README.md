@@ -539,19 +539,31 @@ mypy app tests
   tell the data came from the mock provider. A PostgreSQL provider will report
   its own value without any endpoint change.
 
+## PostgreSQL integration (Phases 3–5, implemented)
+
+Set `DATA_PROVIDER=postgres` and `DATABASE_URL` (see `../docs/DATABASE_SETUP.md`)
+to serve the imported MSRTC dataset and persistent users from PostgreSQL
+instead of the mock providers. Responses then report `meta.data_source =
+"database"`. Setup: `alembic upgrade head`, then
+`python -m app.providers.postgres.importer --database-url … --dataset-dir …`
+(idempotent; 0 rejections on the canonical dataset), then run normally.
+New endpoints: `GET /journeys` (direct + one-transfer plans),
+`GET /services`, and PostgreSQL-backed `/trips`, `/tickets`, occupancy
+(mock mode answers 503 for operations). Full contracts:
+`../docs/PASSENGER_API_CONTRACT.md`; design: `../docs/DATABASE_DESIGN.md`.
+
 ## Out of scope
 
-The PostgreSQL integration (SQLAlchemy models, Alembic migrations, dataset
-importing, a persistent user/session store), refresh-token persistence, durable
-audit storage, conductor operational workflows and any deployment or cloud
-infrastructure (AWS, EC2, Docker, Nginx) are **out of scope** for this stage.
+Refresh-token persistence, durable audit storage, deployment/cloud
+infrastructure (AWS, EC2, Docker, Nginx), live GPS feeds and real payments
+remain out of scope (see `../docs/REMAINING_LIMITATIONS.md`).
 
-> **Mock authentication vs. future production authentication.** Today,
-> authentication is served entirely by the in-process mock user provider: users
-> are non-persistent and tokens are stateless. When the PostgreSQL workstream
-> lands, a database-backed `UserProvider` (and a token/session store for refresh
-> and revocation) will be bound in `app/api/deps.py`; the endpoints, services and
-> schemas do not change.
+> **Mock authentication vs. production authentication.** With
+> `DATA_PROVIDER=mock` (the default) authentication is served by the in-process
+> mock user provider: users are non-persistent and tokens are stateless. With
+> `DATA_PROVIDER=postgres` a database-backed `UserProvider` persists accounts
+> in PostgreSQL. Tokens remain stateless in both modes (no server-side
+> revocation store yet); endpoints, services and schemas are identical.
 
 ### Mock dataset
 
