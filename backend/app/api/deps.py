@@ -45,6 +45,7 @@ from app.services.depot_service import DepotService
 from app.services.district_service import DistrictService
 from app.services.division_service import DivisionService
 from app.services.fare_service import FareService
+from app.services.operations_service import OperationsService
 from app.services.route_service import RouteService
 from app.services.search_service import SearchService
 from app.services.stop_service import StopService
@@ -316,6 +317,32 @@ def get_admin_service(
     provider: Annotated[UserProvider, Depends(get_user_provider)],
 ) -> AdminService:
     return AdminService(provider)
+
+
+def get_operations_service(
+    settings: SettingsDep,
+    route_provider: Annotated[RouteProvider, Depends(get_route_provider)],
+    fare_provider: Annotated[FareProvider, Depends(get_fare_provider)],
+) -> OperationsService:
+    """Build the operations service, or a 503-raising one in mock mode."""
+    if settings.data_provider != "postgres":
+        return OperationsService()
+    from app.database.session import get_session_factory
+    from app.providers.postgres.operations_provider import (
+        PostgresOccupancyProvider,
+        PostgresTicketProvider,
+        PostgresTripProvider,
+    )
+
+    assert settings.database_url is not None  # validated in Settings
+    factory = get_session_factory(settings.database_url)
+    return OperationsService(
+        trips=PostgresTripProvider(factory),
+        tickets=PostgresTicketProvider(factory),
+        occupancy=PostgresOccupancyProvider(factory),
+        routes=route_provider,
+        fares=fare_provider,
+    )
 
 
 def get_page_params(

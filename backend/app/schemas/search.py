@@ -4,7 +4,13 @@ from __future__ import annotations
 
 from pydantic import BaseModel, Field
 
-from app.domain.models import CoordinateStatus, JourneyMatch, RouteStop, RouteType
+from app.domain.models import (
+    CoordinateStatus,
+    JourneyMatch,
+    JourneyPlan,
+    RouteStop,
+    RouteType,
+)
 
 
 class JourneyStop(BaseModel):
@@ -68,6 +74,46 @@ class JourneyResult(BaseModel):
             total_stops=match.total_stops,
             observed_service_count=match.observed_service_count,
         )
+
+
+class JourneyPlanResult(BaseModel):
+    """A one- or two-leg journey plan returned by ``GET /journeys``."""
+
+    leg_count: int = Field(description="Number of legs (1 = direct, 2 = one transfer).")
+    transfer_stop_id: str | None = Field(
+        default=None, description="Stop where the passenger changes route, when applicable."
+    )
+    total_intermediate_stops: int = Field(
+        description="Intermediate stops across all legs (transfer not counted)."
+    )
+    legs: list[JourneyResult] = Field(description="Ordered journey legs.")
+
+    @classmethod
+    def from_domain(cls, plan: JourneyPlan) -> JourneyPlanResult:
+        return cls(
+            leg_count=len(plan.legs),
+            transfer_stop_id=plan.transfer_stop_id,
+            total_intermediate_stops=plan.intermediate_count,
+            legs=[JourneyResult.from_domain(leg) for leg in plan.legs],
+        )
+
+
+class JourneysData(BaseModel):
+    """Payload returned by the journey planner endpoint."""
+
+    from_place: str = Field(serialization_alias="from", description="Requested origin text.")
+    to_place: str = Field(serialization_alias="to", description="Requested destination text.")
+    limit: int = Field(description="Maximum number of plans returned.")
+    max_legs: int = Field(description="Maximum legs considered (1 or 2).")
+    result_count: int = Field(description="Number of plans returned.")
+    results: list[JourneyPlanResult] = Field(description="Plans; direct journeys first.")
+    note: str | None = Field(
+        default=None,
+        description=(
+            "Set when no plan was found: the dataset may be incomplete for this "
+            "pair; no journey is invented."
+        ),
+    )
 
 
 class SearchData(BaseModel):

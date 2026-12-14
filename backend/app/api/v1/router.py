@@ -16,6 +16,8 @@ from app.api.v1.endpoints import (
     divisions,
     fares,
     health,
+    journeys,
+    operations,
     routes,
     search,
     services,
@@ -28,6 +30,9 @@ api_v1_router.include_router(health.router, prefix="/health", tags=["health"])
 api_v1_router.include_router(routes.router, prefix="/routes", tags=["routes"])
 api_v1_router.include_router(stops.router, prefix="/stops", tags=["stops"])
 api_v1_router.include_router(search.router, prefix="/search", tags=["search"])
+api_v1_router.include_router(journeys.router, prefix="/journeys", tags=["journeys"])
+api_v1_router.include_router(operations.trips_router, prefix="/trips", tags=["trips"])
+api_v1_router.include_router(operations.tickets_router, prefix="/tickets", tags=["tickets"])
 api_v1_router.include_router(services.router, prefix="/services", tags=["services"])
 api_v1_router.include_router(services.route_router, prefix="/routes", tags=["services"])
 api_v1_router.include_router(fares.router, prefix="/fares", tags=["fares"])

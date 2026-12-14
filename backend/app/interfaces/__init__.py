@@ -11,6 +11,7 @@ from app.interfaces.depot_provider import DepotProvider
 from app.interfaces.district_provider import DistrictProvider
 from app.interfaces.division_provider import DivisionProvider
 from app.interfaces.fare_provider import FareProvider
+from app.interfaces.operations_provider import OccupancyProvider, TicketProvider, TripProvider
 from app.interfaces.route_provider import RouteProvider
 from app.interfaces.service_provider import ServiceProvider
 from app.interfaces.stop_provider import StopProvider
@@ -24,5 +25,8 @@ __all__ = [
     "RouteProvider",
     "ServiceProvider",
     "StopProvider",
+    "OccupancyProvider",
+    "TicketProvider",
+    "TripProvider",
     "UserProvider",
 ]

@@ -424,6 +424,29 @@ class Depot:
 
 
 @dataclass(frozen=True, slots=True)
+class JourneyPlan:
+    """A complete origin→destination plan of one or two direct legs.
+
+    ``legs`` has length 1 for a direct journey or 2 when exactly one
+    transfer is required. The transfer stop is the destination of leg 1 and
+    the boarding stop of leg 2 (same ``stop_id``). No departure times are
+    asserted: legs are route-based suggestions over observed services.
+    """
+
+    legs: tuple[JourneyMatch, ...]
+
+    @property
+    def transfer_stop_id(self) -> str | None:
+        if len(self.legs) < 2:
+            return None
+        return self.legs[0].destination_stop.stop_id
+
+    @property
+    def intermediate_count(self) -> int:
+        return sum(len(leg.intermediate_stops) for leg in self.legs)
+
+
+@dataclass(frozen=True, slots=True)
 class JourneyMatch:
     """A valid journey from a boarding stop to a later destination stop.
 
@@ -493,3 +516,90 @@ class User:
     created_at: datetime
     updated_at: datetime
     source: str = "mock_provider"
+
+
+# --- Phase 5 operational foundations -------------------------------------- #
+# These records are backed by PostgreSQL only. In mock mode the operations
+# endpoints return 503 rather than pretending in-memory records are real.
+
+
+class TripStatus(StrEnum):
+    """Lifecycle states of a planned/operated trip."""
+
+    SCHEDULED = "scheduled"
+    BOARDING = "boarding"
+    DEPARTED = "departed"
+    COMPLETED = "completed"
+    CANCELLED = "cancelled"
+    BREAKDOWN = "breakdown"
+
+
+@dataclass(frozen=True, slots=True)
+class Trip:
+    """A single planned or operated run on a route."""
+
+    trip_id: str
+    route_id: str
+    status: TripStatus
+    service_id: str | None = None
+    vehicle_registration: str | None = None
+    conductor_user_id: str | None = None
+    planned_departure_at: datetime | None = None
+    actual_departure_at: datetime | None = None
+    created_by: str | None = None
+    created_at: datetime | None = None
+    updated_at: datetime | None = None
+
+
+class TicketStatus(StrEnum):
+    """Lifecycle states of a ticket record."""
+
+    ISSUED = "issued"
+    CANCELLED = "cancelled"
+    USED = "used"
+
+
+@dataclass(frozen=True, slots=True)
+class Ticket:
+    """A ticket record priced from an observed fare.
+
+    ``payment_status`` is ``not_integrated``: issuing a ticket record does
+    not claim any payment was taken (no payment integration exists).
+    """
+
+    ticket_id: str
+    passenger_user_id: str
+    route_id: str
+    status: TicketStatus
+    origin_stop_id: str | None = None
+    destination_stop_id: str | None = None
+    trip_id: str | None = None
+    fare_id: str | None = None
+    adult_count: int = 1
+    total_fare: float | None = None
+    currency: Currency | None = None
+    payment_status: str = "not_integrated"
+    issued_at: datetime | None = None
+    created_at: datetime | None = None
+
+
+class OccupancyKind(StrEnum):
+    """Whether a passenger count was observed or estimated."""
+
+    OBSERVED = "observed"
+    ESTIMATED = "estimated"
+
+
+@dataclass(frozen=True, slots=True)
+class OccupancyObservation:
+    """A headcount observation for a trip (never confirmed seat availability)."""
+
+    observation_id: str
+    trip_id: str
+    occupancy_count: int
+    kind: OccupancyKind
+    boarded_count: int | None = None
+    alighted_count: int | None = None
+    source: str = "conductor_manual"
+    recorded_by: str | None = None
+    recorded_at: datetime | None = None

@@ -13,6 +13,11 @@ dependencies = [
     "email-validator>=2.0,<3.0",
     "argon2-cffi>=23.1,<26.0",
     "PyJWT>=2.8,<3.0",
+    # Phase 4: PostgreSQL persistence (sync stack matching the sync provider
+    # contracts; see docs/OWNER_DECISIONS.md D-03).
+    "sqlalchemy>=2.0,<3.0",
+    "alembic>=1.13,<2.0",
+    "psycopg[binary]>=3.2,<4.0",
 ]
 
 [project.optional-dependencies]
@@ -41,6 +46,8 @@ src = ["app", "tests"]
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "B", "UP", "W", "C4", "SIM"]
+# migrations/env.py imports app models after Alembic config bootstrap, by design.
+per-file-ignores = { "migrations/env.py" = ["E402"] }
 
 [tool.ruff.format]
 quote-style = "double"
