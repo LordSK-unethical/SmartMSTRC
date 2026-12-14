@@ -1,0 +1,47 @@
+{
+  "success": true,
+  "message": "Demo headcounts retrieved successfully",
+  "data": [
+    {
+      "trip_id": "DEMO_TRIP_001",
+      "route_id": null,
+      "passengers_onboard": 12,
+      "vehicle_capacity": 52,
+      "occupancy_percentage": 23.1,
+      "crowding_level": "low",
+      "updated_at": "2026-12-15T00:00:00Z",
+      "source": "dummy_provider",
+      "is_demo": true,
+      "demo_note": "Simulated demonstration data from the dummy provider. This is not a real bus, trip or live count, and the estimated passengers aboard is not confirmed seat availability."
+    },
+    {
+      "trip_id": "DEMO_TRIP_002",
+      "route_id": null,
+      "passengers_onboard": 27,
+      "vehicle_capacity": 52,
+      "occupancy_percentage": 51.9,
+      "crowding_level": "moderate",
+      "updated_at": "2026-12-15T00:00:00Z",
+      "source": "dummy_provider",
+      "is_demo": true,
+      "demo_note": "Simulated demonstration data from the dummy provider. This is not a real bus, trip or live count, and the estimated passengers aboard is not confirmed seat availability."
+    },
+    {
+      "trip_id": "DEMO_TRIP_003",
+      "route_id": null,
+      "passengers_onboard": 47,
+      "vehicle_capacity": 52,
+      "occupancy_percentage": 90.4,
+      "crowding_level": "high",
+      "updated_at": "2026-12-15T00:00:00Z",
+      "source": "dummy_provider",
+      "is_demo": true,
+      "demo_note": "Simulated demonstration data from the dummy provider. This is not a real bus, trip or live count, and the estimated passengers aboard is not confirmed seat availability."
+    }
+  ],
+  "meta": {
+    "request_id": "5a808db0-266b-4ef2-a0ad-5b613203acf5",
+    "pagination": null,
+    "data_source": "database"
+  }
+}

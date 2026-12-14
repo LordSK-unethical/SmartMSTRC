@@ -1,0 +1,20 @@
+{
+  "success": true,
+  "message": "Profile retrieved successfully",
+  "data": {
+    "user_id": "USR_7D911BE723214472",
+    "email": "integration.passenger@example.com",
+    "full_name": "Integration Passenger",
+    "phone": "9123456780",
+    "role": "passenger",
+    "status": "active",
+    "created_at": "2026-12-15T04:34:50.741249+05:30",
+    "updated_at": "2026-12-15T04:34:50.741249+05:30",
+    "data_source": "postgres"
+  },
+  "meta": {
+    "request_id": "23fe3cc1-4d1a-49fd-8664-9189f4c5752f",
+    "pagination": null,
+    "data_source": "database"
+  }
+}

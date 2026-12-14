@@ -1,0 +1,24 @@
+{
+  "success": true,
+  "message": "Ticket issued successfully",
+  "data": {
+    "ticket_id": "TKT_3A8E218F70184DC8",
+    "passenger_user_id": "USR_7D911BE723214472",
+    "route_id": "RTE_NP_NASHIK_CBS_NANDURBAR_996797",
+    "status": "issued",
+    "origin_stop_id": "STOP_NP_70436_NASHIK_CBS",
+    "destination_stop_id": "STOP_NP_60272_NANDURBAR",
+    "trip_id": null,
+    "fare_id": "FARE_000A74",
+    "adult_count": 2,
+    "total_fare": 1160.0,
+    "currency": "INR",
+    "payment_status": "not_integrated",
+    "issued_at": "2026-12-15T04:34:59.671226+05:30"
+  },
+  "meta": {
+    "request_id": "7bce6ab9-b3d4-4e20-8a19-353cf3952fc7",
+    "pagination": null,
+    "data_source": "database"
+  }
+}

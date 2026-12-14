@@ -1,12 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
+import '../../core/design_system/app_motion.dart';
 import '../../core/design_system/app_tokens.dart';
-import '../../prototype/data/demo_data.dart';
-import '../../prototype/repositories/demo_repository.dart';
+import '../../core/errors/api_exception.dart';
+import '../../core/network/api_repository.dart';
+import '../../shared/models/models.dart';
 import '../../shared/widgets/common_widgets.dart';
 import '../../shared/widgets/motion.dart';
-import '../../core/design_system/app_motion.dart';
 import 'route_detail_screen.dart';
 
 class RoutesScreen extends StatefulWidget {
@@ -20,7 +21,8 @@ class _RoutesScreenState extends State<RoutesScreen> {
   final _ctrl = TextEditingController();
   String _q = '';
   bool _loading = true;
-  List<DemoRoute> _routes = const [];
+  String? _error;
+  List<RouteSummary> _routes = const [];
 
   @override
   void initState() {
@@ -29,12 +31,19 @@ class _RoutesScreenState extends State<RoutesScreen> {
   }
 
   Future<void> _load() async {
-    setState(() => _loading = true);
-    final repo = context.read<DemoRepository>();
-    await Future<void>.delayed(const Duration(milliseconds: 350));
-    final routes = repo.searchRoutes(_q);
-    if (!mounted) return;
-    setState(() { _routes = routes; _loading = false; });
+    setState(() { _loading = true; _error = null; });
+    try {
+      final api = context.read<ApiRepository>();
+      final routes = await api.listRoutes(search: _q);
+      if (!mounted) return;
+      setState(() { _routes = routes; _loading = false; });
+    } catch (e) {
+      if (!mounted) return;
+      setState(() {
+        _loading = false;
+        _error = e is ApiException ? e.userMessage : 'Could not load routes.';
+      });
+    }
   }
 
   @override
@@ -54,13 +63,14 @@ class _RoutesScreenState extends State<RoutesScreen> {
               prefixIcon: const Icon(Icons.search),
               suffixIcon: _ctrl.text.isEmpty ? null : IconButton(icon: const Icon(Icons.clear), onPressed: () { _ctrl.clear(); setState(() => _q=''); _load(); }),
             ),
-            onChanged: (v) { setState(() => _q = v); },
+            onChanged: (v) => setState(() => _q = v),
             onSubmitted: (_) => _load(),
+            textInputAction: TextInputAction.search,
           ),
         ),
         const Padding(
           padding: EdgeInsets.symmetric(horizontal: AppSpacing.md),
-          child: StatusBanner(message: 'Demo route records for UI review. Not live schedules or official availability.', icon: Icons.info_outline),
+          child: StatusBanner(message: 'Route data loaded from the Smart MSRTC backend. Missing fields are shown as not available.', icon: Icons.info_outline),
         ),
         const SizedBox(height: AppSpacing.sm),
         Expanded(
@@ -70,36 +80,67 @@ class _RoutesScreenState extends State<RoutesScreen> {
             switchOutCurve: AppMotion.exit,
             child: _loading
                 ? const SkeletonList(key: ValueKey('loading'))
-                : _routes.isEmpty
-                    ? const EmptyView(key: ValueKey('empty'), icon: Icons.alt_route, title: 'No routes found', message: 'Try a different search term.')
-                    : RefreshIndicator(
-                        key: ValueKey('routes-${_routes.length}-$_q'),
-                        onRefresh: _load,
-                        child: ListView.separated(
-                          padding: const EdgeInsets.all(AppSpacing.page),
-                          itemCount: _routes.length,
-                          separatorBuilder: (_, __) => const SizedBox(height: AppSpacing.sm),
-                          itemBuilder: (context, i) {
-                            final r = _routes[i];
-                            return StaggeredReveal(
-                              index: i,
-                              child: Card(child: ListTile(
-                                leading: CircleAvatar(backgroundColor: Theme.of(context).colorScheme.primary.withOpacity(0.1), child: Icon(Icons.directions_bus, color: Theme.of(context).colorScheme.primary)),
-                                title: Text(r.name),
-                                subtitle: Text('${r.origin} → ${r.destination}\n${r.type ?? 'Route'} • ${r.distanceKm?.toStringAsFixed(0) ?? '-'} km • ${r.stops.length} stops'),
-                                isThreeLine: true,
-                                trailing: const Icon(Icons.chevron_right),
-                                onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => RouteDetailScreen(routeId: r.id))),
-                              )),
-                            );
-                          },
-                        ),
-                      ),
+                : _error != null
+                    ? _ErrorState(key: const ValueKey('error'), message: _error!, onRetry: _load)
+                    : _routes.isEmpty
+                        ? const EmptyView(key: ValueKey('empty'), icon: Icons.alt_route, title: 'No routes found', message: 'Try a different search term.')
+                        : RefreshIndicator(
+                            key: ValueKey('routes-${_routes.length}-$_q'),
+                            onRefresh: _load,
+                            child: ListView.separated(
+                              padding: const EdgeInsets.all(AppSpacing.page),
+                              itemCount: _routes.length,
+                              separatorBuilder: (_, __) => const SizedBox(height: AppSpacing.sm),
+                              itemBuilder: (context, i) {
+                                final r = _routes[i];
+                                final subtitle = [
+                                  '${r.origin} → ${r.destination}',
+                                  [
+                                    if (r.routeType != null && r.routeType!.isNotEmpty) r.routeType,
+                                    if (r.routeDistanceKm != null) '${r.routeDistanceKm!.toStringAsFixed(0)} km',
+                                    if (r.stopCount != null) '${r.stopCount} stops',
+                                  ].whereType<String>().join(' • '),
+                                ].where((e) => e.isNotEmpty).join('\n');
+                                return StaggeredReveal(
+                                  index: i,
+                                  child: Card(child: ListTile(
+                                    leading: CircleAvatar(backgroundColor: Theme.of(context).colorScheme.primary.withOpacity(0.1), child: Icon(Icons.directions_bus, color: Theme.of(context).colorScheme.primary)),
+                                    title: Text(r.title),
+                                    subtitle: Text(subtitle),
+                                    isThreeLine: true,
+                                    trailing: const Icon(Icons.chevron_right),
+                                    onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => RouteDetailScreen(routeId: r.routeId, initial: r))),
+                                  )),
+                                );
+                              },
+                            ),
+                          ),
           ),
         ),
       ],
     );
     if (widget.embedded) return body;
     return Scaffold(appBar: AppBar(title: const Text('Routes')), body: AppPage(child: body));
+  }
+}
+
+class _ErrorState extends StatelessWidget {
+  const _ErrorState({super.key, required this.message, required this.onRetry});
+  final String message;
+  final VoidCallback onRetry;
+  @override
+  Widget build(BuildContext context) {
+    return Center(
+      child: Padding(
+        padding: const EdgeInsets.all(AppSpacing.xl),
+        child: Column(mainAxisSize: MainAxisSize.min, children: [
+          Icon(Icons.cloud_off_outlined, size: 48, color: Theme.of(context).colorScheme.outline),
+          const SizedBox(height: AppSpacing.md),
+          Text(message, textAlign: TextAlign.center),
+          const SizedBox(height: AppSpacing.md),
+          FilledButton.icon(onPressed: onRetry, icon: const Icon(Icons.refresh), label: const Text('Retry')),
+        ]),
+      ),
+    );
   }
 }

@@ -9,6 +9,7 @@ class PreferencesStore {
   static const _localeKey = 'smrt.locale';
   static const _onboardedKey = 'smrt.onboarded';
   static const _recentSearchesKey = 'smrt.recentSearches';
+  static const _apiBaseKey = 'smrt.apiBaseUrl';
 
   static Future<PreferencesStore> load() async {
     final prefs = await SharedPreferences.getInstance();
@@ -48,8 +49,7 @@ class PreferencesStore {
   bool get onboarded => _prefs.getBool(_onboardedKey) ?? false;
   Future<void> setOnboarded(bool value) => _prefs.setBool(_onboardedKey, value);
 
-  List<String> get recentSearches =>
-      _prefs.getStringList(_recentSearchesKey) ?? const [];
+  List<String> get recentSearches => _prefs.getStringList(_recentSearchesKey) ?? const [];
 
   Future<void> saveRecentSearch(String from, String to) async {
     final entry = '$from → $to';
@@ -60,4 +60,7 @@ class PreferencesStore {
   Future<void> clearRecentSearches() async {
     await _prefs.remove(_recentSearchesKey);
   }
+
+  String? get apiBaseUrl => _prefs.getString(_apiBaseKey);
+  Future<void> setApiBaseUrl(String value) => _prefs.setString(_apiBaseKey, value);
 }

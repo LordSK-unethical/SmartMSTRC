@@ -218,36 +218,6 @@ class DemoData {
       unread: false,
     ),
   ];
-
-  static const List<DemoTicket> tickets = [
-    DemoTicket(
-      id: 'DEMO-TKT-001',
-      route: 'Pune Swargate → Mumbai Dadar',
-      dateLabel: 'Sample date',
-      passenger: 'Demo Passenger',
-      status: 'Upcoming (demo)',
-      seats: '1 seat (sample)',
-      note: 'Demonstration record only — not a valid ticket.',
-    ),
-    DemoTicket(
-      id: 'DEMO-TKT-000',
-      route: 'Pune Swargate → Satara',
-      dateLabel: 'Past (sample)',
-      passenger: 'Demo Passenger',
-      status: 'Completed (demo)',
-      seats: '1 seat (sample)',
-      note: 'Demonstration record only — not a valid ticket.',
-    ),
-  ];
-
-  static const List<String> popularDestinations = [
-    'Mumbai Dadar',
-    'Pune Swargate',
-    'Nashik CBS',
-    'Kolhapur CBS',
-    'Aurangabad CBS',
-    'Nagpur CBS',
-  ];
 }
 
 class DemoStop {
@@ -320,23 +290,4 @@ class DemoNotification {
   final String timeLabel;
   final String kind;
   final bool unread;
-}
-
-class DemoTicket {
-  const DemoTicket({
-    required this.id,
-    required this.route,
-    required this.dateLabel,
-    required this.passenger,
-    required this.status,
-    required this.seats,
-    required this.note,
-  });
-  final String id;
-  final String route;
-  final String dateLabel;
-  final String passenger;
-  final String status;
-  final String seats;
-  final String note;
 }

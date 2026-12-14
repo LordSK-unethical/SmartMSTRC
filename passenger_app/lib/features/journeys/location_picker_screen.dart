@@ -1,13 +1,21 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
 import '../../core/design_system/app_tokens.dart';
-import '../../prototype/data/demo_data.dart';
-import '../../prototype/repositories/demo_repository.dart';
+import '../../core/errors/api_exception.dart';
+import '../../core/network/api_repository.dart';
+import '../../shared/models/models.dart';
 import '../../shared/widgets/common_widgets.dart';
 
+/// Picks a stop from the backend. Returns the chosen [StopSummary].
+///
+/// Empty query shows backend stops as suggestions. Typing runs a debounced
+/// backend search; only the latest request may update the list.
 class LocationPickerScreen extends StatefulWidget {
   const LocationPickerScreen({super.key, required this.title, this.initialQuery = ''});
+
   final String title;
   final String initialQuery;
 
@@ -17,26 +25,70 @@ class LocationPickerScreen extends StatefulWidget {
 
 class _LocationPickerScreenState extends State<LocationPickerScreen> {
   late final TextEditingController _ctrl = TextEditingController(text: widget.initialQuery);
-  String _q = '';
+  Timer? _debounce;
+  int _requestId = 0;
+  String _query = '';
+  bool _loading = true;
+  String? _error;
+  List<StopSummary> _stops = const [];
 
   @override
   void initState() {
     super.initState();
-    _q = widget.initialQuery;
+    _query = widget.initialQuery.trim();
+    _load();
   }
 
   @override
   void dispose() {
+    _debounce?.cancel();
     _ctrl.dispose();
     super.dispose();
   }
 
+  void _onChanged(String value) {
+    setState(() => _query = value.trim());
+    _debounce?.cancel();
+    _debounce = Timer(const Duration(milliseconds: 300), _load);
+  }
+
+  void _clear() {
+    _ctrl.clear();
+    _onChanged('');
+  }
+
+  Future<void> _load() async {
+    final id = ++_requestId;
+    final query = _query;
+    setState(() {
+      _loading = true;
+      _error = null;
+    });
+    try {
+      final api = context.read<ApiRepository>();
+      final stops = query.isEmpty
+          ? await api.listStops(limit: 8)
+          : await api.searchStops(query, limit: 20);
+      if (!mounted || id != _requestId) return;
+      setState(() {
+        _stops = stops.where((s) => s.hasName).toList();
+        _loading = false;
+      });
+    } catch (e) {
+      if (!mounted || id != _requestId) return;
+      setState(() {
+        _stops = const [];
+        _loading = false;
+        _error = e is ApiException ? e.userMessage : 'Could not load stops.';
+      });
+    }
+  }
+
   @override
   Widget build(BuildContext context) {
-    final repo = context.read<DemoRepository>();
-    final results = repo.searchStops(_q);
-    final recent = DemoData.stops.take(4).toList();
     final scheme = Theme.of(context).colorScheme;
+    final showingSuggestions = _query.isEmpty;
+
     return Scaffold(
       appBar: AppBar(
         title: Text(widget.title),
@@ -45,8 +97,8 @@ class _LocationPickerScreenState extends State<LocationPickerScreen> {
             IconButton(
               tooltip: 'Clear',
               icon: const Icon(Icons.clear),
-              onPressed: () => setState(() { _ctrl.clear(); _q = ''; }),
-            )
+              onPressed: _clear,
+            ),
         ],
       ),
       body: Column(
@@ -56,62 +108,66 @@ class _LocationPickerScreenState extends State<LocationPickerScreen> {
             child: TextField(
               controller: _ctrl,
               autofocus: true,
+              textInputAction: TextInputAction.search,
               decoration: const InputDecoration(
                 labelText: 'Search stop or place',
                 hintText: 'e.g. Pune Swargate',
                 prefixIcon: Icon(Icons.search),
               ),
-              onChanged: (v) => setState(() => _q = v),
+              onChanged: _onChanged,
+              onSubmitted: (_) => _load(),
             ),
           ),
-          if (_q.trim().isEmpty)
-            Padding(
-              padding: const EdgeInsets.symmetric(horizontal: AppSpacing.md),
-              child: Align(
-                alignment: Alignment.centerLeft,
-                child: Text('Suggested stops', style: Theme.of(context).textTheme.titleSmall),
+          Padding(
+            padding: const EdgeInsets.symmetric(horizontal: AppSpacing.md),
+            child: Align(
+              alignment: Alignment.centerLeft,
+              child: Text(
+                showingSuggestions ? 'Suggested stops' : 'Matching stops',
+                style: Theme.of(context).textTheme.titleSmall,
               ),
             ),
+          ),
           Expanded(
-            child: _q.trim().isEmpty
-                ? ListView(
-                    children: [
-                      for (final s in recent)
-                        ListTile(
-                          leading: Icon(Icons.history, color: scheme.onSurfaceVariant),
-                          title: Text(s.name),
-                          subtitle: Text(s.subtitle.isEmpty ? 'Maharashtra' : s.subtitle),
-                          onTap: () => Navigator.of(context).pop(s),
+            child: _loading
+                ? const Center(child: CircularProgressIndicator())
+                : _error != null
+                    ? Padding(
+                        padding: const EdgeInsets.all(AppSpacing.page),
+                        child: Column(
+                          mainAxisSize: MainAxisSize.min,
+                          children: [
+                            StatusBanner(message: _error!, icon: Icons.cloud_off_outlined, color: scheme.error),
+                            const SizedBox(height: AppSpacing.sm),
+                            OutlinedButton(onPressed: _load, child: const Text('Retry')),
+                          ],
                         ),
-                      const Padding(
-                        padding: EdgeInsets.all(AppSpacing.md),
-                        child: StatusBanner(
-                          message: 'Stop list is local demonstration data for this UI/UX milestone.',
-                          icon: Icons.info_outline,
-                        ),
-                      ),
-                    ],
-                  )
-                : results.isEmpty
-                    ? const EmptyView(
-                        icon: Icons.search_off,
-                        title: 'No matching stop',
-                        message: 'Try a different name. This prototype searches local sample stops only.',
                       )
-                    : ListView.separated(
-                        itemCount: results.length,
-                        separatorBuilder: (_, __) => const Divider(height: 1),
-                        itemBuilder: (context, i) {
-                          final s = results[i];
-                          return ListTile(
-                            leading: Icon(Icons.location_on_outlined, color: scheme.primary),
-                            title: Text(s.name),
-                            subtitle: Text(s.subtitle.isEmpty ? 'Maharashtra' : s.subtitle),
-                            trailing: s.nameMr != null ? Text(s.nameMr!, style: TextStyle(color: scheme.onSurfaceVariant)) : null,
-                            onTap: () => Navigator.of(context).pop(s),
-                          );
-                        },
-                      ),
+                    : _stops.isEmpty
+                        ? EmptyView(
+                            icon: Icons.search_off,
+                            title: showingSuggestions ? 'No stops available' : 'No matching stop',
+                            message: showingSuggestions
+                                ? 'The backend returned no stops to suggest.'
+                                : 'Try a different name or spelling.',
+                          )
+                        : ListView.separated(
+                            itemCount: _stops.length,
+                            separatorBuilder: (_, __) => const Divider(height: 1),
+                            itemBuilder: (context, i) {
+                              final s = _stops[i];
+                              final subtitle = [s.district, s.stopType]
+                                  .whereType<String>()
+                                  .where((e) => e.isNotEmpty)
+                                  .join(' • ');
+                              return ListTile(
+                                leading: Icon(Icons.location_on_outlined, color: scheme.primary),
+                                title: Text(s.displayName),
+                                subtitle: Text(subtitle.isEmpty ? 'District not recorded' : subtitle),
+                                onTap: () => Navigator.of(context).pop(s),
+                              );
+                            },
+                          ),
           ),
         ],
       ),

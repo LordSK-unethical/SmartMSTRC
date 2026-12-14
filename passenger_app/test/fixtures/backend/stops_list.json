@@ -1,0 +1,96 @@
+{
+  "success": true,
+  "message": "Stops retrieved successfully",
+  "data": [
+    {
+      "stop_id": "STOP_ACMR_02747D",
+      "name": "ठाणे (रेल्वे स्टेशन )",
+      "stop_type": "bus_stand",
+      "district": null,
+      "taluka": null,
+      "city_or_town": null,
+      "state": "Maharashtra",
+      "has_coordinates": false,
+      "latitude": null,
+      "longitude": null,
+      "coordinate_status": "unavailable",
+      "verification_status": "official_verified",
+      "is_passenger_stop": true,
+      "is_depot": false
+    },
+    {
+      "stop_id": "STOP_ACMR_046430",
+      "name": "मुंबई सेन्ट्रल",
+      "stop_type": "bus_stand",
+      "district": null,
+      "taluka": null,
+      "city_or_town": null,
+      "state": "Maharashtra",
+      "has_coordinates": false,
+      "latitude": null,
+      "longitude": null,
+      "coordinate_status": "unavailable",
+      "verification_status": "official_verified",
+      "is_passenger_stop": true,
+      "is_depot": false
+    },
+    {
+      "stop_id": "STOP_ACMR_05E9EB",
+      "name": "काकडी विमंटल",
+      "stop_type": "bus_stand",
+      "district": null,
+      "taluka": null,
+      "city_or_town": null,
+      "state": "Maharashtra",
+      "has_coordinates": false,
+      "latitude": null,
+      "longitude": null,
+      "coordinate_status": "unavailable",
+      "verification_status": "official_verified",
+      "is_passenger_stop": true,
+      "is_depot": false
+    },
+    {
+      "stop_id": "STOP_ACMR_09DC89",
+      "name": "पुणे- शिवाजीनगर",
+      "stop_type": "bus_stand",
+      "district": null,
+      "taluka": null,
+      "city_or_town": null,
+      "state": "Maharashtra",
+      "has_coordinates": false,
+      "latitude": null,
+      "longitude": null,
+      "coordinate_status": "unavailable",
+      "verification_status": "official_verified",
+      "is_passenger_stop": true,
+      "is_depot": false
+    },
+    {
+      "stop_id": "STOP_ACMR_0FCA7C",
+      "name": "पुणे (स्वारगेट )",
+      "stop_type": "bus_stand",
+      "district": "Raigad",
+      "taluka": null,
+      "city_or_town": null,
+      "state": "Maharashtra",
+      "has_coordinates": false,
+      "latitude": null,
+      "longitude": null,
+      "coordinate_status": "unavailable",
+      "verification_status": "official_verified",
+      "is_passenger_stop": true,
+      "is_depot": false
+    }
+  ],
+  "meta": {
+    "request_id": "2f0c5c14-e758-41cf-a49b-9c15676be8f6",
+    "pagination": {
+      "page": 1,
+      "page_size": 5,
+      "total": 8116,
+      "total_pages": 1624
+    },
+    "data_source": "database"
+  }
+}

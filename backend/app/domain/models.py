@@ -603,3 +603,72 @@ class OccupancyObservation:
     source: str = "conductor_manual"
     recorded_by: str | None = None
     recorded_at: datetime | None = None
+
+
+# --- Headcount snapshots (dummy provider first; PostgreSQL later) ----------- #
+# A snapshot is the passenger-facing "estimated passengers aboard" value for
+# one trip. It is an estimate, never confirmed seat availability. The first
+# implementation is served by an explicitly simulated dummy provider
+# (``is_demo=True``); a real provider will compute the same record from
+# conductor boarding/alighting events for real trips.
+
+
+class CrowdingLevel(StrEnum):
+    """Passenger-facing crowding category derived from occupancy percentage."""
+
+    LOW = "low"
+    MODERATE = "moderate"
+    HIGH = "high"
+
+
+#: Occupancy percentage at or above which a bus counts as moderately crowded.
+MODERATE_OCCUPANCY_PERCENTAGE = 40.0
+#: Occupancy percentage at or above which a bus counts as highly crowded.
+HIGH_OCCUPANCY_PERCENTAGE = 75.0
+
+
+def crowding_level_for(occupancy_percentage: float) -> CrowdingLevel:
+    """Classify an occupancy percentage (0–100) into a crowding level."""
+    if occupancy_percentage >= HIGH_OCCUPANCY_PERCENTAGE:
+        return CrowdingLevel.HIGH
+    if occupancy_percentage >= MODERATE_OCCUPANCY_PERCENTAGE:
+        return CrowdingLevel.MODERATE
+    return CrowdingLevel.LOW
+
+
+@dataclass(frozen=True, slots=True)
+class HeadcountSnapshot:
+    """Estimated passengers aboard one trip at ``updated_at``.
+
+    ``passengers_onboard`` is an estimate of people currently on the bus. It
+    is not a seat-availability figure and must never be sold or presented as
+    one. ``vehicle_capacity`` is the demo-defined (later: vehicle-record)
+    capacity the estimate is measured against.
+    """
+
+    trip_id: str
+    passengers_onboard: int
+    vehicle_capacity: int
+    updated_at: datetime
+    route_id: str | None = None
+    source: str = "dummy_provider"
+    is_demo: bool = True
+
+    def __post_init__(self) -> None:
+        if not self.trip_id.strip():
+            raise ValueError("trip_id must not be empty.")
+        if self.vehicle_capacity <= 0:
+            raise ValueError("vehicle_capacity must be greater than zero.")
+        if self.passengers_onboard < 0:
+            raise ValueError("passengers_onboard must not be negative.")
+        if self.passengers_onboard > self.vehicle_capacity:
+            raise ValueError("passengers_onboard must not exceed vehicle_capacity.")
+
+    @property
+    def occupancy_percentage(self) -> float:
+        """Occupancy as a percentage (one decimal place) of capacity."""
+        return round(100.0 * self.passengers_onboard / self.vehicle_capacity, 1)
+
+    @property
+    def crowding_level(self) -> CrowdingLevel:
+        return crowding_level_for(self.occupancy_percentage)

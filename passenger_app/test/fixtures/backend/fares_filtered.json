@@ -1,0 +1,64 @@
+{
+  "success": true,
+  "message": "Fares retrieved successfully",
+  "data": [
+    {
+      "fare_id": "FARE_000A74",
+      "route_id": "RTE_NP_NASHIK_CBS_NANDURBAR_996797",
+      "origin_stop_id": "STOP_NP_70436_NASHIK_CBS",
+      "origin_name": "NASHIK CBS",
+      "destination_stop_id": "STOP_NP_60272_NANDURBAR",
+      "destination_name": "NANDURBAR",
+      "service_category": "SHIVSHAHI",
+      "bus_type": "SHIVSHAHI",
+      "adult_fare": 580.0,
+      "child_fare": null,
+      "currency": "INR",
+      "observation_date": "2026-12-03",
+      "validity_period": "date_specific_observation",
+      "verification_status": "official_observed"
+    },
+    {
+      "fare_id": "FARE_DDA947",
+      "route_id": "RTE_NP_NASHIK_CBS_NANDURBAR_996797",
+      "origin_stop_id": "STOP_NP_70436_NASHIK_CBS",
+      "origin_name": "NASHIK CBS",
+      "destination_stop_id": "STOP_NP_60272_NANDURBAR",
+      "destination_name": "NANDURBAR",
+      "service_category": "ELECTRIC BUS 12",
+      "bus_type": "ELECTRIC BUS 12",
+      "adult_fare": 615.0,
+      "child_fare": null,
+      "currency": "INR",
+      "observation_date": "2026-12-03",
+      "validity_period": "date_specific_observation",
+      "verification_status": "official_observed"
+    },
+    {
+      "fare_id": "FARE_F7FA8A",
+      "route_id": "RTE_NP_NASHIK_CBS_NANDURBAR_996797",
+      "origin_stop_id": "STOP_NP_70436_NASHIK_CBS",
+      "origin_name": "NASHIK CBS",
+      "destination_stop_id": "STOP_NP_60272_NANDURBAR",
+      "destination_name": "NANDURBAR",
+      "service_category": "ORDINARY",
+      "bus_type": "ORDINARY",
+      "adult_fare": 440.0,
+      "child_fare": null,
+      "currency": "INR",
+      "observation_date": "2026-12-03",
+      "validity_period": "date_specific_observation",
+      "verification_status": "official_observed"
+    }
+  ],
+  "meta": {
+    "request_id": "8868eb65-22c2-4b5b-bc20-17be491f4948",
+    "pagination": {
+      "page": 1,
+      "page_size": 5,
+      "total": 3,
+      "total_pages": 1
+    },
+    "data_source": "database"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "success": true,
+  "message": "Stop search completed successfully",
+  "data": [
+    {
+      "stop_id": "STOP_BHIMASHANKAR_DARSHAN_PORTAL_93419_BS",
+      "name": "BHIMASHANKAR DARSHAN",
+      "stop_type": "bus_station",
+      "district": "Pune",
+      "taluka": "Ambegaon",
+      "city_or_town": "Ambegaon",
+      "state": "Maharashtra",
+      "has_coordinates": false,
+      "latitude": null,
+      "longitude": null,
+      "coordinate_status": "unavailable",
+      "verification_status": "unverified",
+      "is_passenger_stop": true,
+      "is_depot": false
+    },
+    {
+      "stop_id": "STOP_BSD_KOLHAPUR_KOLHAPUR_PUNE_MUMBAI_STATION",
+      "name": "Kolhapur-(Pune - Mumbai Station",
+      "stop_type": "bus_station",
+      "district": "Kolhapur",
+      "taluka": null,
+      "city_or_town": "Kolhapur-(Pune - Mumbai Station",
+      "state": "Maharashtra",
+      "has_coordinates": false,
+      "latitude": null,
+      "longitude": null,
+      "coordinate_status": "unavailable",
+      "verification_status": "official_verified",
+      "is_passenger_stop": true,
+      "is_depot": false
+    },
+    {
+      "stop_id": "STOP_BSD_PUNE_POUD",
+      "name": "Poud",
+      "stop_type": "bus_station",
+      "district": "Pune",
+      "taluka": null,
+      "city_or_town": "Poud",
+      "state": "Maharashtra",
+      "has_coordinates": false,
+      "latitude": null,
+      "longitude": null,
+      "coordinate_status": "unavailable",
+      "verification_status": "official_verified",
+      "is_passenger_stop": true,
+      "is_depot": false
+    },
+    {
+      "stop_id": "STOP_BSD_PUNE_TELEGAON",
+      "name": "Telegaon",
+      "stop_type": "bus_station",
+      "district": "Pune",
+      "taluka": null,
+      "city_or_town": "Telegaon",
+      "state": "Maharashtra",
+      "has_coordinates": false,
+      "latitude": null,
+      "longitude": null,
+      "coordinate_status": "unavailable",
+      "verification_status": "official_verified",
+      "is_passenger_stop": true,
+      "is_depot": false
+    },
+    {
+      "stop_id": "STOP_CHINCHWAD_HAVELI_BS",
+      "name": "CHINCHWAD",
+      "stop_type": "bus_station",
+      "district": "Pune",
+      "taluka": "Chinchwad",
+      "city_or_town": "Chinchwad",
+      "state": "Maharashtra",
+      "has_coordinates": false,
+      "latitude": null,
+      "longitude": null,
+      "coordinate_status": "unavailable",
+      "verification_status": "unverified",
+      "is_passenger_stop": true,
+      "is_depot": false
+    }
+  ],
+  "meta": {
+    "request_id": "e3bd3901-2c93-4247-b342-b42f136035ba",
+    "pagination": {
+      "page": 1,
+      "page_size": 5,
+      "total": 410,
+      "total_pages": 82
+    },
+    "data_source": "database"
+  }
+}

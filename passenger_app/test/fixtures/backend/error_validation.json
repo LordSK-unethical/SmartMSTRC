@@ -1,0 +1,17 @@
+{
+  "success": false,
+  "message": "Request validation failed",
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "details": [
+      {
+        "location": [
+          "query",
+          "from"
+        ],
+        "message": "String should have at least 1 character",
+        "type": "string_too_short"
+      }
+    ]
+  }
+}

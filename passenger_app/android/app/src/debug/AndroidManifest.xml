@@ -4,4 +4,9 @@
          to allow setting breakpoints, to provide hot reload, etc.
     -->
     <uses-permission android:name="android.permission.INTERNET"/>
+    <!-- Cleartext HTTP is allowed only in debug and profile builds, so the local
+         development backend (10.0.2.2 emulator, adb reverse, LAN) can be reached.
+         Release builds keep cleartext blocked and require https:// (see
+         docs/FLUTTER_BACKEND_INTEGRATION_RUNBOOK.md). -->
+    <application android:usesCleartextTraffic="true"/>
 </manifest>

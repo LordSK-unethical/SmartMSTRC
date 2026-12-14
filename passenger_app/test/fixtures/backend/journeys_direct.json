@@ -1,0 +1,835 @@
+{
+  "success": true,
+  "message": "Journey planning completed successfully",
+  "data": {
+    "from": "बोरीवली",
+    "to": "स्वारगेट",
+    "limit": 10,
+    "max_legs": 2,
+    "result_count": 10,
+    "results": [
+      {
+        "leg_count": 1,
+        "transfer_stop_id": null,
+        "total_intermediate_stops": 0,
+        "legs": [
+          {
+            "route_id": "RTE_AC-S_2C3D29",
+            "route_name": "बोरीवली - स्वारगेट",
+            "route_type": "ac_express",
+            "boarding_stop": {
+              "stop_sequence": 1,
+              "stop_id": "STOP_ACMR_9C215D",
+              "stop_name": "बोरीवली",
+              "district": "Thane",
+              "latitude": null,
+              "longitude": null,
+              "coordinate_status": "unavailable"
+            },
+            "destination_stop": {
+              "stop_sequence": 2,
+              "stop_id": "STOP_ACMR_18D5EC",
+              "stop_name": "स्वारगेट",
+              "district": null,
+              "latitude": null,
+              "longitude": null,
+              "coordinate_status": "unavailable"
+            },
+            "boarding_sequence": 1,
+            "destination_sequence": 2,
+            "intermediate_stops": [],
+            "total_stops": 2,
+            "observed_service_count": 0
+          }
+        ]
+      },
+      {
+        "leg_count": 1,
+        "transfer_stop_id": null,
+        "total_intermediate_stops": 0,
+        "legs": [
+          {
+            "route_id": "RTE_NP_BORIVALI_SUKUR_SWARGATE_PUNE_06F540",
+            "route_name": "BORIVALI NANCY COLONY TO SWARGATE, PUNE VIA BALEWADI",
+            "route_type": "interdistrict",
+            "boarding_stop": {
+              "stop_sequence": 1,
+              "stop_id": "STOP_NP_5312_BORIVALI_SUKURWADI",
+              "stop_name": "BORIVALI SUKURWADI",
+              "district": "Mumbai Suburban",
+              "latitude": null,
+              "longitude": null,
+              "coordinate_status": "unavailable"
+            },
+            "destination_stop": {
+              "stop_sequence": 2,
+              "stop_id": "STOP_PUNE_SWARGATE_BS",
+              "stop_name": "Pune - Swargate",
+              "district": "Pune",
+              "latitude": 18.4993645,
+              "longitude": 73.8592663,
+              "coordinate_status": "provisional"
+            },
+            "boarding_sequence": 1,
+            "destination_sequence": 2,
+            "intermediate_stops": [],
+            "total_stops": 2,
+            "observed_service_count": 17
+          }
+        ]
+      },
+      {
+        "leg_count": 1,
+        "transfer_stop_id": null,
+        "total_intermediate_stops": 33,
+        "legs": [
+          {
+            "route_id": "RTE_NP_BORIVALI_SUKUR_SWARGATE_PUNE_3144C9",
+            "route_name": "BORIVALI NANCY COLONY TO SWARGATE, PUNE VIA SION",
+            "route_type": "interdistrict",
+            "boarding_stop": {
+              "stop_sequence": 1,
+              "stop_id": "STOP_NP_5311_BORIVALI_NANCY_COLONY",
+              "stop_name": "BORIVALI NANCY COLONY",
+              "district": "Mumbai Suburban",
+              "latitude": null,
+              "longitude": null,
+              "coordinate_status": "unavailable"
+            },
+            "destination_stop": {
+              "stop_sequence": 35,
+              "stop_id": "STOP_PUNE_SWARGATE_BS",
+              "stop_name": "Pune - Swargate",
+              "district": "Pune",
+              "latitude": 18.4993645,
+              "longitude": 73.8592663,
+              "coordinate_status": "provisional"
+            },
+            "boarding_sequence": 1,
+            "destination_sequence": 35,
+            "intermediate_stops": [
+              {
+                "stop_sequence": 2,
+                "stop_id": "STOP_NP_5312_BORIVALI_SUKURWADI",
+                "stop_name": "BORIVALI SUKURWADI",
+                "district": "Mumbai Suburban",
+                "latitude": null,
+                "longitude": null,
+                "coordinate_status": "unavailable"
+              },
+              {
+                "stop_sequence": 3,
+                "stop_id": "STOP_NP_5511_SAMATANAGAR_KANDIVALI_",
+                "stop_name": "SAMATANAGAR KANDIVALI EAST",
+                "district": "Mumbai Suburban",
+                "latitude": null,
+                "longitude": null,
+                "coordinate_status": "unavailable"
+              },
+              {
+                "stop_sequence": 4,
+                "stop_id": "STOP_NP_5495_PUSHPA_PARK_MALAD",
+                "stop_name": "PUSHPA PARK MALAD",
+                "district": "Mumbai Suburban",
+                "latitude": null,
+                "longitude": null,
+                "coordinate_status": "unavailable"
+              },
+              {
+                "stop_sequence": 5,
+                "stop_id": "STOP_NP_5393_GOREGAON_EAST_POLICE_S",
+                "stop_name": "GOREGAON EAST POLICE STN.",
+                "district": "Mumbai Suburban",
+                "latitude": null,
+                "longitude": null,
+                "coordinate_status": "unavailable"
+              },
+              {
+                "stop_sequence": 6,
+                "stop_id": "STOP_NP_5539_S_R_P_COLONY_JOGESHWAR",
+                "stop_name": "S.R.P. COLONY JOGESHWARI",
+                "district": "Mumbai Suburban",
+                "latitude": null,
+                "longitude": null,
+                "coordinate_status": "unavailable"
+              },
+              {
+                "stop_sequence": 7,
+                "stop_id": "STOP_NP_5375_GUNDAWALI_ANDHERI_EAST",
+                "stop_name": "GUNDAWALI ANDHERI EAST",
+                "district": "Mumbai Suburban",
+                "latitude": null,
+                "longitude": null,
+                "coordinate_status": "unavailable"
+              },
+              {
+                "stop_sequence": 8,
+                "stop_id": "STOP_NP_5343_DOMESTIC_AIRPORT",
+                "stop_name": "DOMESTIC AIRPORT",
+                "district": "Mumbai City",
+                "latitude": null,
+                "longitude": null,
+                "coordinate_status": "unavailable"
+              },
+              {
+                "stop_sequence": 9,
+                "stop_id": "STOP_NP_5566_VILEPARLE_E_SAIBABA_MA",
+                "stop_name": "VILEPARLE (E) SAIBABA MANDIR",
+                "district": "Mumbai City",
+                "latitude": null,
+                "longitude": null,
+                "coordinate_status": "unavailable"
+              },
+              {
+                "stop_sequence": 10,
+                "stop_id": "STOP_NP_5569_WAKOLA_POLICE_STN",
+                "stop_name": "WAKOLA POLICE STN.",
+                "district": "Mumbai City",
+                "latitude": null,
+                "longitude": null,
+                "coordinate_status": "unavailable"
+              },
+              {
+                "stop_sequence": 11,
+                "stop_id": "STOP_NP_5467_MARATHA_COLONY",
+                "stop_name": "MARATHA COLONY",
+                "district": "Mumbai City",
+                "latitude": null,
+                "longitude": null,
+                "coordinate_status": "unavailable"
+              },
+              {
+                "stop_sequence": 12,
+                "stop_id": "STOP_NP_5419_KHAR_EAST_TEACHERS_COL",
+                "stop_name": "KHAR EAST TEACHERS COLONY",
+                "district": "Mumbai Suburban",
+                "latitude": null,
+                "longitude": null,
+                "coordinate_status": "unavailable"
+              },
+              {
+                "stop_sequence": 13,
+                "stop_id": "STOP_NP_5287_BANDRA_HOUSING_BOARD_O",
+                "stop_name": "BANDRA HOUSING BOARD OFFICE",
+                "district": "Mumbai Suburban",
+                "latitude": null,
+                "longitude": null,
+                "coordinate_status": "unavailable"
+              },
+              {
+                "stop_sequence": 14,
+                "stop_id": "STOP_NP_5424_KALA_NAGAR",
+                "stop_name": "KALA NAGAR",
+                "district": "Mumbai City",
+                "latitude": null,
+                "longitude": null,
+                "coordinate_status": "unavailable"
+              },
+              {
+                "stop_sequence": 15,
+                "stop_id": "STOP_NP_86394_DHARAVI",
+                "stop_name": "DHARAVI",
+                "district": "Mumbai City",
+                "latitude": 19.0510956,
+                "longitude": 72.8581907,
+                "coordinate_status": "verified"
+              },
+              {
+                "stop_sequence": 16,
+                "stop_id": "STOP_NP_5524_SION",
+                "stop_name": "SION",
+                "district": "Mumbai City",
+                "latitude": null,
+                "longitude": null,
+                "coordinate_status": "unavailable"
+              },
+              {
+                "stop_sequence": 17,
+                "stop_id": "STOP_KURLA_NEHRU_NAGAR_PORTAL_5427_BS",
+                "stop_name": "KURLA NEHRU NAGAR",
+                "district": "Mumbai Suburban",
+                "latitude": null,
+                "longitude": null,
+                "coordinate_status": "unavailable"
+              },
+              {
+                "stop_sequence": 18,
+                "stop_id": "STOP_NP_5464_MAITRI_PARK",
+                "stop_name": "MAITRI PARK",
+                "district": "Mumbai Suburban",
+                "latitude": null,
+                "longitude": null,
+                "coordinate_status": "unavailable"
+              },
+              {
+                "stop_sequence": 19,
+                "stop_id": "STOP_NP_4488_VASHI_HIGHWAY",
+                "stop_name": "VASHI HIGHWAY",
+                "district": "Thane",
+                "latitude": 19.0684083,
+                "longitude": 72.9963115,
+                "coordinate_status": "verified"
+              },
+              {
+                "stop_sequence": 20,
+                "stop_id": "STOP_NP_4414_NERUL",
+                "stop_name": "NERUL",
+                "district": "Thane",
+                "latitude": null,
+                "longitude": null,
+                "coordinate_status": "unavailable"
+              },
+              {
+                "stop_sequence": 21,
+                "stop_id": "STOP_NP_86384_KOKAN_BHAVAN",
+                "stop_name": "KOKAN BHAVAN",
+                "district": "Thane",
+                "latitude": null,
+                "longitude": null,
+                "coordinate_status": "unavailable"
+              },
+              {
+                "stop_sequence": 22,
+                "stop_id": "STOP_NP_5733_KHARGHAR",
+                "stop_name": "KHARGHAR",
+                "district": "Raigad",
+                "latitude": null,
+                "longitude": null,
+                "coordinate_status": "unavailable"
+              },
+              {
+                "stop_sequence": 23,
+                "stop_id": "STOP_NP_5727_KAMOTHE",
+                "stop_name": "KAMOTHE",
+                "district": "Raigad",
+                "latitude": null,
+                "longitude": null,
+                "coordinate_status": "unavailable"
+              },
+              {
+                "stop_sequence": 24,
+                "stop_id": "STOP_NP_5727_KAMOTHE",
+                "stop_name": "KAMOTHE",
+                "district": "Raigad",
+                "latitude": null,
+                "longitude": null,
+                "coordinate_status": "unavailable"
+              },
+              {
+                "stop_sequence": 25,
+                "stop_id": "STOP_NP_5757_KALAMBOLI",
+                "stop_name": "KALAMBOLI",
+                "district": "Raigad",
+                "latitude": 19.0275399,
+                "longitude": 73.1008849,
+                "coordinate_status": "verified"
+              },
+              {
+                "stop_sequence": 26,
+                "stop_id": "STOP_NP_331_FOOD_MALL",
+                "stop_name": "FOOD MALL",
+                "district": "Raigad",
+                "latitude": null,
+                "longitude": null,
+                "coordinate_status": "unavailable"
+              },
+              {
+                "stop_sequence": 27,
+                "stop_id": "STOP_OBS_LALAFT_7A019A",
+                "stop_name": "LONAVALA FATA",
+                "district": null,
+                "latitude": null,
+                "longitude": null,
+                "coordinate_status": "unavailable"
+              },
+              {
+                "stop_sequence": 28,
+                "stop_id": "STOP_NP_8807_INDIRA_COLLEGE_WAKAD",
+                "stop_name": "INDIRA COLLEGE WAKAD",
+                "district": "Pune",
+                "latitude": null,
+                "longitude": null,
+                "coordinate_status": "unavailable"
+              },
+              {
+                "stop_sequence": 29,
+                "stop_id": "STOP_NP_8801_HINJWADI_FATA",
+                "stop_name": "HINJWADI FATA",
+                "district": "Pune",
+                "latitude": null,
+                "longitude": null,
+                "coordinate_status": "unavailable"
+              },
+              {
+                "stop_sequence": 30,
+                "stop_id": "STOP_NP_8730_BALEWADI",
+                "stop_name": "BALEWADI",
+                "district": "Pune",
+                "latitude": 18.5742358,
+                "longitude": 73.7652764,
+                "coordinate_status": "verified"
+              },
+              {
+                "stop_sequence": 31,
+                "stop_id": "STOP_NP_8763_CHANDANI_CHOWK",
+                "stop_name": "CHANDANI CHOWK",
+                "district": "Pune",
+                "latitude": null,
+                "longitude": null,
+                "coordinate_status": "unavailable"
+              },
+              {
+                "stop_sequence": 32,
+                "stop_id": "STOP_NP_8950_VANAJ",
+                "stop_name": "VANAJ",
+                "district": "Pune",
+                "latitude": null,
+                "longitude": null,
+                "coordinate_status": "unavailable"
+              },
+              {
+                "stop_sequence": 33,
+                "stop_id": "STOP_NP_8921_S_N_D_T_COLLEGE",
+                "stop_name": "S.N.D.T. COLLEGE",
+                "district": "Pune",
+                "latitude": null,
+                "longitude": null,
+                "coordinate_status": "unavailable"
+              },
+              {
+                "stop_sequence": 34,
+                "stop_id": "STOP_NP_8872_NAL_STOP",
+                "stop_name": "NAL STOP",
+                "district": "Pune",
+                "latitude": null,
+                "longitude": null,
+                "coordinate_status": "unavailable"
+              }
+            ],
+            "total_stops": 35,
+            "observed_service_count": 15
+          }
+        ]
+      },
+      {
+        "leg_count": 1,
+        "transfer_stop_id": null,
+        "total_intermediate_stops": 0,
+        "legs": [
+          {
+            "route_id": "RTE_NP_BORIVALI_SUKUR_SWARGATE_PUNE_F98E88",
+            "route_name": "BORIVALI NANCY COLONY TO SWARGATE, PUNE VIA VANAJ",
+            "route_type": "interdistrict",
+            "boarding_stop": {
+              "stop_sequence": 1,
+              "stop_id": "STOP_NP_5312_BORIVALI_SUKURWADI",
+              "stop_name": "BORIVALI SUKURWADI",
+              "district": "Mumbai Suburban",
+              "latitude": null,
+              "longitude": null,
+              "coordinate_status": "unavailable"
+            },
+            "destination_stop": {
+              "stop_sequence": 2,
+              "stop_id": "STOP_PUNE_SWARGATE_BS",
+              "stop_name": "Pune - Swargate",
+              "district": "Pune",
+              "latitude": 18.4993645,
+              "longitude": 73.8592663,
+              "coordinate_status": "provisional"
+            },
+            "boarding_sequence": 1,
+            "destination_sequence": 2,
+            "intermediate_stops": [],
+            "total_stops": 2,
+            "observed_service_count": 12
+          }
+        ]
+      },
+      {
+        "leg_count": 2,
+        "transfer_stop_id": "STOP_NP_24359_KOLHAPUR",
+        "total_intermediate_stops": 0,
+        "legs": [
+          {
+            "route_id": "RTE_NP_BORIVALI_NANCY_KOLHAPUR_064EF4",
+            "route_name": "ARNALA TO KOLHAPUR VIA BORIVALI SUKURWADI",
+            "route_type": "interdistrict",
+            "boarding_stop": {
+              "stop_sequence": 1,
+              "stop_id": "STOP_NP_5311_BORIVALI_NANCY_COLONY",
+              "stop_name": "BORIVALI NANCY COLONY",
+              "district": "Mumbai Suburban",
+              "latitude": null,
+              "longitude": null,
+              "coordinate_status": "unavailable"
+            },
+            "destination_stop": {
+              "stop_sequence": 2,
+              "stop_id": "STOP_NP_24359_KOLHAPUR",
+              "stop_name": "KOLHAPUR",
+              "district": "Kolhapur",
+              "latitude": 16.7033643,
+              "longitude": 74.2432757,
+              "coordinate_status": "verified"
+            },
+            "boarding_sequence": 1,
+            "destination_sequence": 2,
+            "intermediate_stops": [],
+            "total_stops": 2,
+            "observed_service_count": 2
+          },
+          {
+            "route_id": "RTE_NP_KOLHAPUR_SWARGATE_PUNE_0489AA",
+            "route_name": "GADHINGLAJ TO SWARGATE, PUNE",
+            "route_type": "interdistrict",
+            "boarding_stop": {
+              "stop_sequence": 1,
+              "stop_id": "STOP_NP_24359_KOLHAPUR",
+              "stop_name": "KOLHAPUR",
+              "district": "Kolhapur",
+              "latitude": 16.7033643,
+              "longitude": 74.2432757,
+              "coordinate_status": "verified"
+            },
+            "destination_stop": {
+              "stop_sequence": 2,
+              "stop_id": "STOP_PUNE_SWARGATE_BS",
+              "stop_name": "Pune - Swargate",
+              "district": "Pune",
+              "latitude": 18.4993645,
+              "longitude": 73.8592663,
+              "coordinate_status": "provisional"
+            },
+            "boarding_sequence": 1,
+            "destination_sequence": 2,
+            "intermediate_stops": [],
+            "total_stops": 2,
+            "observed_service_count": 1
+          }
+        ]
+      },
+      {
+        "leg_count": 2,
+        "transfer_stop_id": "STOP_NP_24359_KOLHAPUR",
+        "total_intermediate_stops": 0,
+        "legs": [
+          {
+            "route_id": "RTE_NP_BORIVALI_NANCY_KOLHAPUR_064EF4",
+            "route_name": "ARNALA TO KOLHAPUR VIA BORIVALI SUKURWADI",
+            "route_type": "interdistrict",
+            "boarding_stop": {
+              "stop_sequence": 1,
+              "stop_id": "STOP_NP_5311_BORIVALI_NANCY_COLONY",
+              "stop_name": "BORIVALI NANCY COLONY",
+              "district": "Mumbai Suburban",
+              "latitude": null,
+              "longitude": null,
+              "coordinate_status": "unavailable"
+            },
+            "destination_stop": {
+              "stop_sequence": 2,
+              "stop_id": "STOP_NP_24359_KOLHAPUR",
+              "stop_name": "KOLHAPUR",
+              "district": "Kolhapur",
+              "latitude": 16.7033643,
+              "longitude": 74.2432757,
+              "coordinate_status": "verified"
+            },
+            "boarding_sequence": 1,
+            "destination_sequence": 2,
+            "intermediate_stops": [],
+            "total_stops": 2,
+            "observed_service_count": 2
+          },
+          {
+            "route_id": "RTE_NP_KOLHAPUR_SWARGATE_PUNE_074D58",
+            "route_name": "GADHINGLAJ TO NASIK CBS VIA SWARGATE, PUNE",
+            "route_type": "interdistrict",
+            "boarding_stop": {
+              "stop_sequence": 1,
+              "stop_id": "STOP_NP_24359_KOLHAPUR",
+              "stop_name": "KOLHAPUR",
+              "district": "Kolhapur",
+              "latitude": 16.7033643,
+              "longitude": 74.2432757,
+              "coordinate_status": "verified"
+            },
+            "destination_stop": {
+              "stop_sequence": 2,
+              "stop_id": "STOP_PUNE_SWARGATE_BS",
+              "stop_name": "Pune - Swargate",
+              "district": "Pune",
+              "latitude": 18.4993645,
+              "longitude": 73.8592663,
+              "coordinate_status": "provisional"
+            },
+            "boarding_sequence": 1,
+            "destination_sequence": 2,
+            "intermediate_stops": [],
+            "total_stops": 2,
+            "observed_service_count": 1
+          }
+        ]
+      },
+      {
+        "leg_count": 2,
+        "transfer_stop_id": "STOP_NP_24359_KOLHAPUR",
+        "total_intermediate_stops": 0,
+        "legs": [
+          {
+            "route_id": "RTE_NP_BORIVALI_NANCY_KOLHAPUR_064EF4",
+            "route_name": "ARNALA TO KOLHAPUR VIA BORIVALI SUKURWADI",
+            "route_type": "interdistrict",
+            "boarding_stop": {
+              "stop_sequence": 1,
+              "stop_id": "STOP_NP_5311_BORIVALI_NANCY_COLONY",
+              "stop_name": "BORIVALI NANCY COLONY",
+              "district": "Mumbai Suburban",
+              "latitude": null,
+              "longitude": null,
+              "coordinate_status": "unavailable"
+            },
+            "destination_stop": {
+              "stop_sequence": 2,
+              "stop_id": "STOP_NP_24359_KOLHAPUR",
+              "stop_name": "KOLHAPUR",
+              "district": "Kolhapur",
+              "latitude": 16.7033643,
+              "longitude": 74.2432757,
+              "coordinate_status": "verified"
+            },
+            "boarding_sequence": 1,
+            "destination_sequence": 2,
+            "intermediate_stops": [],
+            "total_stops": 2,
+            "observed_service_count": 2
+          },
+          {
+            "route_id": "RTE_NP_KOLHAPUR_SWARGATE_PUNE_152AB9",
+            "route_name": "SAMBHAJINAGAR TO SWARGATE VIA KARAD",
+            "route_type": "interdistrict",
+            "boarding_stop": {
+              "stop_sequence": 1,
+              "stop_id": "STOP_NP_24359_KOLHAPUR",
+              "stop_name": "KOLHAPUR",
+              "district": "Kolhapur",
+              "latitude": 16.7033643,
+              "longitude": 74.2432757,
+              "coordinate_status": "verified"
+            },
+            "destination_stop": {
+              "stop_sequence": 2,
+              "stop_id": "STOP_PUNE_SWARGATE_BS",
+              "stop_name": "Pune - Swargate",
+              "district": "Pune",
+              "latitude": 18.4993645,
+              "longitude": 73.8592663,
+              "coordinate_status": "provisional"
+            },
+            "boarding_sequence": 1,
+            "destination_sequence": 2,
+            "intermediate_stops": [],
+            "total_stops": 2,
+            "observed_service_count": 4
+          }
+        ]
+      },
+      {
+        "leg_count": 2,
+        "transfer_stop_id": "STOP_NP_24359_KOLHAPUR",
+        "total_intermediate_stops": 0,
+        "legs": [
+          {
+            "route_id": "RTE_NP_BORIVALI_NANCY_KOLHAPUR_064EF4",
+            "route_name": "ARNALA TO KOLHAPUR VIA BORIVALI SUKURWADI",
+            "route_type": "interdistrict",
+            "boarding_stop": {
+              "stop_sequence": 1,
+              "stop_id": "STOP_NP_5311_BORIVALI_NANCY_COLONY",
+              "stop_name": "BORIVALI NANCY COLONY",
+              "district": "Mumbai Suburban",
+              "latitude": null,
+              "longitude": null,
+              "coordinate_status": "unavailable"
+            },
+            "destination_stop": {
+              "stop_sequence": 2,
+              "stop_id": "STOP_NP_24359_KOLHAPUR",
+              "stop_name": "KOLHAPUR",
+              "district": "Kolhapur",
+              "latitude": 16.7033643,
+              "longitude": 74.2432757,
+              "coordinate_status": "verified"
+            },
+            "boarding_sequence": 1,
+            "destination_sequence": 2,
+            "intermediate_stops": [],
+            "total_stops": 2,
+            "observed_service_count": 2
+          },
+          {
+            "route_id": "RTE_NP_KOLHAPUR_SWARGATE_PUNE_26702E",
+            "route_name": "GARGOTI TO SWARGATE, PUNE VIA MUDHAL TITA",
+            "route_type": "interdistrict",
+            "boarding_stop": {
+              "stop_sequence": 1,
+              "stop_id": "STOP_NP_24359_KOLHAPUR",
+              "stop_name": "KOLHAPUR",
+              "district": "Kolhapur",
+              "latitude": 16.7033643,
+              "longitude": 74.2432757,
+              "coordinate_status": "verified"
+            },
+            "destination_stop": {
+              "stop_sequence": 2,
+              "stop_id": "STOP_PUNE_SWARGATE_BS",
+              "stop_name": "Pune - Swargate",
+              "district": "Pune",
+              "latitude": 18.4993645,
+              "longitude": 73.8592663,
+              "coordinate_status": "provisional"
+            },
+            "boarding_sequence": 1,
+            "destination_sequence": 2,
+            "intermediate_stops": [],
+            "total_stops": 2,
+            "observed_service_count": 4
+          }
+        ]
+      },
+      {
+        "leg_count": 2,
+        "transfer_stop_id": "STOP_NP_24359_KOLHAPUR",
+        "total_intermediate_stops": 0,
+        "legs": [
+          {
+            "route_id": "RTE_NP_BORIVALI_NANCY_KOLHAPUR_064EF4",
+            "route_name": "ARNALA TO KOLHAPUR VIA BORIVALI SUKURWADI",
+            "route_type": "interdistrict",
+            "boarding_stop": {
+              "stop_sequence": 1,
+              "stop_id": "STOP_NP_5311_BORIVALI_NANCY_COLONY",
+              "stop_name": "BORIVALI NANCY COLONY",
+              "district": "Mumbai Suburban",
+              "latitude": null,
+              "longitude": null,
+              "coordinate_status": "unavailable"
+            },
+            "destination_stop": {
+              "stop_sequence": 2,
+              "stop_id": "STOP_NP_24359_KOLHAPUR",
+              "stop_name": "KOLHAPUR",
+              "district": "Kolhapur",
+              "latitude": 16.7033643,
+              "longitude": 74.2432757,
+              "coordinate_status": "verified"
+            },
+            "boarding_sequence": 1,
+            "destination_sequence": 2,
+            "intermediate_stops": [],
+            "total_stops": 2,
+            "observed_service_count": 2
+          },
+          {
+            "route_id": "RTE_NP_KOLHAPUR_SWARGATE_PUNE_3698B1",
+            "route_name": "RADHANAGARI TO SWARGATE, PUNE VIA MUDHAL TITA",
+            "route_type": "interdistrict",
+            "boarding_stop": {
+              "stop_sequence": 1,
+              "stop_id": "STOP_NP_24359_KOLHAPUR",
+              "stop_name": "KOLHAPUR",
+              "district": "Kolhapur",
+              "latitude": 16.7033643,
+              "longitude": 74.2432757,
+              "coordinate_status": "verified"
+            },
+            "destination_stop": {
+              "stop_sequence": 2,
+              "stop_id": "STOP_PUNE_SWARGATE_BS",
+              "stop_name": "Pune - Swargate",
+              "district": "Pune",
+              "latitude": 18.4993645,
+              "longitude": 73.8592663,
+              "coordinate_status": "provisional"
+            },
+            "boarding_sequence": 1,
+            "destination_sequence": 2,
+            "intermediate_stops": [],
+            "total_stops": 2,
+            "observed_service_count": 1
+          }
+        ]
+      },
+      {
+        "leg_count": 2,
+        "transfer_stop_id": "STOP_NP_24359_KOLHAPUR",
+        "total_intermediate_stops": 0,
+        "legs": [
+          {
+            "route_id": "RTE_NP_BORIVALI_NANCY_KOLHAPUR_064EF4",
+            "route_name": "ARNALA TO KOLHAPUR VIA BORIVALI SUKURWADI",
+            "route_type": "interdistrict",
+            "boarding_stop": {
+              "stop_sequence": 1,
+              "stop_id": "STOP_NP_5311_BORIVALI_NANCY_COLONY",
+              "stop_name": "BORIVALI NANCY COLONY",
+              "district": "Mumbai Suburban",
+              "latitude": null,
+              "longitude": null,
+              "coordinate_status": "unavailable"
+            },
+            "destination_stop": {
+              "stop_sequence": 2,
+              "stop_id": "STOP_NP_24359_KOLHAPUR",
+              "stop_name": "KOLHAPUR",
+              "district": "Kolhapur",
+              "latitude": 16.7033643,
+              "longitude": 74.2432757,
+              "coordinate_status": "verified"
+            },
+            "boarding_sequence": 1,
+            "destination_sequence": 2,
+            "intermediate_stops": [],
+            "total_stops": 2,
+            "observed_service_count": 2
+          },
+          {
+            "route_id": "RTE_NP_KOLHAPUR_SWARGATE_PUNE_5997A7",
+            "route_name": "AJARA TO VALLABH NAGAR",
+            "route_type": "interdistrict",
+            "boarding_stop": {
+              "stop_sequence": 1,
+              "stop_id": "STOP_NP_24359_KOLHAPUR",
+              "stop_name": "KOLHAPUR",
+              "district": "Kolhapur",
+              "latitude": 16.7033643,
+              "longitude": 74.2432757,
+              "coordinate_status": "verified"
+            },
+            "destination_stop": {
+              "stop_sequence": 2,
+              "stop_id": "STOP_PUNE_SWARGATE_BS",
+              "stop_name": "Pune - Swargate",
+              "district": "Pune",
+              "latitude": 18.4993645,
+              "longitude": 73.8592663,
+              "coordinate_status": "provisional"
+            },
+            "boarding_sequence": 1,
+            "destination_sequence": 2,
+            "intermediate_stops": [],
+            "total_stops": 2,
+            "observed_service_count": 1
+          }
+        ]
+      }
+    ],
+    "note": null
+  },
+  "meta": {
+    "request_id": "9d48980d-1160-47aa-8607-a00ea55ea78e",
+    "pagination": null,
+    "data_source": "database"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "success": true,
+  "message": "Route retrieved successfully",
+  "data": {
+    "route_id": "RTE_AC-S_2C3D29",
+    "route_name": "बोरीवली - स्वारगेट",
+    "origin_name": "बोरीवली",
+    "destination_name": "स्वारगेट",
+    "origin_district": "Thane",
+    "destination_district": null,
+    "route_type": "ac_express",
+    "route_distance_km": null,
+    "estimated_duration": null,
+    "stop_count": 2,
+    "verification_status": "official_verified",
+    "completeness_status": "endpoint_only",
+    "prototype_status": "needs_review",
+    "prototype_group": "B_incomplete_statewide",
+    "origin_stop_id": "STOP_ACMR_9C215D",
+    "destination_stop_id": "STOP_ACMR_18D5EC",
+    "direction": "बोरीवली -> स्वारगेट",
+    "operator": "MSRTC",
+    "operating_status": "official_listed (24 daily trips)",
+    "crosses_state_boundary": false,
+    "districts_traversed": [
+      "Thane"
+    ],
+    "geometry_status": "unavailable",
+    "source_ids": [
+      "SRC_MSRTC_SHIVNERI"
+    ],
+    "notes": "Official MSRTC AC-SHIVNERI route listed under ठाणे division (daily trips: 24). Intermediate stop sequence not listed in source table."
+  },
+  "meta": {
+    "request_id": "0e518699-6a4a-443b-b5c4-925e42947c4d",
+    "pagination": null,
+    "data_source": "database"
+  }
+}

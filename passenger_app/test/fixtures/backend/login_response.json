@@ -1,0 +1,26 @@
+{
+  "success": true,
+  "message": "Login successful",
+  "data": {
+    "access_token": "REDACTED-FIXTURE-TOKEN",
+    "token_type": "bearer",
+    "expires_in": 1800,
+    "expires_at": "2026-12-14T23:34:59.652009Z",
+    "user": {
+      "user_id": "USR_7D911BE723214472",
+      "email": "integration.passenger@example.com",
+      "full_name": "Integration Passenger",
+      "phone": "9123456780",
+      "role": "passenger",
+      "status": "active",
+      "created_at": "2026-12-15T04:34:50.741249+05:30",
+      "updated_at": "2026-12-15T04:34:50.741249+05:30",
+      "data_source": "postgres"
+    }
+  },
+  "meta": {
+    "request_id": "29265049-6aa4-4dbf-a269-baab46db3c30",
+    "pagination": null,
+    "data_source": "database"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "success": false,
+  "message": "Authentication credentials were not provided.",
+  "error": {
+    "code": "UNAUTHORIZED",
+    "details": null
+  }
+}

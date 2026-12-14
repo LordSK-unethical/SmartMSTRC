@@ -23,6 +23,7 @@ from app.interfaces.depot_provider import DepotProvider
 from app.interfaces.district_provider import DistrictProvider
 from app.interfaces.division_provider import DivisionProvider
 from app.interfaces.fare_provider import FareProvider
+from app.interfaces.headcount_provider import HeadcountProvider
 from app.interfaces.route_provider import RouteProvider
 from app.interfaces.service_provider import ServiceProvider
 from app.interfaces.stop_provider import StopProvider
@@ -45,6 +46,7 @@ from app.services.depot_service import DepotService
 from app.services.district_service import DistrictService
 from app.services.division_service import DivisionService
 from app.services.fare_service import FareService
+from app.services.headcount_service import HeadcountService
 from app.services.operations_service import OperationsService
 from app.services.route_service import RouteService
 from app.services.search_service import SearchService
@@ -192,6 +194,26 @@ def get_fare_service(
     provider: Annotated[FareProvider, Depends(get_fare_provider)],
 ) -> FareService:
     return FareService(provider)
+
+
+def get_headcount_provider() -> HeadcountProvider:
+    """Return the headcount provider for this milestone: the dummy provider.
+
+    The dummy provider is used in both mock and PostgreSQL modes until a real
+    provider exists. When it does, this function is the single place that
+    selects it (e.g. by ``settings.data_provider``), mirroring
+    :func:`_read_providers`; endpoints and services stay unchanged.
+    """
+    from app.providers.dummy import DummyHeadcountProvider
+
+    return DummyHeadcountProvider()
+
+
+def get_headcount_service(
+    provider: Annotated[HeadcountProvider, Depends(get_headcount_provider)],
+    route_provider: Annotated[RouteProvider, Depends(get_route_provider)],
+) -> HeadcountService:
+    return HeadcountService(provider, routes=route_provider)
 
 
 def get_depot_service(

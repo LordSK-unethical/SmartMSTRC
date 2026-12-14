@@ -1,0 +1,57 @@
+{
+  "success": true,
+  "message": "Route stop sequence retrieved successfully",
+  "data": {
+    "route_id": "RTE_AC-S_2C3D29",
+    "stop_count": 2,
+    "stops": [
+      {
+        "stop_sequence": 1,
+        "stop_id": "STOP_ACMR_9C215D",
+        "stop_name": "बोरीवली",
+        "stop_code": null,
+        "stop_type": "bus_stand",
+        "stage_no": null,
+        "district": "Thane",
+        "distance_from_origin_km": null,
+        "arrival_time_offset": null,
+        "departure_time_offset": null,
+        "boarding_allowed": null,
+        "alighting_allowed": null,
+        "is_origin": true,
+        "is_destination": false,
+        "verification_status": "official_verified",
+        "latitude": null,
+        "longitude": null,
+        "coordinate_status": "unavailable",
+        "coordinate_verification_status": "no_sourced_coordinate"
+      },
+      {
+        "stop_sequence": 2,
+        "stop_id": "STOP_ACMR_18D5EC",
+        "stop_name": "स्वारगेट",
+        "stop_code": null,
+        "stop_type": "bus_stand",
+        "stage_no": null,
+        "district": null,
+        "distance_from_origin_km": null,
+        "arrival_time_offset": null,
+        "departure_time_offset": null,
+        "boarding_allowed": null,
+        "alighting_allowed": null,
+        "is_origin": false,
+        "is_destination": true,
+        "verification_status": "official_verified",
+        "latitude": null,
+        "longitude": null,
+        "coordinate_status": "unavailable",
+        "coordinate_verification_status": "no_sourced_coordinate"
+      }
+    ]
+  },
+  "meta": {
+    "request_id": "8302e61d-926b-4716-a4d7-da901367b386",
+    "pagination": null,
+    "data_source": "database"
+  }
+}

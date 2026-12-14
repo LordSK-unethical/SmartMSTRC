@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "message": "Demo headcount preview retrieved successfully",
+  "data": {
+    "trip_id": "DEMO_TRIP_003",
+    "route_id": "RTE_AC-S_2C3D29",
+    "passengers_onboard": 47,
+    "vehicle_capacity": 52,
+    "occupancy_percentage": 90.4,
+    "crowding_level": "high",
+    "updated_at": "2026-12-15T00:00:00Z",
+    "source": "dummy_provider",
+    "is_demo": true,
+    "demo_note": "Simulated demonstration data from the dummy provider. This is not a real bus, trip or live count, and the estimated passengers aboard is not confirmed seat availability."
+  },
+  "meta": {
+    "request_id": "f86bf71e-82c9-4386-a147-499b7d77c7c9",
+    "pagination": null,
+    "data_source": "database"
+  }
+}

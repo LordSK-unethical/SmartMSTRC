@@ -1,0 +1,40 @@
+{
+  "success": true,
+  "message": "Stop retrieved successfully",
+  "data": {
+    "stop_id": "STOP_ACMR_02747D",
+    "name": "ठाणे (रेल्वे स्टेशन )",
+    "stop_type": "bus_stand",
+    "district": null,
+    "taluka": null,
+    "city_or_town": null,
+    "state": "Maharashtra",
+    "has_coordinates": false,
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "unavailable",
+    "verification_status": "official_verified",
+    "is_passenger_stop": true,
+    "is_depot": false,
+    "official_name": "ठाणे (रेल्वे स्टेशन )",
+    "name_en": "ठाणे (रेल्वे स्टेशन )",
+    "name_mr": "ठाणे (रेल्वे स्टेशन )",
+    "stop_code": null,
+    "coordinate_source": null,
+    "coordinate_accuracy": null,
+    "coordinate_verification_status": "no_sourced_coordinate",
+    "location_confidence": null,
+    "aliases": [
+      "ठाणे (रेल्वे स्टेशन )"
+    ],
+    "source_ids": [
+      "SRC_MSRTC_SHIVSHAHI"
+    ],
+    "notes": "Marathi stop name from official MSRTC SHIVSHAHI service table (ठाणे); English transliteration/coordinates pending."
+  },
+  "meta": {
+    "request_id": "6f63d931-6cc5-47ce-92fe-1279c6b42591",
+    "pagination": null,
+    "data_source": "database"
+  }
+}

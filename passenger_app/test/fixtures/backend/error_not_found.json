@@ -1,0 +1,11 @@
+{
+  "success": false,
+  "message": "No stop matches the origin 'No Such Place Xyz'.",
+  "error": {
+    "code": "RESOURCE_NOT_FOUND",
+    "details": {
+      "role": "origin",
+      "query": "No Such Place Xyz"
+    }
+  }
+}

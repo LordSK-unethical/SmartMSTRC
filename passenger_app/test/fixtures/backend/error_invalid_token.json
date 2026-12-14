@@ -1,0 +1,8 @@
+{
+  "success": false,
+  "message": "Authentication token is invalid.",
+  "error": {
+    "code": "UNAUTHORIZED",
+    "details": null
+  }
+}

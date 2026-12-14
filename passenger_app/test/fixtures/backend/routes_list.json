@@ -1,0 +1,64 @@
+{
+  "success": true,
+  "message": "Routes retrieved successfully",
+  "data": [
+    {
+      "route_id": "RTE_AC-S_2C3D29",
+      "route_name": "बोरीवली - स्वारगेट",
+      "origin_name": "बोरीवली",
+      "destination_name": "स्वारगेट",
+      "origin_district": "Thane",
+      "destination_district": null,
+      "route_type": "ac_express",
+      "route_distance_km": null,
+      "estimated_duration": null,
+      "stop_count": 2,
+      "verification_status": "official_verified",
+      "completeness_status": "endpoint_only",
+      "prototype_status": "needs_review",
+      "prototype_group": "B_incomplete_statewide"
+    },
+    {
+      "route_id": "RTE_AC-S_2F48E6",
+      "route_name": "ठाणे-पुणे ( रेल्वे- स्टेशन )",
+      "origin_name": "ठाणे",
+      "destination_name": "पुणे ( रेल्वे- स्टेशन )",
+      "origin_district": "Thane",
+      "destination_district": null,
+      "route_type": "ac_express",
+      "route_distance_km": null,
+      "estimated_duration": null,
+      "stop_count": 2,
+      "verification_status": "official_verified",
+      "completeness_status": "endpoint_only",
+      "prototype_status": "needs_review",
+      "prototype_group": "B_incomplete_statewide"
+    },
+    {
+      "route_id": "RTE_AC-S_3852FF",
+      "route_name": "पुणे (शिवाजीनगर)-छत्रपती संभाजीनगर",
+      "origin_name": "पुणे (शिवाजीनगर)",
+      "destination_name": "छत्रपती संभाजीनगर",
+      "origin_district": null,
+      "destination_district": null,
+      "route_type": "ac_express",
+      "route_distance_km": null,
+      "estimated_duration": null,
+      "stop_count": 2,
+      "verification_status": "official_verified",
+      "completeness_status": "endpoint_only",
+      "prototype_status": "needs_review",
+      "prototype_group": "B_incomplete_statewide"
+    }
+  ],
+  "meta": {
+    "request_id": "19f285d7-3a32-4f4e-aaef-f7b12c6aa7e8",
+    "pagination": {
+      "page": 1,
+      "page_size": 3,
+      "total": 2440,
+      "total_pages": 814
+    },
+    "data_source": "database"
+  }
+}

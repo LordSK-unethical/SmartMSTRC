@@ -124,8 +124,9 @@ class _AnimatedBottomNav extends StatelessWidget {
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
     final reduce = AppMotion.reduceMotion(context);
-    final duration = reduce ? Duration.zero : const Duration(milliseconds: 220);
-    final curve = Curves.easeOutCubic;
+    final duration =
+        AppMotion.duration(context, const Duration(milliseconds: 220));
+    const curve = Curves.easeOutCubic;
 
     return SafeArea(
       top: false,

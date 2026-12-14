@@ -1,0 +1,96 @@
+{
+  "success": true,
+  "message": "Fares retrieved successfully",
+  "data": [
+    {
+      "fare_id": "FARE_000A74",
+      "route_id": "RTE_NP_NASHIK_CBS_NANDURBAR_996797",
+      "origin_stop_id": "STOP_NP_70436_NASHIK_CBS",
+      "origin_name": "NASHIK CBS",
+      "destination_stop_id": "STOP_NP_60272_NANDURBAR",
+      "destination_name": "NANDURBAR",
+      "service_category": "SHIVSHAHI",
+      "bus_type": "SHIVSHAHI",
+      "adult_fare": 580.0,
+      "child_fare": null,
+      "currency": "INR",
+      "observation_date": "2026-12-03",
+      "validity_period": "date_specific_observation",
+      "verification_status": "official_observed"
+    },
+    {
+      "fare_id": "FARE_00456C",
+      "route_id": "RTE_NP_YAVATMAL_ADILABAD_E8F138",
+      "origin_stop_id": "STOP_NP_27083_AMRAVATI",
+      "origin_name": "YAVATMAL",
+      "destination_stop_id": "STOP_NP_71045_HYDERABAD",
+      "destination_name": "ADILABAD",
+      "service_category": "ORDINARY",
+      "bus_type": "ORDINARY",
+      "adult_fare": 250.0,
+      "child_fare": null,
+      "currency": "INR",
+      "observation_date": "2026-12-03",
+      "validity_period": "date_specific_observation",
+      "verification_status": "official_observed"
+    },
+    {
+      "fare_id": "FARE_00670B",
+      "route_id": "RTE_NP_SOLAPUR_SWARGATE_PUNE_AFFC6A",
+      "origin_stop_id": "STOP_NP_48932_SOLAPUR",
+      "origin_name": "SOLAPUR",
+      "destination_stop_id": "STOP_PUNE_SWARGATE_BS",
+      "destination_name": "SWARGATE, PUNE",
+      "service_category": "ORDINARY",
+      "bus_type": "ORDINARY",
+      "adult_fare": 485.0,
+      "child_fare": null,
+      "currency": "INR",
+      "observation_date": "2026-12-03",
+      "validity_period": "date_specific_observation",
+      "verification_status": "official_observed"
+    },
+    {
+      "fare_id": "FARE_007F76",
+      "route_id": "RTE_NP_AMRAVATI_WARUD_424873",
+      "origin_stop_id": "STOP_NP_27083_AMRAVATI",
+      "origin_name": "AMRAVATI",
+      "destination_stop_id": "STOP_NP_30012_WARUD",
+      "destination_name": "WARUD",
+      "service_category": "ORDINARY INTERSTATE EXPRESS",
+      "bus_type": "ORDINARY INTERSTATE EXPRESS",
+      "adult_fare": 180.0,
+      "child_fare": null,
+      "currency": "INR",
+      "observation_date": "2026-12-03",
+      "validity_period": "date_specific_observation",
+      "verification_status": "official_observed"
+    },
+    {
+      "fare_id": "FARE_008ADE",
+      "route_id": "RTE_NP_CHATRAPATI_SAM_TARAKPUR_8D4800",
+      "origin_stop_id": "STOP_NP_36367_CHATRAPATI_SAMBHAJI_NA",
+      "origin_name": "CHATRAPATI SAMBHAJI NAGAR",
+      "destination_stop_id": "STOP_NP_17330_TARAKPUR",
+      "destination_name": "TARAKPUR",
+      "service_category": "ELECTRIC BUS 12",
+      "bus_type": "ELECTRIC BUS 12",
+      "adult_fare": 315.0,
+      "child_fare": null,
+      "currency": "INR",
+      "observation_date": "2026-12-03",
+      "validity_period": "date_specific_observation",
+      "verification_status": "official_observed"
+    }
+  ],
+  "meta": {
+    "request_id": "0139ae17-9a35-4e08-9090-35d05edde6bf",
+    "pagination": {
+      "page": 1,
+      "page_size": 5,
+      "total": 2214,
+      "total_pages": 443
+    },
+    "data_source": "database"
+  }
+}

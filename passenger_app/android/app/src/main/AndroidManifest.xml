@@ -1,11 +1,8 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <uses-permission android:name="android.permission.INTERNET"/>
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
-    <!-- usesCleartextTraffic allows the http:// dev API (10.0.2.2 emulator /
-         LAN). Production deployments must serve HTTPS and remove this. -->
     <application
         android:label="Smart MSRTC"
-        android:usesCleartextTraffic="true"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity
