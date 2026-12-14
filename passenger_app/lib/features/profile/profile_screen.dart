@@ -13,7 +13,10 @@ import '../auth/register_screen.dart';
 /// Profile: account details, profile/password updates, logout, and the
 /// backend-connection settings (base URL + live health test).
 class ProfileScreen extends StatefulWidget {
-  const ProfileScreen({super.key});
+  const ProfileScreen({super.key, this.embedded = false});
+
+  /// True when hosted as a shell tab (shell provides the AppBar).
+  final bool embedded;
 
   @override
   State<ProfileScreen> createState() => _ProfileScreenState();
@@ -109,150 +112,149 @@ class _ProfileScreenState extends State<ProfileScreen> {
   Widget build(BuildContext context) {
     final auth = context.watch<AuthController>();
     final user = auth.user;
-    return Scaffold(
-      appBar: AppBar(title: const Text('Profile')),
-      body: ListView(
-        padding: const EdgeInsets.all(AppTheme.space4),
-        children: [
-          if (user == null) ...[
-            const Text('You are signed out.'),
-            const SizedBox(height: AppTheme.space3),
-            FilledButton(
-              onPressed: () => Navigator.of(context).push(
-                MaterialPageRoute(builder: (_) => const LoginScreen()),
-              ),
-              child: const Text('Sign in'),
+    final Widget body = ListView(
+      padding: const EdgeInsets.all(AppTheme.space4),
+      children: [
+        if (user == null) ...[
+          const Text('You are signed out.'),
+          const SizedBox(height: AppTheme.space3),
+          FilledButton(
+            onPressed: () => Navigator.of(context).push(
+              MaterialPageRoute(builder: (_) => const LoginScreen()),
             ),
-            const SizedBox(height: AppTheme.space2),
-            OutlinedButton(
-              onPressed: () => Navigator.of(context).push(
-                MaterialPageRoute(builder: (_) => const RegisterScreen()),
-              ),
-              child: const Text('Create account'),
+            child: const Text('Sign in'),
+          ),
+          const SizedBox(height: AppTheme.space2),
+          OutlinedButton(
+            onPressed: () => Navigator.of(context).push(
+              MaterialPageRoute(builder: (_) => const RegisterScreen()),
             ),
-          ] else ...[
-            Card(
-              child: Padding(
-                padding: const EdgeInsets.all(AppTheme.space4),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(user.fullName ?? user.email,
-                        style: Theme.of(context).textTheme.titleLarge),
-                    const SizedBox(height: 4),
-                    Text(user.email),
-                    Text(
-                        'Role: ${user.role ?? 'passenger'} • Status: ${user.status ?? 'active'}'),
-                    if (user.dataSource != null) ...[
-                      const SizedBox(height: 8),
-                      DataSourceChip(
-                          source: user.dataSource == 'mock_provider'
-                              ? 'mock'
-                              : user.dataSource),
-                      if (user.dataSource == 'mock_provider')
-                        const Padding(
-                          padding: EdgeInsets.only(top: 6),
-                          child: Text(
-                            'Development mock account — stored only in the dev server memory.',
-                            style: TextStyle(fontSize: 12),
-                          ),
+            child: const Text('Create account'),
+          ),
+        ] else ...[
+          Card(
+            child: Padding(
+              padding: const EdgeInsets.all(AppTheme.space4),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(user.fullName ?? user.email,
+                      style: Theme.of(context).textTheme.titleLarge),
+                  const SizedBox(height: 4),
+                  Text(user.email),
+                  Text(
+                      'Role: ${user.role ?? 'passenger'} • Status: ${user.status ?? 'active'}'),
+                  if (user.dataSource != null) ...[
+                    const SizedBox(height: 8),
+                    DataSourceChip(
+                        source: user.dataSource == 'mock_provider'
+                            ? 'mock'
+                            : user.dataSource),
+                    if (user.dataSource == 'mock_provider')
+                      const Padding(
+                        padding: EdgeInsets.only(top: 6),
+                        child: Text(
+                          'Development mock account — stored only in the dev server memory.',
+                          style: TextStyle(fontSize: 12),
                         ),
-                    ],
+                      ),
                   ],
-                ),
+                ],
               ),
             ),
-            const SizedBox(height: AppTheme.space3),
-            TextField(
-              controller: _name,
-              decoration: const InputDecoration(labelText: 'Full name'),
-            ),
-            const SizedBox(height: AppTheme.space3),
-            TextField(
-              controller: _phone,
-              keyboardType: TextInputType.phone,
-              decoration: const InputDecoration(labelText: 'Phone (optional)'),
-            ),
-            const SizedBox(height: AppTheme.space3),
-            FilledButton(
-              onPressed: auth.busy ? null : _saveProfile,
-              child: const Text('Save profile'),
-            ),
-            const SizedBox(height: AppTheme.space6),
-            Text('Change password',
-                style: Theme.of(context).textTheme.titleMedium),
-            const SizedBox(height: AppTheme.space3),
-            TextField(
-              controller: _current,
-              obscureText: true,
-              decoration: const InputDecoration(labelText: 'Current password'),
-            ),
-            const SizedBox(height: AppTheme.space3),
-            TextField(
-              controller: _next,
-              obscureText: true,
-              decoration: const InputDecoration(labelText: 'New password'),
-            ),
-            const SizedBox(height: AppTheme.space3),
-            OutlinedButton(
-              onPressed: auth.busy ? null : _changePassword,
-              child: const Text('Change password'),
-            ),
-            const SizedBox(height: AppTheme.space6),
-            OutlinedButton.icon(
-              icon: const Icon(Icons.logout),
-              label: const Text('Sign out'),
-              onPressed: () async {
-                final messenger = ScaffoldMessenger.of(context);
-                await auth.logout();
-                messenger.showSnackBar(
-                  const SnackBar(content: Text('Signed out.')),
-                );
-              },
-            ),
-          ],
+          ),
+          const SizedBox(height: AppTheme.space3),
+          TextField(
+            controller: _name,
+            decoration: const InputDecoration(labelText: 'Full name'),
+          ),
+          const SizedBox(height: AppTheme.space3),
+          TextField(
+            controller: _phone,
+            keyboardType: TextInputType.phone,
+            decoration: const InputDecoration(labelText: 'Phone (optional)'),
+          ),
+          const SizedBox(height: AppTheme.space3),
+          FilledButton(
+            onPressed: auth.busy ? null : _saveProfile,
+            child: const Text('Save profile'),
+          ),
           const SizedBox(height: AppTheme.space6),
-          Text('Backend connection',
+          Text('Change password',
               style: Theme.of(context).textTheme.titleMedium),
           const SizedBox(height: AppTheme.space3),
           TextField(
-            controller: _baseUrl,
-            keyboardType: TextInputType.url,
-            decoration: const InputDecoration(
-              labelText: 'API base URL',
-              helperText:
-                  'Android emulator dev host: http://10.0.2.2:8000/api/v1',
-            ),
+            controller: _current,
+            obscureText: true,
+            decoration: const InputDecoration(labelText: 'Current password'),
           ),
           const SizedBox(height: AppTheme.space3),
-          Row(
-            children: [
-              Expanded(
-                child: OutlinedButton(
-                  onPressed: _applyBaseUrl,
-                  child: const Text('Save URL'),
-                ),
-              ),
-              const SizedBox(width: 8),
-              Expanded(
-                child: FilledButton(
-                  onPressed: _testing ? null : _testConnection,
-                  child: _testing
-                      ? const SizedBox(
-                          width: 18,
-                          height: 18,
-                          child: CircularProgressIndicator(strokeWidth: 2))
-                      : const Text('Test connection'),
-                ),
-              ),
-            ],
+          TextField(
+            controller: _next,
+            obscureText: true,
+            decoration: const InputDecoration(labelText: 'New password'),
           ),
-          if (_connectionResult != null) ...[
-            const SizedBox(height: AppTheme.space3),
-            Text(_connectionResult!),
-          ],
+          const SizedBox(height: AppTheme.space3),
+          OutlinedButton(
+            onPressed: auth.busy ? null : _changePassword,
+            child: const Text('Change password'),
+          ),
+          const SizedBox(height: AppTheme.space6),
+          OutlinedButton.icon(
+            icon: const Icon(Icons.logout),
+            label: const Text('Sign out'),
+            onPressed: () async {
+              final messenger = ScaffoldMessenger.of(context);
+              await auth.logout();
+              messenger.showSnackBar(
+                const SnackBar(content: Text('Signed out.')),
+              );
+            },
+          ),
         ],
-      ),
+        const SizedBox(height: AppTheme.space6),
+        Text('Backend connection',
+            style: Theme.of(context).textTheme.titleMedium),
+        const SizedBox(height: AppTheme.space3),
+        TextField(
+          controller: _baseUrl,
+          keyboardType: TextInputType.url,
+          decoration: const InputDecoration(
+            labelText: 'API base URL',
+            helperText:
+                'Android emulator dev host: http://10.0.2.2:8000/api/v1',
+          ),
+        ),
+        const SizedBox(height: AppTheme.space3),
+        Row(
+          children: [
+            Expanded(
+              child: OutlinedButton(
+                onPressed: _applyBaseUrl,
+                child: const Text('Save URL'),
+              ),
+            ),
+            const SizedBox(width: 8),
+            Expanded(
+              child: FilledButton(
+                onPressed: _testing ? null : _testConnection,
+                child: _testing
+                    ? const SizedBox(
+                        width: 18,
+                        height: 18,
+                        child: CircularProgressIndicator(strokeWidth: 2))
+                    : const Text('Test connection'),
+              ),
+            ),
+          ],
+        ),
+        if (_connectionResult != null) ...[
+          const SizedBox(height: AppTheme.space3),
+          Text(_connectionResult!),
+        ],
+      ],
     );
+    if (widget.embedded) return body;
+    return Scaffold(appBar: AppBar(title: const Text('Profile')), body: body);
   }
 }

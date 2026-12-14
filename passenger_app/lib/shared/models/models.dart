@@ -459,5 +459,66 @@ class OccupancyObservation {
   final int? alightedCount;
 }
 
+class StopDetail extends StopSummary {
+  const StopDetail({
+    required super.stopId,
+    super.name,
+    super.stopType,
+    super.district,
+    super.cityOrTown,
+    super.hasCoordinates,
+    super.latitude,
+    super.longitude,
+    super.coordinateStatus,
+    this.officialName,
+    this.nameEn,
+    this.nameMr,
+    this.stopCode,
+    this.taluka,
+    this.state,
+    this.coordinateSource,
+    this.coordinateVerificationStatus,
+    this.aliases = const [],
+    this.verificationStatus,
+    this.notes,
+  });
+
+  factory StopDetail.fromJson(Map<String, dynamic> j) => StopDetail(
+        stopId: j['stop_id'] as String,
+        name: _asString(j['name']),
+        stopType: _asString(j['stop_type']),
+        district: _asString(j['district']),
+        cityOrTown: _asString(j['city_or_town']),
+        hasCoordinates: j['has_coordinates'] == true,
+        latitude: _asDouble(j['latitude']),
+        longitude: _asDouble(j['longitude']),
+        coordinateStatus: _asString(j['coordinate_status']),
+        officialName: _asString(j['official_name']),
+        nameEn: _asString(j['name_en']),
+        nameMr: _asString(j['name_mr']),
+        stopCode: _asString(j['stop_code']),
+        taluka: _asString(j['taluka']),
+        state: _asString(j['state']),
+        coordinateSource: _asString(j['coordinate_source']),
+        coordinateVerificationStatus:
+            _asString(j['coordinate_verification_status']),
+        aliases: [for (final a in _list(j['aliases'])) '$a'],
+        verificationStatus: _asString(j['verification_status']),
+        notes: _asString(j['notes']),
+      );
+
+  final String? officialName;
+  final String? nameEn;
+  final String? nameMr;
+  final String? stopCode;
+  final String? taluka;
+  final String? state;
+  final String? coordinateSource;
+  final String? coordinateVerificationStatus;
+  final List<String> aliases;
+  final String? verificationStatus;
+  final String? notes;
+}
+
 Map<String, dynamic> asMap(dynamic v) => _map(v);
 List<dynamic> asList(dynamic v) => _list(v);

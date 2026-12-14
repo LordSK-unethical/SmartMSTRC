@@ -13,6 +13,7 @@ import '../journeys/journey_results_screen.dart';
 import '../notifications/notifications_screen.dart';
 import '../occupancy/occupancy_screen.dart';
 import '../routes/routes_screen.dart';
+import '../stops/stops_screen.dart';
 import '../tickets/tickets_screen.dart';
 import '../tracking/live_tracking_screen.dart';
 
@@ -188,6 +189,7 @@ class _QuickGrid extends StatelessWidget {
   Widget build(BuildContext context) {
     final items = <(IconData, String, Widget)>[
       (Icons.route_outlined, 'Browse routes', const RoutesScreen()),
+      (Icons.location_on_outlined, 'Stops', const StopsScreen()),
       (Icons.my_location_outlined, 'Live tracking', const LiveTrackingScreen()),
       (Icons.people_outline, 'Occupancy', const OccupancyScreen()),
       (Icons.confirmation_number_outlined, 'My tickets', const TicketsScreen()),

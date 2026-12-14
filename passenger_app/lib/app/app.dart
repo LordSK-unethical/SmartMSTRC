@@ -12,6 +12,8 @@ class SmartMsrtcApp extends StatelessWidget {
       title: 'Smart MSRTC',
       debugShowCheckedModeBanner: false,
       theme: AppTheme.light,
+      darkTheme: AppTheme.dark,
+      themeMode: ThemeMode.system,
       home: const MainShell(),
     );
   }

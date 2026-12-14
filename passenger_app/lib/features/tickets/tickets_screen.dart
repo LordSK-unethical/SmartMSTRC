@@ -13,7 +13,10 @@ import '../auth/login_screen.dart';
 /// Tickets are records priced from observed fares; payment is not integrated
 /// and the UI says so wherever a ticket is shown.
 class TicketsScreen extends StatefulWidget {
-  const TicketsScreen({super.key});
+  const TicketsScreen({super.key, this.embedded = false});
+
+  /// True when hosted as a shell tab (shell provides the AppBar).
+  final bool embedded;
 
   @override
   State<TicketsScreen> createState() => _TicketsScreenState();
@@ -95,83 +98,82 @@ class _TicketsScreenState extends State<TicketsScreen> {
   @override
   Widget build(BuildContext context) {
     final signedIn = context.watch<AuthController>().isAuthenticated;
+    final Widget body = !signedIn
+        ? Center(
+            child: Padding(
+              padding: const EdgeInsets.all(AppTheme.space4),
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  const Text('Sign in to view your ticket records.',
+                      textAlign: TextAlign.center),
+                  const SizedBox(height: 12),
+                  FilledButton(
+                    onPressed: () async {
+                      final auth = context.read<AuthController>();
+                      await Navigator.of(context).push(
+                        MaterialPageRoute(builder: (_) => const LoginScreen()),
+                      );
+                      if (auth.isAuthenticated) {
+                        setState(() => _future = _load());
+                      }
+                    },
+                    child: const Text('Sign in'),
+                  ),
+                ],
+              ),
+            ),
+          )
+        : FutureBuilder<List<Ticket>>(
+            future: _future ??= _load(),
+            builder: (context, snapshot) {
+              if (snapshot.connectionState == ConnectionState.waiting) {
+                return const LoadingView(message: 'Loading tickets…');
+              }
+              if (snapshot.hasError) {
+                final e = snapshot.error;
+                return ErrorView(
+                  message: e is ApiException
+                      ? e.userMessage
+                      : 'Could not load tickets.',
+                  onRetry: () => setState(() => _future = _load()),
+                );
+              }
+              final tickets = snapshot.data ?? const [];
+              if (tickets.isEmpty) {
+                return const EmptyView(
+                  icon: Icons.confirmation_number_outlined,
+                  title: 'No tickets yet',
+                  message:
+                      'Issue a ticket from an observed fare on a route page.',
+                );
+              }
+              return ListView(
+                padding: const EdgeInsets.symmetric(vertical: AppTheme.space3),
+                children: [
+                  for (final ticket in tickets)
+                    Card(
+                      child: ListTile(
+                        leading: const Icon(Icons.confirmation_number_outlined,
+                            color: AppTheme.primary),
+                        title: Text(ticket.routeId),
+                        subtitle: Text(
+                          '${ticket.status} • ${ticket.adultCount} adult(s) • '
+                          '${ticket.totalFare == null ? 'Fare not recorded' : '₹${ticket.totalFare}'} • '
+                          'payment: ${ticket.paymentStatus}',
+                        ),
+                        trailing: const Icon(Icons.chevron_right),
+                        onTap: () => _showDetail(ticket),
+                      ),
+                    ),
+                ],
+              );
+            },
+          );
+    if (widget.embedded) return body;
     return Scaffold(
       appBar: AppBar(title: const Text('My tickets')),
-      body: !signedIn
-          ? Center(
-              child: Padding(
-                padding: const EdgeInsets.all(AppTheme.space4),
-                child: Column(
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    const Text('Sign in to view your ticket records.',
-                        textAlign: TextAlign.center),
-                    const SizedBox(height: 12),
-                    FilledButton(
-                      onPressed: () async {
-                        final auth = context.read<AuthController>();
-                        await Navigator.of(context).push(
-                          MaterialPageRoute(
-                              builder: (_) => const LoginScreen()),
-                        );
-                        if (auth.isAuthenticated) {
-                          setState(() => _future = _load());
-                        }
-                      },
-                      child: const Text('Sign in'),
-                    ),
-                  ],
-                ),
-              ),
-            )
-          : FutureBuilder<List<Ticket>>(
-              future: _future ??= _load(),
-              builder: (context, snapshot) {
-                if (snapshot.connectionState == ConnectionState.waiting) {
-                  return const LoadingView(message: 'Loading tickets…');
-                }
-                if (snapshot.hasError) {
-                  final e = snapshot.error;
-                  return ErrorView(
-                    message: e is ApiException
-                        ? e.userMessage
-                        : 'Could not load tickets.',
-                    onRetry: () => setState(() => _future = _load()),
-                  );
-                }
-                final tickets = snapshot.data ?? const [];
-                if (tickets.isEmpty) {
-                  return const EmptyView(
-                    icon: Icons.confirmation_number_outlined,
-                    title: 'No tickets yet',
-                    message:
-                        'Issue a ticket from an observed fare on a route page.',
-                  );
-                }
-                return ListView(
-                  padding:
-                      const EdgeInsets.symmetric(vertical: AppTheme.space3),
-                  children: [
-                    for (final ticket in tickets)
-                      Card(
-                        child: ListTile(
-                          leading: const Icon(
-                              Icons.confirmation_number_outlined,
-                              color: AppTheme.primary),
-                          title: Text(ticket.routeId),
-                          subtitle: Text(
-                            '${ticket.status} • ${ticket.adultCount} adult(s) • '
-                            '${ticket.totalFare == null ? 'Fare not recorded' : '₹${ticket.totalFare}'} • '
-                            'payment: ${ticket.paymentStatus}',
-                          ),
-                          trailing: const Icon(Icons.chevron_right),
-                          onTap: () => _showDetail(ticket),
-                        ),
-                      ),
-                  ],
-                );
-              },
-            ),
+      body: body,
     );
   }
 }

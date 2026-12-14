@@ -12,7 +12,10 @@ import 'route_detail_screen.dart';
 /// The API envelope's pagination total is consumed by the client layer only
 /// as data; "has more" is inferred from page fill (see ApiClient).
 class RoutesScreen extends StatefulWidget {
-  const RoutesScreen({super.key});
+  const RoutesScreen({super.key, this.embedded = false});
+
+  /// True when hosted as a shell tab (shell provides the AppBar).
+  final bool embedded;
 
   @override
   State<RoutesScreen> createState() => _RoutesScreenState();
@@ -89,44 +92,43 @@ class _RoutesScreenState extends State<RoutesScreen> {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(title: const Text('Routes')),
-      body: Column(
-        children: [
-          Padding(
-            padding: const EdgeInsets.fromLTRB(16, 12, 16, 8),
-            child: Row(
-              children: [
-                Expanded(
-                  child: TextField(
-                    controller: _search,
-                    decoration: const InputDecoration(
-                      labelText: 'Search routes (name or place)',
-                      prefixIcon: Icon(Icons.search),
-                    ),
-                    onSubmitted: (_) => _refresh(),
+    final Widget body = Column(
+      children: [
+        Padding(
+          padding: const EdgeInsets.fromLTRB(16, 12, 16, 8),
+          child: Row(
+            children: [
+              Expanded(
+                child: TextField(
+                  controller: _search,
+                  decoration: const InputDecoration(
+                    labelText: 'Search routes (name or place)',
+                    prefixIcon: Icon(Icons.search),
                   ),
+                  onSubmitted: (_) => _refresh(),
                 ),
-                const SizedBox(width: 8),
-                Expanded(
-                  child: TextField(
-                    controller: _district,
-                    decoration: const InputDecoration(
-                      labelText: 'District (optional)',
-                      prefixIcon: Icon(Icons.map_outlined),
-                    ),
-                    onSubmitted: (_) => _refresh(),
+              ),
+              const SizedBox(width: 8),
+              Expanded(
+                child: TextField(
+                  controller: _district,
+                  decoration: const InputDecoration(
+                    labelText: 'District (optional)',
+                    prefixIcon: Icon(Icons.map_outlined),
                   ),
+                  onSubmitted: (_) => _refresh(),
                 ),
-              ],
-            ),
+              ),
+            ],
           ),
-          Expanded(
-            child: _buildBody(),
-          ),
-        ],
-      ),
+        ),
+        Expanded(
+          child: _buildBody(),
+        ),
+      ],
     );
+    if (widget.embedded) return body;
+    return Scaffold(appBar: AppBar(title: const Text('Routes')), body: body);
   }
 
   Widget _buildBody() {

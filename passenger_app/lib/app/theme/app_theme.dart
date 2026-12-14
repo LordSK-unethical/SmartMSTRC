@@ -9,11 +9,18 @@ class AppTheme {
   static const Color _seed = Color(0xFF0B5FA5);
   static const Color _accent = Color(0xFFE8A020);
 
-  static ThemeData get light => ThemeData(
+  static ThemeData get light => _build(Brightness.light);
+
+  /// Dark counterpart on the same seed palette; the app follows the system
+  /// brightness (`ThemeMode.system`) by default.
+  static ThemeData get dark => _build(Brightness.dark);
+
+  static ThemeData _build(Brightness brightness) => ThemeData(
         useMaterial3: true,
-        colorScheme: ColorScheme.fromSeed(
-            seedColor: _seed, brightness: Brightness.light),
-        scaffoldBackgroundColor: const Color(0xFFF4F7FA),
+        colorScheme:
+            ColorScheme.fromSeed(seedColor: _seed, brightness: brightness),
+        scaffoldBackgroundColor:
+            brightness == Brightness.light ? const Color(0xFFF4F7FA) : null,
         appBarTheme: const AppBarTheme(
           backgroundColor: _seed,
           foregroundColor: Colors.white,
@@ -37,7 +44,7 @@ class AppTheme {
         inputDecorationTheme: InputDecorationTheme(
           border: OutlineInputBorder(borderRadius: BorderRadius.circular(12)),
           filled: true,
-          fillColor: Colors.white,
+          fillColor: brightness == Brightness.light ? Colors.white : null,
           contentPadding:
               const EdgeInsets.symmetric(horizontal: 14, vertical: 14),
         ),
