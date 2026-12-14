@@ -1,0 +1,56 @@
+{
+  "from_id": "85786",
+  "to_id": "86096",
+  "from_key": "AKOLA",
+  "to_key": "AKOT",
+  "from_label": "अकोला AKLCBS-AKOLA-AKOLA-AKOLA",
+  "to_label": "आकोट AKT-AKOT-AKOT-AKOLA",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 2,
+  "services": [
+    {
+      "row_index": 0,
+      "btn_id": "datatable-avl-bus-services:0:j_idt210",
+      "service_no": "L9293/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_0_j_idt210\",{id:\"datatable-avl-bus-services:0:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 100.0,
+      "route_name": "AKOLA TO CHINDWARA",
+      "starting_point": "AKOLA",
+      "ending_point": "AKOT",
+      "departure_time": "08:30",
+      "arrival_time": "09:30",
+      "duration_raw": "01:00"
+    },
+    {
+      "row_index": 1,
+      "btn_id": "datatable-avl-bus-services:1:j_idt210",
+      "service_no": "M10859/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_1_j_idt210\",{id:\"datatable-avl-bus-services:1:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 100.0,
+      "route_name": "MANGRULPIR TO PARATWADA",
+      "starting_point": "AKOLA",
+      "ending_point": "AKOT",
+      "departure_time": "14:15",
+      "arrival_time": "15:10",
+      "duration_raw": "00:55"
+    }
+  ],
+  "route_details": {
+    "L9293/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_0_j_idt210\",{id:\"datatable-avl-bus-services:0:j_idt210\"});});": {
+      "route_name": "AKOLA TO CHINDWARA",
+      "bus_type": "ORDINARY",
+      "starting_point": "AKOLA",
+      "ending_point": "AKOT",
+      "stops": []
+    },
+    "M10859/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_1_j_idt210\",{id:\"datatable-avl-bus-services:1:j_idt210\"});});": {
+      "route_name": "MANGRULPIR TO PARATWADA",
+      "bus_type": "ORDINARY",
+      "starting_point": "AKOLA",
+      "ending_point": "AKOT",
+      "stops": []
+    }
+  },
+  "no_services_message": false
+}

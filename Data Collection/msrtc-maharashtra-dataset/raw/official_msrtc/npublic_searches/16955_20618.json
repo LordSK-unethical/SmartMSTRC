@@ -1,0 +1,49 @@
+{
+  "from_id": "16955",
+  "to_id": "20618",
+  "from_key": "AHILYA_MALIWADA",
+  "to_key": "SHIRDI",
+  "from_label": "अ.नगर माळीवाडा ANGRMWD-AHILYA NAGAR MALIWADA-AHILYA NAGAR-AHILYA NAGAR",
+  "to_label": "शिर्डी SRDI-SHIRDI-RAHATA-AHMEDNAGAR",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 2,
+  "services": [
+    {
+      "row_index": 0,
+      "btn_id": "datatable-avl-bus-services:0:j_idt210",
+      "service_no": "L8056/2 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_0_j_idt210\",{id:\"datatable-avl-bus-services:0:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 180.0,
+      "route_name": "CHINCHWAD TO SHAHADA VIA AHILYA NAGAR MALIWADA",
+      "starting_point": "AHILYA NAGAR MALIWADA",
+      "ending_point": "SHIRDI",
+      "departure_time": "11:05",
+      "arrival_time": "13:03",
+      "duration_raw": "01:58"
+    },
+    {
+      "row_index": 1,
+      "btn_id": "datatable-avl-bus-services:1:j_idt210",
+      "service_no": "L8060/3 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_1_j_idt210\",{id:\"datatable-avl-bus-services:1:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 180.0,
+      "route_name": "CHINCHWAD TO SHAHADA VIA AHILYA NAGAR MALIWADA",
+      "starting_point": "AHILYA NAGAR MALIWADA",
+      "ending_point": "SHIRDI",
+      "departure_time": "23:00",
+      "arrival_time": "00:51",
+      "duration_raw": "01:50"
+    }
+  ],
+  "route_details": {
+    "L8056/2 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_0_j_idt210\",{id:\"datatable-avl-bus-services:0:j_idt210\"});});": {
+      "route_name": "CHINCHWAD TO SHAHADA VIA AHILYA NAGAR MALIWADA",
+      "bus_type": "ORDINARY",
+      "starting_point": "AHILYA NAGAR MALIWADA",
+      "ending_point": "SHIRDI",
+      "stops": []
+    }
+  },
+  "no_services_message": false
+}

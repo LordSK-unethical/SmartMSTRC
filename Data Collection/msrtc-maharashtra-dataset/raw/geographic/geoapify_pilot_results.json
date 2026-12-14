@@ -1,0 +1,5892 @@
+{
+ "summary": {
+  "run_at": "20261202T113320Z",
+  "provider": "Geoapify",
+  "endpoints": {
+   "geocode_search": "https://api.geoapify.com/v1/geocode/search",
+   "places": "https://api.geoapify.com/v2/places"
+  },
+  "sample_size": 100,
+  "districts_covered": 46,
+  "by_status": {
+   "no_mapped_transit_object": 49,
+   "no_match_after_validation": 39,
+   "provider_no_match": 12
+  },
+  "by_confidence": {},
+  "by_disposition": {
+   "unresolved": 100
+  },
+  "by_hint_source": {
+   "settlement": 63,
+   "facility": 25
+  },
+  "by_district": {
+   "Ahilyanagar": {
+    "no_mapped_transit_object": 1,
+    "no_match_after_validation": 4
+   },
+   "Akola": {
+    "no_match_after_validation": 3,
+    "no_mapped_transit_object": 1
+   },
+   "Amravati": {
+    "no_match_after_validation": 2,
+    "no_mapped_transit_object": 1
+   },
+   "Beed": {
+    "no_match_after_validation": 3
+   },
+   "Betul": {
+    "provider_no_match": 1
+   },
+   "Bhandara": {
+    "no_mapped_transit_object": 4
+   },
+   "Buldhana": {
+    "no_mapped_transit_object": 5
+   },
+   "Burhanpur": {
+    "provider_no_match": 1
+   },
+   "Chandrapur": {
+    "no_mapped_transit_object": 3
+   },
+   "Chattisgarh": {
+    "provider_no_match": 1
+   },
+   "Chhatrapati Sambhajinagar": {
+    "no_match_after_validation": 3,
+    "no_mapped_transit_object": 1
+   },
+   "Dharashiv": {
+    "no_mapped_transit_object": 4,
+    "no_match_after_validation": 1
+   },
+   "Dhule": {
+    "no_match_after_validation": 4,
+    "no_mapped_transit_object": 1
+   },
+   "Gadchiroli": {
+    "no_mapped_transit_object": 1
+   },
+   "Goa": {
+    "provider_no_match": 1
+   },
+   "Gondia": {
+    "no_mapped_transit_object": 1,
+    "no_match_after_validation": 1,
+    "provider_no_match": 1
+   },
+   "Guj": {
+    "no_mapped_transit_object": 1
+   },
+   "Hingoli": {
+    "no_mapped_transit_object": 1,
+    "no_match_after_validation": 1
+   },
+   "Jalgaon": {
+    "no_match_after_validation": 1,
+    "no_mapped_transit_object": 2
+   },
+   "Jalna": {
+    "no_match_after_validation": 2
+   },
+   "Kar": {
+    "no_mapped_transit_object": 1
+   },
+   "Kolhapur": {
+    "no_match_after_validation": 2
+   },
+   "Kumuram Bheem Asifabad": {
+    "provider_no_match": 2
+   },
+   "Latur": {
+    "no_mapped_transit_object": 2
+   },
+   "Mancherial": {
+    "provider_no_match": 1
+   },
+   "Mp": {
+    "provider_no_match": 1
+   },
+   "Mumbai City": {
+    "no_mapped_transit_object": 2
+   },
+   "Mumbai Suburban": {
+    "no_match_after_validation": 1,
+    "no_mapped_transit_object": 1
+   },
+   "Nagpur": {
+    "no_mapped_transit_object": 2
+   },
+   "Nanded": {
+    "provider_no_match": 1,
+    "no_mapped_transit_object": 1
+   },
+   "Nandurbar": {
+    "no_match_after_validation": 2
+   },
+   "Nashik": {
+    "no_mapped_transit_object": 2
+   },
+   "Palghar": {
+    "no_mapped_transit_object": 2
+   },
+   "Parbhani": {
+    "no_mapped_transit_object": 1
+   },
+   "Pune": {
+    "no_match_after_validation": 1
+   },
+   "Raigad": {
+    "no_mapped_transit_object": 2
+   },
+   "Ratnagiri": {
+    "no_match_after_validation": 1
+   },
+   "Sangli": {
+    "no_match_after_validation": 1,
+    "no_mapped_transit_object": 1
+   },
+   "Satara": {
+    "no_match_after_validation": 1,
+    "no_mapped_transit_object": 1
+   },
+   "Sindhudurg": {
+    "no_match_after_validation": 2
+   },
+   "Solapur": {
+    "no_mapped_transit_object": 1,
+    "no_match_after_validation": 1
+   },
+   "Telangana": {
+    "provider_no_match": 2
+   },
+   "Thane": {
+    "no_match_after_validation": 1,
+    "no_mapped_transit_object": 1
+   },
+   "UNKNOWN": {
+    "no_mapped_transit_object": 1
+   },
+   "Washim": {
+    "no_mapped_transit_object": 1
+   },
+   "Yavatmal": {
+    "no_match_after_validation": 1
+   }
+  },
+  "api": {
+   "requests_used": 241,
+   "by_endpoint": {
+    "geocode_search": 100,
+    "places": 141
+   },
+   "free_plan_quota_per_day": 3000,
+   "estimated_remaining_today": 2759,
+   "note": "estimated_remaining assumes no other usage today on this key"
+  },
+  "attribution": {
+   "data_source": "© OpenStreetMap contributors",
+   "license": "Open Database License (ODbL) 1.0",
+   "provider": "Powered by Geoapify"
+  },
+  "rules": [
+   "district + state validation",
+   "distinctive-token set-equality matching",
+   "object-type validation (bus_station/bus_stop/platform/stop_position/depot only)",
+   "railway-station rejection",
+   "settlement-centroid rejection",
+   "PMPML operator rejection",
+   "no automatic promotion to verified"
+  ]
+ },
+ "results": [
+  {
+   "stop_id": "STOP_OBS_KMONFT_CA6F2F",
+   "name_en": "KHANGAON FATA",
+   "name_mr": null,
+   "stop_type": "boarding_stop",
+   "district": null,
+   "is_depot": false,
+   "api_calls": 3,
+   "search_result_types": [
+    "city",
+    "city"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_mapped_transit_object",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city"
+     ],
+     "names": [
+      "Khangaon Thadi",
+      "Khangaon"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "facility candidate found but no mapped transport object nearby"
+  },
+  {
+   "stop_id": "STOP_NP_22939_MANGRULPIR",
+   "name_en": "MANGRULPIR",
+   "name_mr": "मगरुलपिर",
+   "stop_type": "boarding_stop",
+   "district": "Washim",
+   "is_depot": false,
+   "api_calls": 2,
+   "search_result_types": [
+    "city",
+    "street",
+    "street",
+    "amenity",
+    "street"
+   ],
+   "hint_source": "facility",
+   "pilot_status": "no_mapped_transit_object",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city",
+      "street"
+     ],
+     "names": [
+      "Mangrul Pir",
+      "Samruddhi Mahamarg",
+      "Samruddhi Mahamarg"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "facility candidate found but no mapped transport object nearby"
+  },
+  {
+   "stop_id": "STOP_NP_5528_SANT_MADKEBUWA_CHOWK_P",
+   "name_en": "SANT MADKEBUWA CHOWK PAREL",
+   "name_mr": "संत मडकेबुवा चौक परळ",
+   "stop_type": "boarding_stop",
+   "district": "Mumbai City",
+   "is_depot": false,
+   "api_calls": 3,
+   "search_result_types": [
+    "suburb",
+    "county",
+    "county",
+    "amenity",
+    "amenity"
+   ],
+   "hint_source": "facility",
+   "pilot_status": "no_mapped_transit_object",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "state_mismatch",
+     "states": [
+      "Madhya Pradesh",
+      "Uttar Pradesh"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "facility candidate found but no mapped transport object nearby"
+  },
+  {
+   "stop_id": "STOP_NP_95465_SAWALI",
+   "name_en": "SAWALI",
+   "name_mr": "सावली",
+   "stop_type": "bus_stand",
+   "district": "Chandrapur",
+   "is_depot": false,
+   "api_calls": 3,
+   "search_result_types": [
+    "city",
+    "suburb"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_mapped_transit_object",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city",
+      "suburb"
+     ],
+     "names": [
+      "Sawali",
+      "Sawali"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "facility candidate found but no mapped transport object nearby"
+  },
+  {
+   "stop_id": "STOP_NP_33649_ANKALI",
+   "name_en": "ANKALI",
+   "name_mr": "अंकली",
+   "stop_type": "bus_stand",
+   "district": "Sangli",
+   "is_depot": false,
+   "api_calls": 3,
+   "search_result_types": [
+    "city",
+    "city",
+    "suburb",
+    "city",
+    "city"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_match_after_validation",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "state_mismatch",
+     "states": [
+      "Karnataka",
+      "Madhya Pradesh"
+     ]
+    },
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city",
+      "suburb"
+     ],
+     "names": [
+      "Sangli",
+      "Ankali Malabhag",
+      "Ankali"
+     ]
+    },
+    {
+     "reason": "object_type_or_operator",
+     "objects": [
+      {
+       "osm_key": "node/1404484021",
+       "osm_class": "railway",
+       "osm_name": "Sangli"
+      },
+      {
+       "osm_key": "node/6593646583",
+       "osm_class": "railway",
+       "osm_name": "Vishrambag"
+      }
+     ]
+    }
+   ],
+   "evidence": {
+    "nearby_objects": [
+     {
+      "osm_key": "node/1404484021",
+      "osm_name": "Sangli",
+      "osm_class": "railway",
+      "distance_from_hint_m": 1163.3,
+      "categories": [
+       "public_transport",
+       "public_transport.train"
+      ]
+     },
+     {
+      "osm_key": "node/6593646583",
+      "osm_name": "Vishrambag",
+      "osm_class": "railway",
+      "distance_from_hint_m": 846.4,
+      "categories": [
+       "public_transport",
+       "public_transport.train"
+      ]
+     }
+    ],
+    "matcher": {},
+    "n_mapped_objects": 2
+   },
+   "notes": "mapped objects exist nearby but none passed the strict name/type rules"
+  },
+  {
+   "stop_id": "STOP_NP_2871_NANDGAON_FATA",
+   "name_en": "NANDGAON FATA",
+   "name_mr": "नांदगांव फाटा",
+   "stop_type": "boarding_stop",
+   "district": "Sindhudurg",
+   "is_depot": false,
+   "api_calls": 2,
+   "search_result_types": [
+    "city",
+    "city",
+    "county"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_match_after_validation",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "state_mismatch",
+     "states": [
+      "Chhattisgarh",
+      "Uttar Pradesh"
+     ]
+    },
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city"
+     ],
+     "names": [
+      "Nandgaon"
+     ]
+    },
+    {
+     "reason": "object_type_or_operator",
+     "objects": [
+      {
+       "osm_key": "node/1119932242",
+       "osm_class": "railway",
+       "osm_name": "Nandgaon"
+      },
+      {
+       "osm_key": "way/1316837997",
+       "osm_class": "railway",
+       "osm_name": null
+      },
+      {
+       "osm_key": "way/1316837998",
+       "osm_class": "railway",
+       "osm_name": null
+      }
+     ]
+    }
+   ],
+   "evidence": {
+    "nearby_objects": [
+     {
+      "osm_key": "node/1119932242",
+      "osm_name": "Nandgaon",
+      "osm_class": "railway",
+      "distance_from_hint_m": 568.6,
+      "categories": [
+       "public_transport",
+       "public_transport.train"
+      ]
+     },
+     {
+      "osm_key": "way/1316837997",
+      "osm_name": null,
+      "osm_class": "railway",
+      "distance_from_hint_m": 516.1,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "way/1316837998",
+      "osm_name": null,
+      "osm_class": "railway",
+      "distance_from_hint_m": 515.8,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     }
+    ],
+    "matcher": {},
+    "n_mapped_objects": 3
+   },
+   "notes": "mapped objects exist nearby but none passed the strict name/type rules"
+  },
+  {
+   "stop_id": "STOP_NP_79203_CHARTHANA",
+   "name_en": "CHARTHANA",
+   "name_mr": "चारठाणा",
+   "stop_type": "bus_stand",
+   "district": "Parbhani",
+   "is_depot": false,
+   "api_calls": 2,
+   "search_result_types": [
+    "city",
+    "amenity",
+    "city"
+   ],
+   "hint_source": "facility",
+   "pilot_status": "no_mapped_transit_object",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city"
+     ],
+     "names": [
+      "Parbhani",
+      "Charthana"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "facility candidate found but no mapped transport object nearby"
+  },
+  {
+   "stop_id": "STOP_NP_71045_HYDERABAD",
+   "name_en": "HYDERABAD",
+   "name_mr": "हैद्राबाद",
+   "stop_type": "bus_stand",
+   "district": "Telangana",
+   "is_depot": false,
+   "api_calls": 1,
+   "search_result_types": [
+    "city"
+   ],
+   "hint_source": null,
+   "pilot_status": "provider_no_match",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "state_mismatch",
+     "states": [
+      "Telangana"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "no Maharashtra candidate of any type returned"
+  },
+  {
+   "stop_id": "DEPOT_BHANDARA_D9D775",
+   "name_en": "Bhandara - गोंदिया",
+   "name_mr": "गोंदिया",
+   "stop_type": "depot",
+   "district": "Gondia",
+   "is_depot": true,
+   "api_calls": 2,
+   "search_result_types": [
+    "city"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_mapped_transit_object",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city"
+     ],
+     "names": [
+      "Bhandara City"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "facility candidate found but no mapped transport object nearby"
+  },
+  {
+   "stop_id": "STOP_BSD_BHANDARA_D9D775",
+   "name_en": "Bhandara (गोंदिया)",
+   "name_mr": "गोंदिया",
+   "stop_type": "bus_station",
+   "district": "Bhandara",
+   "is_depot": false,
+   "api_calls": 3,
+   "search_result_types": [
+    "city",
+    "street",
+    "street",
+    "street",
+    "street"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_mapped_transit_object",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city",
+      "street"
+     ],
+     "names": [
+      "Bhandara",
+      "Nagpur-Bhandara-Gondia Access Controlled Super Communication Expressway",
+      "Nagpur-Bhandara-Gondia Access Controlled Super Communication Expressway"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "facility candidate found but no mapped transport object nearby"
+  },
+  {
+   "stop_id": "STOP_NP_68354_DEWALA",
+   "name_en": "DEWALA",
+   "name_mr": "देवळा",
+   "stop_type": "bus_stand",
+   "district": "Nashik",
+   "is_depot": false,
+   "api_calls": 3,
+   "search_result_types": [
+    "city",
+    "city"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_mapped_transit_object",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city"
+     ],
+     "names": [
+      "Dewala",
+      "Dewala"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "facility candidate found but no mapped transport object nearby"
+  },
+  {
+   "stop_id": "STOP_NP_704_SAWANTWADI",
+   "name_en": "SAWANTWADI",
+   "name_mr": "सवादवाडी",
+   "stop_type": "bus_stand",
+   "district": "Raigad",
+   "is_depot": false,
+   "api_calls": 3,
+   "search_result_types": [
+    "city",
+    "city"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_mapped_transit_object",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city"
+     ],
+     "names": [
+      "Sawantwadi",
+      "Sawantwadi"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "facility candidate found but no mapped transport object nearby"
+  },
+  {
+   "stop_id": "STOP_NP_78410_HATTA",
+   "name_en": "HATTA",
+   "name_mr": "हॅटा",
+   "stop_type": "bus_stand",
+   "district": "Hingoli",
+   "is_depot": false,
+   "api_calls": 3,
+   "search_result_types": [
+    "city",
+    "suburb"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_mapped_transit_object",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city",
+      "suburb"
+     ],
+     "names": [
+      "Hatta",
+      "Hatta"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "facility candidate found but no mapped transport object nearby"
+  },
+  {
+   "stop_id": "STOP_NP_86044_SHIVAJI_FATA",
+   "name_en": "SHIVAJI FATA",
+   "name_mr": "शिवाजी फाटा",
+   "stop_type": "boarding_stop",
+   "district": "Akola",
+   "is_depot": false,
+   "api_calls": 3,
+   "search_result_types": [
+    "city",
+    "suburb",
+    "city"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_match_after_validation",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city",
+      "suburb"
+     ],
+     "names": [
+      "Akola",
+      "Shivaji Nagar",
+      "Shivaji Nagar"
+     ]
+    },
+    {
+     "reason": "object_type_or_operator",
+     "objects": [
+      {
+       "osm_key": "node/717322357",
+       "osm_class": "railway",
+       "osm_name": "Akola"
+      },
+      {
+       "osm_key": "node/1596307445",
+       "osm_class": "railway",
+       "osm_name": "Akola Junction"
+      },
+      {
+       "osm_key": "way/202307448",
+       "osm_class": "railway",
+       "osm_name": null
+      },
+      {
+       "osm_key": "way/202307519",
+       "osm_class": "railway",
+       "osm_name": null
+      },
+      {
+       "osm_key": "way/1099639335",
+       "osm_class": "railway",
+       "osm_name": null
+      }
+     ]
+    }
+   ],
+   "evidence": {
+    "nearby_objects": [
+     {
+      "osm_key": "node/717322357",
+      "osm_name": "Akola",
+      "osm_class": "railway",
+      "distance_from_hint_m": 1266.8,
+      "categories": [
+       "public_transport",
+       "public_transport.train"
+      ]
+     },
+     {
+      "osm_key": "node/1596307445",
+      "osm_name": "Akola Junction",
+      "osm_class": "railway",
+      "distance_from_hint_m": 1425.2,
+      "categories": [
+       "public_transport",
+       "public_transport.train"
+      ]
+     },
+     {
+      "osm_key": "way/202307448",
+      "osm_name": null,
+      "osm_class": "railway",
+      "distance_from_hint_m": 1313.2,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "way/202307519",
+      "osm_name": null,
+      "osm_class": "railway",
+      "distance_from_hint_m": 1313.2,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "way/1099639335",
+      "osm_name": null,
+      "osm_class": "railway",
+      "distance_from_hint_m": 1262.5,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "way/1099639338",
+      "osm_name": null,
+      "osm_class": "railway",
+      "distance_from_hint_m": 1313.2,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "node/763549837",
+      "osm_name": "Shivajinagar",
+      "osm_class": "railway",
+      "distance_from_hint_m": 603.4,
+      "categories": [
+       "public_transport",
+       "public_transport.train"
+      ]
+     },
+     {
+      "osm_key": "node/11097510271",
+      "osm_name": "Shivaji Nagar",
+      "osm_class": "railway",
+      "distance_from_hint_m": 456.8,
+      "categories": [
+       "public_transport",
+       "public_transport.subway"
+      ]
+     },
+     {
+      "osm_key": "way/218059628",
+      "osm_name": "Civil Court",
+      "osm_class": "railway",
+      "distance_from_hint_m": 1069.5,
+      "categories": [
+       "public_transport",
+       "public_transport.subway"
+      ]
+     },
+     {
+      "osm_key": "way/282484425",
+      "osm_name": "Lal Mahal",
+      "osm_class": "platform",
+      "distance_from_hint_m": 1495.5,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "way/282484451",
+      "osm_name": "Shaniwarwada",
+      "osm_class": "platform",
+      "distance_from_hint_m": 1260.3,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "way/283124012",
+      "osm_name": "Appa Balwant Chowk",
+      "osm_class": "platform",
+      "distance_from_hint_m": 1496.5,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "way/283124021",
+      "osm_name": "Kesariwada",
+      "osm_class": "platform",
+      "distance_from_hint_m": 1401.3,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "way/283124025",
+      "osm_name": "Mati Ganapati",
+      "osm_class": "platform",
+      "distance_from_hint_m": 1437.4,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "way/283124026",
+      "osm_name": "Nana Wada",
+      "osm_class": "platform",
+      "distance_from_hint_m": 1492.6,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     }
+    ],
+    "matcher": {},
+    "n_mapped_objects": 56
+   },
+   "notes": "mapped objects exist nearby but none passed the strict name/type rules"
+  },
+  {
+   "stop_id": "STOP_NP_89633_KAGAJNAGAR_FATA",
+   "name_en": "KAGAJNAGAR FATA",
+   "name_mr": "कागजनगर फाटा",
+   "stop_type": "boarding_stop",
+   "district": "Kumuram Bheem Asifabad",
+   "is_depot": false,
+   "api_calls": 1,
+   "search_result_types": [
+    "city"
+   ],
+   "hint_source": null,
+   "pilot_status": "provider_no_match",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "state_mismatch",
+     "states": [
+      "Telangana"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "no Maharashtra candidate of any type returned"
+  },
+  {
+   "stop_id": "STOP_NP_50647_ITEGAON_COLONY",
+   "name_en": "ITEGAON COLONY",
+   "name_mr": "इटेगाव कॉलनी",
+   "stop_type": "boarding_stop",
+   "district": "Beed",
+   "is_depot": false,
+   "api_calls": 2,
+   "search_result_types": [
+    "suburb"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_match_after_validation",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "suburb"
+     ],
+     "names": [
+      "Colony"
+     ]
+    },
+    {
+     "reason": "object_type_or_operator",
+     "objects": [
+      {
+       "osm_key": "node/823469674",
+       "osm_class": "railway",
+       "osm_name": "Khardi"
+      },
+      {
+       "osm_key": "way/533779229",
+       "osm_class": "railway",
+       "osm_name": null
+      },
+      {
+       "osm_key": "way/1499924912",
+       "osm_class": "railway",
+       "osm_name": null
+      }
+     ]
+    }
+   ],
+   "evidence": {
+    "nearby_objects": [
+     {
+      "osm_key": "node/823469674",
+      "osm_name": "Khardi",
+      "osm_class": "railway",
+      "distance_from_hint_m": 488.6,
+      "categories": [
+       "public_transport",
+       "public_transport.train"
+      ]
+     },
+     {
+      "osm_key": "way/309809014",
+      "osm_name": "Mumbai-Agra Road",
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 445.7,
+      "categories": [
+       "public_transport",
+       "public_transport.bus",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "node/3965350038",
+      "osm_name": "Khardi to Vaitarna Dam Stand",
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 884.7,
+      "categories": [
+       "public_transport",
+       "public_transport.bus"
+      ]
+     },
+     {
+      "osm_key": "way/533779229",
+      "osm_name": null,
+      "osm_class": "railway",
+      "distance_from_hint_m": 444.2,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "way/1499924912",
+      "osm_name": null,
+      "osm_class": "railway",
+      "distance_from_hint_m": 444.3,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     }
+    ],
+    "matcher": {},
+    "n_mapped_objects": 5
+   },
+   "notes": "mapped objects exist nearby but none passed the strict name/type rules"
+  },
+  {
+   "stop_id": "STOP_NP_87339_MURUM_FATA",
+   "name_en": "MURUM FATA",
+   "name_mr": "मुरूम फाटा",
+   "stop_type": "boarding_stop",
+   "district": "Dharashiv",
+   "is_depot": false,
+   "api_calls": 2,
+   "search_result_types": [
+    "city"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_mapped_transit_object",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city"
+     ],
+     "names": [
+      "Dharashiv"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "facility candidate found but no mapped transport object nearby"
+  },
+  {
+   "stop_id": "STOP_NP_85090_SONEGAON",
+   "name_en": "SONEGAON",
+   "name_mr": "सोनेगाव",
+   "stop_type": "bus_stand",
+   "district": "Nagpur",
+   "is_depot": false,
+   "api_calls": 2,
+   "search_result_types": [
+    "amenity"
+   ],
+   "hint_source": "facility",
+   "pilot_status": "no_mapped_transit_object",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [],
+   "evidence": {},
+   "notes": "facility candidate found but no mapped transport object nearby"
+  },
+  {
+   "stop_id": "STOP_NP_26340_KURUM_RLY_STN",
+   "name_en": "KURUM RLY. STN.",
+   "name_mr": "कुरुम रेल्वे स्टेशन",
+   "stop_type": "bus_station",
+   "district": "Akola",
+   "is_depot": false,
+   "api_calls": 3,
+   "search_result_types": [
+    "city",
+    "city",
+    "city",
+    "city",
+    "city"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_match_after_validation",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "state_mismatch",
+     "states": [
+      "Assam"
+     ]
+    },
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city"
+     ],
+     "names": [
+      "Akola",
+      "Rotegaon Rly Stn"
+     ]
+    },
+    {
+     "reason": "object_type_or_operator",
+     "objects": [
+      {
+       "osm_key": "node/717322357",
+       "osm_class": "railway",
+       "osm_name": "Akola"
+      },
+      {
+       "osm_key": "node/1596307445",
+       "osm_class": "railway",
+       "osm_name": "Akola Junction"
+      },
+      {
+       "osm_key": "way/202307448",
+       "osm_class": "railway",
+       "osm_name": null
+      },
+      {
+       "osm_key": "way/202307519",
+       "osm_class": "railway",
+       "osm_name": null
+      },
+      {
+       "osm_key": "way/1099639335",
+       "osm_class": "railway",
+       "osm_name": null
+      }
+     ]
+    }
+   ],
+   "evidence": {
+    "nearby_objects": [
+     {
+      "osm_key": "node/717322357",
+      "osm_name": "Akola",
+      "osm_class": "railway",
+      "distance_from_hint_m": 1266.8,
+      "categories": [
+       "public_transport",
+       "public_transport.train"
+      ]
+     },
+     {
+      "osm_key": "node/1596307445",
+      "osm_name": "Akola Junction",
+      "osm_class": "railway",
+      "distance_from_hint_m": 1425.2,
+      "categories": [
+       "public_transport",
+       "public_transport.train"
+      ]
+     },
+     {
+      "osm_key": "way/202307448",
+      "osm_name": null,
+      "osm_class": "railway",
+      "distance_from_hint_m": 1313.2,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "way/202307519",
+      "osm_name": null,
+      "osm_class": "railway",
+      "distance_from_hint_m": 1313.2,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "way/1099639335",
+      "osm_name": null,
+      "osm_class": "railway",
+      "distance_from_hint_m": 1262.5,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "way/1099639338",
+      "osm_name": null,
+      "osm_class": "railway",
+      "distance_from_hint_m": 1313.2,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "node/6266520452",
+      "osm_name": "Rotegaon",
+      "osm_class": "railway",
+      "distance_from_hint_m": 217.7,
+      "categories": [
+       "public_transport",
+       "public_transport.train"
+      ]
+     },
+     {
+      "osm_key": "way/1133562509",
+      "osm_name": null,
+      "osm_class": "railway",
+      "distance_from_hint_m": 227.1,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "way/1133562510",
+      "osm_name": null,
+      "osm_class": "railway",
+      "distance_from_hint_m": 103.3,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     }
+    ],
+    "matcher": {},
+    "n_mapped_objects": 9
+   },
+   "notes": "mapped objects exist nearby but none passed the strict name/type rules"
+  },
+  {
+   "stop_id": "STOP_NP_42601_VELAPUR",
+   "name_en": "VELAPUR",
+   "name_mr": "वेळापूर",
+   "stop_type": "bus_stand",
+   "district": "Solapur",
+   "is_depot": false,
+   "api_calls": 2,
+   "search_result_types": [
+    "city",
+    "amenity",
+    "city"
+   ],
+   "hint_source": "facility",
+   "pilot_status": "no_mapped_transit_object",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city"
+     ],
+     "names": [
+      "Solapur",
+      "Velapur"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "facility candidate found but no mapped transport object nearby"
+  },
+  {
+   "stop_id": "STOP_NP_24814_MALE_FATA",
+   "name_en": "MALE FATA",
+   "name_mr": "माले फाटा",
+   "stop_type": "boarding_stop",
+   "district": "Kolhapur",
+   "is_depot": false,
+   "api_calls": 3,
+   "search_result_types": [
+    "city",
+    "city",
+    "city",
+    "city",
+    "city"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_match_after_validation",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city"
+     ],
+     "names": [
+      "Kolhapur",
+      "Balwadi Fata",
+      "Ghadgewadi Fata"
+     ]
+    },
+    {
+     "reason": "object_type_or_operator",
+     "objects": [
+      {
+       "osm_key": "node/713156473",
+       "osm_class": "railway",
+       "osm_name": "Shri Chatrapati Shahu Maharaj Terminus"
+      },
+      {
+       "osm_key": "way/433843073",
+       "osm_class": "railway",
+       "osm_name": null
+      }
+     ]
+    }
+   ],
+   "evidence": {
+    "nearby_objects": [
+     {
+      "osm_key": "node/713156473",
+      "osm_name": "Shri Chatrapati Shahu Maharaj Terminus",
+      "osm_class": "railway",
+      "distance_from_hint_m": 304.1,
+      "categories": [
+       "public_transport",
+       "public_transport.train"
+      ]
+     },
+     {
+      "osm_key": "way/433843073",
+      "osm_name": null,
+      "osm_class": "railway",
+      "distance_from_hint_m": 225.3,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "node/4323332056",
+      "osm_name": null,
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 260.5,
+      "categories": [
+       "public_transport",
+       "public_transport.bus"
+      ]
+     },
+     {
+      "osm_key": "node/9998845455",
+      "osm_name": null,
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 833.5,
+      "categories": [
+       "public_transport",
+       "public_transport.bus",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "node/9998845456",
+      "osm_name": null,
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 768.4,
+      "categories": [
+       "public_transport",
+       "public_transport.bus",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "node/13333445369",
+      "osm_name": null,
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 321.9,
+      "categories": [
+       "public_transport",
+       "public_transport.bus"
+      ]
+     }
+    ],
+    "matcher": {},
+    "n_mapped_objects": 6
+   },
+   "notes": "mapped objects exist nearby but none passed the strict name/type rules"
+  },
+  {
+   "stop_id": "STOP_NP_53312_GOREGAON",
+   "name_en": "GOREGAON",
+   "name_mr": "गोरेगाव",
+   "stop_type": "bus_stand",
+   "district": "Gondia",
+   "is_depot": false,
+   "api_calls": 2,
+   "search_result_types": [
+    "city"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_match_after_validation",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city"
+     ],
+     "names": [
+      "Goregaon"
+     ]
+    },
+    {
+     "reason": "object_type_or_operator",
+     "objects": [
+      {
+       "osm_key": "node/6207725694",
+       "osm_class": "railway",
+       "osm_name": "Hirdamali"
+      }
+     ]
+    }
+   ],
+   "evidence": {
+    "nearby_objects": [
+     {
+      "osm_key": "node/6207725694",
+      "osm_name": "Hirdamali",
+      "osm_class": "railway",
+      "distance_from_hint_m": 423.9,
+      "categories": [
+       "public_transport",
+       "public_transport.train"
+      ]
+     }
+    ],
+    "matcher": {},
+    "n_mapped_objects": 1
+   },
+   "notes": "mapped objects exist nearby but none passed the strict name/type rules"
+  },
+  {
+   "stop_id": "STOP_NP_27216_WAGHOLI_FATA",
+   "name_en": "WAGHOLI FATA",
+   "name_mr": "वाघोली फाटा",
+   "stop_type": "boarding_stop",
+   "district": "Amravati",
+   "is_depot": false,
+   "api_calls": 3,
+   "search_result_types": [
+    "city",
+    "city"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_match_after_validation",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city"
+     ],
+     "names": [
+      "Wagholi",
+      "Amravati"
+     ]
+    },
+    {
+     "reason": "object_type_or_operator",
+     "objects": [
+      {
+       "osm_key": "node/4758155108",
+       "osm_class": "railway",
+       "osm_name": "Amravati"
+      },
+      {
+       "osm_key": "way/937080510",
+       "osm_class": "railway",
+       "osm_name": null
+      }
+     ]
+    }
+   ],
+   "evidence": {
+    "nearby_objects": [
+     {
+      "osm_key": "node/4758155108",
+      "osm_name": "Amravati",
+      "osm_class": "railway",
+      "distance_from_hint_m": 1310.5,
+      "categories": [
+       "public_transport",
+       "public_transport.train"
+      ]
+     },
+     {
+      "osm_key": "way/937080510",
+      "osm_name": null,
+      "osm_class": "railway",
+      "distance_from_hint_m": 1410.0,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "node/4899552001",
+      "osm_name": null,
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 843.7,
+      "categories": [
+       "public_transport",
+       "public_transport.bus"
+      ]
+     }
+    ],
+    "matcher": {},
+    "n_mapped_objects": 3
+   },
+   "notes": "mapped objects exist nearby but none passed the strict name/type rules"
+  },
+  {
+   "stop_id": "STOP_NP_55016_JAMB",
+   "name_en": "JAMB.",
+   "name_mr": "जाम",
+   "stop_type": "bus_stand",
+   "district": "Buldhana",
+   "is_depot": false,
+   "api_calls": 3,
+   "search_result_types": [
+    "city",
+    "suburb"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_mapped_transit_object",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city",
+      "suburb"
+     ],
+     "names": [
+      "Jamb",
+      "Jamb"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "facility candidate found but no mapped transport object nearby"
+  },
+  {
+   "stop_id": "STOP_NP_55883_KARANJA_CHOWK_AKOLA_X_",
+   "name_en": "KARANJA CHOWK AKOLA X RD.",
+   "name_mr": "कारंजा चौक अकोला x रोड",
+   "stop_type": "boarding_stop",
+   "district": "Buldhana",
+   "is_depot": false,
+   "api_calls": 3,
+   "search_result_types": [
+    "city",
+    "city",
+    "county"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_mapped_transit_object",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city",
+      "county"
+     ],
+     "names": [
+      "Buldhana",
+      "Buldana",
+      "Buldhana"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "facility candidate found but no mapped transport object nearby"
+  },
+  {
+   "stop_id": "STOP_NP_60284_NANDERKHEDA_FATA",
+   "name_en": "NANDERKHEDA FATA",
+   "name_mr": "नांदरखेडा फाटा",
+   "stop_type": "boarding_stop",
+   "district": "Nandurbar",
+   "is_depot": false,
+   "api_calls": 3,
+   "search_result_types": [
+    "city",
+    "city",
+    "city",
+    "city",
+    "suburb"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_match_after_validation",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city",
+      "suburb"
+     ],
+     "names": [
+      "Nandurbar",
+      "Tarti Fata",
+      "Chikni Fata"
+     ]
+    },
+    {
+     "reason": "object_type_or_operator",
+     "objects": [
+      {
+       "osm_key": "node/1149293681",
+       "osm_class": "railway",
+       "osm_name": "Nandurbar"
+      },
+      {
+       "osm_key": "way/1000521322",
+       "osm_class": "railway",
+       "osm_name": null
+      },
+      {
+       "osm_key": "way/1000521324",
+       "osm_class": "railway",
+       "osm_name": null
+      },
+      {
+       "osm_key": "way/1000521325",
+       "osm_class": "railway",
+       "osm_name": null
+      }
+     ]
+    }
+   ],
+   "evidence": {
+    "nearby_objects": [
+     {
+      "osm_key": "node/1149293681",
+      "osm_name": "Nandurbar",
+      "osm_class": "railway",
+      "distance_from_hint_m": 1165.3,
+      "categories": [
+       "public_transport",
+       "public_transport.train",
+       "wheelchair",
+       "wheelchair.yes"
+      ]
+     },
+     {
+      "osm_key": "way/1000521322",
+      "osm_name": null,
+      "osm_class": "railway",
+      "distance_from_hint_m": 1456.4,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "way/1000521324",
+      "osm_name": null,
+      "osm_class": "railway",
+      "distance_from_hint_m": 1202.2,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "way/1000521325",
+      "osm_name": null,
+      "osm_class": "railway",
+      "distance_from_hint_m": 1198.4,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     }
+    ],
+    "matcher": {},
+    "n_mapped_objects": 4
+   },
+   "notes": "mapped objects exist nearby but none passed the strict name/type rules"
+  },
+  {
+   "stop_id": "DEPOT_JALGAON_E38369",
+   "name_en": "Jalgaon - जामनेर",
+   "name_mr": "जामनेर",
+   "stop_type": "depot",
+   "district": "Jalgaon",
+   "is_depot": true,
+   "api_calls": 3,
+   "search_result_types": [
+    "city",
+    "county",
+    "city"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_match_after_validation",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "state_mismatch",
+     "states": [
+      "Madhya Pradesh"
+     ]
+    },
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city",
+      "county"
+     ],
+     "names": [
+      "Jamner",
+      "Jamner"
+     ]
+    },
+    {
+     "reason": "object_type_or_operator",
+     "objects": [
+      {
+       "osm_key": "node/2668344198",
+       "osm_class": "railway",
+       "osm_name": "Jamner"
+      }
+     ]
+    }
+   ],
+   "evidence": {
+    "nearby_objects": [
+     {
+      "osm_key": "node/2668344198",
+      "osm_name": "Jamner",
+      "osm_class": "railway",
+      "distance_from_hint_m": 588.1,
+      "categories": [
+       "public_transport",
+       "public_transport.train"
+      ]
+     }
+    ],
+    "matcher": {},
+    "n_mapped_objects": 1
+   },
+   "notes": "mapped objects exist nearby but none passed the strict name/type rules"
+  },
+  {
+   "stop_id": "DEPOT_BHANDARA_DFCB51",
+   "name_en": "Bhandara - साकोली",
+   "name_mr": "साकोली",
+   "stop_type": "depot",
+   "district": "Bhandara",
+   "is_depot": true,
+   "api_calls": 2,
+   "search_result_types": [
+    "city"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_mapped_transit_object",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city"
+     ],
+     "names": [
+      "Bhandara City"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "facility candidate found but no mapped transport object nearby"
+  },
+  {
+   "stop_id": "STOP_NP_5895_SANGURLI_FATA",
+   "name_en": "SANGURLI FATA",
+   "name_mr": "सांगूर्ली फाटा",
+   "stop_type": "boarding_stop",
+   "district": "Raigad",
+   "is_depot": false,
+   "api_calls": 3,
+   "search_result_types": [
+    "city",
+    "city",
+    "suburb",
+    "suburb",
+    "city"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_mapped_transit_object",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city",
+      "suburb"
+     ],
+     "names": [
+      "Lift Fata",
+      "Tarti Fata",
+      "Newasa Fata"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "facility candidate found but no mapped transport object nearby"
+  },
+  {
+   "stop_id": "STOP_NP_64238_PARTUR_WATUR_X_RD",
+   "name_en": "PARTUR/ WATUR X RD.",
+   "name_mr": "परतुर/वाटुर X रोड",
+   "stop_type": "boarding_stop",
+   "district": "Jalna",
+   "is_depot": false,
+   "api_calls": 2,
+   "search_result_types": [
+    "city",
+    "city",
+    "city"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_match_after_validation",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "state_mismatch",
+     "states": [
+      "Madhya Pradesh",
+      "Uttarakhand"
+     ]
+    },
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city"
+     ],
+     "names": [
+      "Jalna"
+     ]
+    },
+    {
+     "reason": "object_type_or_operator",
+     "objects": [
+      {
+       "osm_key": "node/732565263",
+       "osm_class": "railway",
+       "osm_name": "Jalna"
+      },
+      {
+       "osm_key": "way/1134996979",
+       "osm_class": "railway",
+       "osm_name": null
+      },
+      {
+       "osm_key": "way/1134996980",
+       "osm_class": "railway",
+       "osm_name": null
+      }
+     ]
+    }
+   ],
+   "evidence": {
+    "nearby_objects": [
+     {
+      "osm_key": "node/732565263",
+      "osm_name": "Jalna",
+      "osm_class": "railway",
+      "distance_from_hint_m": 1263.1,
+      "categories": [
+       "public_transport",
+       "public_transport.train"
+      ]
+     },
+     {
+      "osm_key": "way/1134996979",
+      "osm_name": null,
+      "osm_class": "railway",
+      "distance_from_hint_m": 1324.2,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "way/1134996980",
+      "osm_name": null,
+      "osm_class": "railway",
+      "distance_from_hint_m": 1322.5,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     }
+    ],
+    "matcher": {},
+    "n_mapped_objects": 3
+   },
+   "notes": "mapped objects exist nearby but none passed the strict name/type rules"
+  },
+  {
+   "stop_id": "STOP_NP_74642_CHICHOLA",
+   "name_en": "CHICHOLA",
+   "name_mr": "चिचोला",
+   "stop_type": "bus_stand",
+   "district": "Chattisgarh",
+   "is_depot": false,
+   "api_calls": 1,
+   "search_result_types": [
+    "city",
+    "amenity",
+    "amenity",
+    "amenity"
+   ],
+   "hint_source": null,
+   "pilot_status": "provider_no_match",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "state_mismatch",
+     "states": [
+      "Andhra Pradesh",
+      "Chhattisgarh"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "no Maharashtra candidate of any type returned"
+  },
+  {
+   "stop_id": "DEPOT_DHARASHIV_BD6071",
+   "name_en": "Dharashiv - धाराशिव",
+   "name_mr": "धाराशिव",
+   "stop_type": "depot",
+   "district": "Dharashiv",
+   "is_depot": true,
+   "api_calls": 2,
+   "search_result_types": [
+    "city"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_mapped_transit_object",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city"
+     ],
+     "names": [
+      "Dharashiv"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "facility candidate found but no mapped transport object nearby"
+  },
+  {
+   "stop_id": "STOP_NP_88519_COLLEGE",
+   "name_en": "COLLEGE",
+   "name_mr": "कॉलेज",
+   "stop_type": "boarding_stop",
+   "district": "Sangli",
+   "is_depot": false,
+   "api_calls": 3,
+   "search_result_types": [
+    "amenity",
+    "amenity",
+    "amenity",
+    "amenity",
+    "city"
+   ],
+   "hint_source": "facility",
+   "pilot_status": "no_mapped_transit_object",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city"
+     ],
+     "names": [
+      "Sangli"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "facility candidate found but no mapped transport object nearby"
+  },
+  {
+   "stop_id": "STOP_NP_89511_KOHAMARA_GONDIA_FATA",
+   "name_en": "KOHAMARA GONDIA FATA",
+   "name_mr": "कोहमरा गोंदीया फाटां",
+   "stop_type": "boarding_stop",
+   "district": "Gondia",
+   "is_depot": false,
+   "api_calls": 1,
+   "search_result_types": [],
+   "hint_source": null,
+   "pilot_status": "provider_no_match",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [],
+   "evidence": {},
+   "notes": "provider responded; no candidate of any type"
+  },
+  {
+   "stop_id": "DEPOT_AHILYANAGAR_B2F5B2",
+   "name_en": "Ahilyanagar - अकोले",
+   "name_mr": "अकोले",
+   "stop_type": "depot",
+   "district": "Ahilyanagar",
+   "is_depot": true,
+   "api_calls": 3,
+   "search_result_types": [
+    "city",
+    "city",
+    "county",
+    "street",
+    "street"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_mapped_transit_object",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city",
+      "county",
+      "street"
+     ],
+     "names": [
+      "Akole",
+      "Akola",
+      "Akola"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "facility candidate found but no mapped transport object nearby"
+  },
+  {
+   "stop_id": "STOP_NP_5393_GOREGAON_EAST_POLICE_S",
+   "name_en": "GOREGAON EAST POLICE STN.",
+   "name_mr": "गोरेगाव पुर्व पोलीस स्टेशन",
+   "stop_type": "bus_stand",
+   "district": "Mumbai Suburban",
+   "is_depot": false,
+   "api_calls": 3,
+   "search_result_types": [
+    "amenity",
+    "amenity",
+    "amenity",
+    "amenity",
+    "amenity"
+   ],
+   "hint_source": "facility",
+   "pilot_status": "no_match_after_validation",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "object_type_or_operator",
+     "objects": [
+      {
+       "osm_key": "node/3347034961",
+       "osm_class": "railway",
+       "osm_name": "Goregaon"
+      },
+      {
+       "osm_key": "way/166535201",
+       "osm_class": "railway",
+       "osm_name": null
+      }
+     ]
+    }
+   ],
+   "evidence": {
+    "nearby_objects": [
+     {
+      "osm_key": "node/3347034961",
+      "osm_name": "Goregaon",
+      "osm_class": "railway",
+      "distance_from_hint_m": 144.8,
+      "categories": [
+       "public_transport",
+       "public_transport.train"
+      ]
+     },
+     {
+      "osm_key": "node/6897787507",
+      "osm_name": "Goregaon Station(W)",
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 89.2,
+      "categories": [
+       "public_transport",
+       "public_transport.bus",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "node/6897787508",
+      "osm_name": "Goregaon Station",
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 104.9,
+      "categories": [
+       "public_transport",
+       "public_transport.bus",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "node/13384713482",
+      "osm_name": "Goregaon Bus Station (East)",
+      "osm_class": "platform",
+      "distance_from_hint_m": 22.2,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "way/166535201",
+      "osm_name": null,
+      "osm_class": "railway",
+      "distance_from_hint_m": 141.7,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "node/626537216",
+      "osm_name": "Vanrai",
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 185.5,
+      "categories": [
+       "public_transport",
+       "public_transport.bus",
+       "public_transport.platform"
+      ]
+     }
+    ],
+    "matcher": {},
+    "n_mapped_objects": 6
+   },
+   "notes": "mapped objects exist nearby but none passed the strict name/type rules"
+  },
+  {
+   "stop_id": "STOP_NP_78507_ZERO_FATA",
+   "name_en": "ZERO FATA",
+   "name_mr": "झिरो फाटा",
+   "stop_type": "boarding_stop",
+   "district": "Hingoli",
+   "is_depot": false,
+   "api_calls": 3,
+   "search_result_types": [
+    "city",
+    "city",
+    "city",
+    "city",
+    "suburb"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_match_after_validation",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city",
+      "suburb"
+     ],
+     "names": [
+      "Hingoli",
+      "Bangala Fata",
+      "Lift Fata"
+     ]
+    },
+    {
+     "reason": "object_type_or_operator",
+     "objects": [
+      {
+       "osm_key": "way/1041611232",
+       "osm_class": "railway",
+       "osm_name": null
+      }
+     ]
+    }
+   ],
+   "evidence": {
+    "nearby_objects": [
+     {
+      "osm_key": "way/1041611232",
+      "osm_name": null,
+      "osm_class": "railway",
+      "distance_from_hint_m": 1445.5,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     }
+    ],
+    "matcher": {},
+    "n_mapped_objects": 1
+   },
+   "notes": "mapped objects exist nearby but none passed the strict name/type rules"
+  },
+  {
+   "stop_id": "STOP_NP_61473_DASWEL_FATA",
+   "name_en": "DASWEL FATA",
+   "name_mr": "दसवेल फाटा",
+   "stop_type": "boarding_stop",
+   "district": "Dhule",
+   "is_depot": false,
+   "api_calls": 3,
+   "search_result_types": [
+    "city",
+    "city",
+    "city",
+    "suburb",
+    "suburb"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_match_after_validation",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city",
+      "suburb"
+     ],
+     "names": [
+      "Dhule",
+      "Daswel",
+      "Lift Fata"
+     ]
+    },
+    {
+     "reason": "object_type_or_operator",
+     "objects": [
+      {
+       "osm_key": "node/1224887450",
+       "osm_class": "railway",
+       "osm_name": "Dhule"
+      },
+      {
+       "osm_key": "way/509798953",
+       "osm_class": "railway",
+       "osm_name": null
+      }
+     ]
+    }
+   ],
+   "evidence": {
+    "nearby_objects": [
+     {
+      "osm_key": "node/1224887450",
+      "osm_name": "Dhule",
+      "osm_class": "railway",
+      "distance_from_hint_m": 1244.3,
+      "categories": [
+       "public_transport",
+       "public_transport.train"
+      ]
+     },
+     {
+      "osm_key": "way/509798953",
+      "osm_name": null,
+      "osm_class": "railway",
+      "distance_from_hint_m": 1290.6,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     }
+    ],
+    "matcher": {},
+    "n_mapped_objects": 2
+   },
+   "notes": "mapped objects exist nearby but none passed the strict name/type rules"
+  },
+  {
+   "stop_id": "STOP_NP_89634_REBANNA",
+   "name_en": "REBANNA",
+   "name_mr": "रेबन्ना",
+   "stop_type": "bus_stand",
+   "district": "Kumuram Bheem Asifabad",
+   "is_depot": false,
+   "api_calls": 1,
+   "search_result_types": [],
+   "hint_source": null,
+   "pilot_status": "provider_no_match",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [],
+   "evidence": {},
+   "notes": "provider responded; no candidate of any type"
+  },
+  {
+   "stop_id": "STOP_NP_4322_DIGHA_NAKA",
+   "name_en": "DIGHA NAKA",
+   "name_mr": "दिघा नाका",
+   "stop_type": "boarding_stop",
+   "district": "Thane",
+   "is_depot": false,
+   "api_calls": 3,
+   "search_result_types": [
+    "suburb",
+    "city"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_match_after_validation",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city",
+      "suburb"
+     ],
+     "names": [
+      "Jambli Naka",
+      "Jakat Naka"
+     ]
+    },
+    {
+     "reason": "object_type_or_operator",
+     "objects": [
+      {
+       "osm_key": "node/246582717",
+       "osm_class": "railway",
+       "osm_name": "Thane"
+      },
+      {
+       "osm_key": "way/434916263",
+       "osm_class": "railway",
+       "osm_name": "Trans-Harbour Line"
+      },
+      {
+       "osm_key": "way/434916264",
+       "osm_class": "railway",
+       "osm_name": "Thane"
+      },
+      {
+       "osm_key": "way/434916268",
+       "osm_class": "railway",
+       "osm_name": "Trans-Harbour Line"
+      }
+     ]
+    }
+   ],
+   "evidence": {
+    "nearby_objects": [
+     {
+      "osm_key": "node/246582717",
+      "osm_name": "Thane",
+      "osm_class": "railway",
+      "distance_from_hint_m": 716.3,
+      "categories": [
+       "internet_access",
+       "public_transport",
+       "public_transport.train"
+      ]
+     },
+     {
+      "osm_key": "node/317914119",
+      "osm_name": "Talao Pali",
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 225.7,
+      "categories": [
+       "public_transport",
+       "public_transport.bus",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "node/340363221",
+      "osm_name": "Thane Station (W)",
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 628.2,
+      "categories": [
+       "public_transport",
+       "public_transport.bus",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "node/414595018",
+      "osm_name": "Shishu Gyan Mandir",
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 805.2,
+      "categories": [
+       "public_transport",
+       "public_transport.bus",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "node/414595059",
+      "osm_name": "Vandana Cinema",
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 809.2,
+      "categories": [
+       "public_transport",
+       "public_transport.bus",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "node/414604709",
+      "osm_name": "Parmarth Niketan",
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 1202.1,
+      "categories": [
+       "public_transport",
+       "public_transport.bus",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "node/414726600",
+      "osm_name": "R.T.O",
+      "osm_class": "platform",
+      "distance_from_hint_m": 793.9,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "node/414727658",
+      "osm_name": "Holy Cross",
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 1167.9,
+      "categories": [
+       "public_transport",
+       "public_transport.bus",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "way/434916263",
+      "osm_name": "Trans-Harbour Line",
+      "osm_class": "railway",
+      "distance_from_hint_m": 797.7,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "way/434916264",
+      "osm_name": "Thane",
+      "osm_class": "railway",
+      "distance_from_hint_m": 883.3,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "way/434916268",
+      "osm_name": "Trans-Harbour Line",
+      "osm_class": "railway",
+      "distance_from_hint_m": 797.9,
+      "categories": [
+       "internet_access",
+       "public_transport",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "node/1078664390",
+      "osm_name": "Pradeep Society",
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 1124.8,
+      "categories": [
+       "public_transport",
+       "public_transport.bus",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "node/1078664593",
+      "osm_name": "Aradhana Cinema",
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 1008.4,
+      "categories": [
+       "public_transport",
+       "public_transport.bus",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "node/1184122848",
+      "osm_name": "Makhamali Talaav",
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 920.1,
+      "categories": [
+       "public_transport",
+       "public_transport.bus",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "node/1184122902",
+      "osm_name": "Khopat S.T. Terminus",
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 1029.2,
+      "categories": [
+       "public_transport",
+       "public_transport.bus",
+       "public_transport.platform"
+      ]
+     }
+    ],
+    "matcher": {},
+    "n_mapped_objects": 50
+   },
+   "notes": "mapped objects exist nearby but none passed the strict name/type rules"
+  },
+  {
+   "stop_id": "STOP_NP_89888_MEHEKAR_FATA",
+   "name_en": "MEHEKAR FATA",
+   "name_mr": "मेहेकर फाटा",
+   "stop_type": "boarding_stop",
+   "district": "Buldhana",
+   "is_depot": false,
+   "api_calls": 3,
+   "search_result_types": [
+    "city",
+    "city",
+    "suburb",
+    "suburb",
+    "city"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_mapped_transit_object",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city",
+      "suburb"
+     ],
+     "names": [
+      "Lift Fata",
+      "Tarti Fata",
+      "Newasa Fata"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "facility candidate found but no mapped transport object nearby"
+  },
+  {
+   "stop_id": "STOP_NP_60359_THANE_PADA",
+   "name_en": "THANE PADA",
+   "name_mr": "ठाणेपाडा",
+   "stop_type": "bus_stand",
+   "district": "Nandurbar",
+   "is_depot": false,
+   "api_calls": 2,
+   "search_result_types": [
+    "city",
+    "county"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_match_after_validation",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "state_mismatch",
+     "states": [
+      "Gujarat"
+     ]
+    },
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city"
+     ],
+     "names": [
+      "Nandurbar"
+     ]
+    },
+    {
+     "reason": "object_type_or_operator",
+     "objects": [
+      {
+       "osm_key": "node/1149293681",
+       "osm_class": "railway",
+       "osm_name": "Nandurbar"
+      },
+      {
+       "osm_key": "way/1000521322",
+       "osm_class": "railway",
+       "osm_name": null
+      },
+      {
+       "osm_key": "way/1000521324",
+       "osm_class": "railway",
+       "osm_name": null
+      },
+      {
+       "osm_key": "way/1000521325",
+       "osm_class": "railway",
+       "osm_name": null
+      }
+     ]
+    }
+   ],
+   "evidence": {
+    "nearby_objects": [
+     {
+      "osm_key": "node/1149293681",
+      "osm_name": "Nandurbar",
+      "osm_class": "railway",
+      "distance_from_hint_m": 1165.3,
+      "categories": [
+       "public_transport",
+       "public_transport.train",
+       "wheelchair",
+       "wheelchair.yes"
+      ]
+     },
+     {
+      "osm_key": "way/1000521322",
+      "osm_name": null,
+      "osm_class": "railway",
+      "distance_from_hint_m": 1456.4,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "way/1000521324",
+      "osm_name": null,
+      "osm_class": "railway",
+      "distance_from_hint_m": 1202.2,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "way/1000521325",
+      "osm_name": null,
+      "osm_class": "railway",
+      "distance_from_hint_m": 1198.4,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     }
+    ],
+    "matcher": {},
+    "n_mapped_objects": 4
+   },
+   "notes": "mapped objects exist nearby but none passed the strict name/type rules"
+  },
+  {
+   "stop_id": "STOP_NP_63790_MAHAKALA",
+   "name_en": "MAHAKALA",
+   "name_mr": "महाकाळा",
+   "stop_type": "bus_stand",
+   "district": "Jalna",
+   "is_depot": false,
+   "api_calls": 3,
+   "search_result_types": [
+    "city",
+    "city",
+    "amenity",
+    "city",
+    "amenity"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_match_after_validation",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "state_mismatch",
+     "states": [
+      "Bihar",
+      "Odisha",
+      "West Bengal"
+     ]
+    },
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city"
+     ],
+     "names": [
+      "Jalna",
+      "Mahakala"
+     ]
+    },
+    {
+     "reason": "object_type_or_operator",
+     "objects": [
+      {
+       "osm_key": "node/732565263",
+       "osm_class": "railway",
+       "osm_name": "Jalna"
+      },
+      {
+       "osm_key": "way/1134996979",
+       "osm_class": "railway",
+       "osm_name": null
+      },
+      {
+       "osm_key": "way/1134996980",
+       "osm_class": "railway",
+       "osm_name": null
+      }
+     ]
+    }
+   ],
+   "evidence": {
+    "nearby_objects": [
+     {
+      "osm_key": "node/732565263",
+      "osm_name": "Jalna",
+      "osm_class": "railway",
+      "distance_from_hint_m": 1263.1,
+      "categories": [
+       "public_transport",
+       "public_transport.train"
+      ]
+     },
+     {
+      "osm_key": "way/1134996979",
+      "osm_name": null,
+      "osm_class": "railway",
+      "distance_from_hint_m": 1324.2,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "way/1134996980",
+      "osm_name": null,
+      "osm_class": "railway",
+      "distance_from_hint_m": 1322.5,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     }
+    ],
+    "matcher": {},
+    "n_mapped_objects": 3
+   },
+   "notes": "mapped objects exist nearby but none passed the strict name/type rules"
+  },
+  {
+   "stop_id": "STOP_NP_33622_WATHAR_FATA",
+   "name_en": "WATHAR FATA",
+   "name_mr": "वाठार फाटा",
+   "stop_type": "boarding_stop",
+   "district": "Satara",
+   "is_depot": false,
+   "api_calls": 2,
+   "search_result_types": [
+    "amenity",
+    "city",
+    "city",
+    "city",
+    "city"
+   ],
+   "hint_source": "facility",
+   "pilot_status": "no_match_after_validation",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city"
+     ],
+     "names": [
+      "Wathar",
+      "Wathar Stn",
+      "Wathar Kiroli"
+     ]
+    },
+    {
+     "reason": "object_type_or_operator",
+     "objects": [
+      {
+       "osm_key": "node/6163559239",
+       "osm_class": "railway",
+       "osm_name": "Wathar"
+      }
+     ]
+    }
+   ],
+   "evidence": {
+    "nearby_objects": [
+     {
+      "osm_key": "node/6163559239",
+      "osm_name": "Wathar",
+      "osm_class": "railway",
+      "distance_from_hint_m": 0.0,
+      "categories": [
+       "public_transport",
+       "public_transport.train"
+      ]
+     },
+     {
+      "osm_key": "node/13617498601",
+      "osm_name": "Wathar Station Bus Stand",
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 43.3,
+      "categories": [
+       "public_transport",
+       "public_transport.bus",
+       "public_transport.platform"
+      ]
+     }
+    ],
+    "matcher": {},
+    "n_mapped_objects": 2
+   },
+   "notes": "mapped objects exist nearby but none passed the strict name/type rules"
+  },
+  {
+   "stop_id": "STOP_NP_74924_M_P_BORDER",
+   "name_en": "M P BORDER",
+   "name_mr": "म. प्र. बॉर्डर",
+   "stop_type": "bus_stand",
+   "district": "Burhanpur",
+   "is_depot": false,
+   "api_calls": 1,
+   "search_result_types": [
+    "street",
+    "street",
+    "street",
+    "street",
+    "street"
+   ],
+   "hint_source": null,
+   "pilot_status": "provider_no_match",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "state_mismatch",
+     "states": [
+      "Gujarat",
+      "Rajasthan",
+      "West Bengal"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "no Maharashtra candidate of any type returned"
+  },
+  {
+   "stop_id": "STOP_NP_65853_GODAVARI_MEDICAL_COLLE",
+   "name_en": "GODAVARI MEDICAL COLLEGE",
+   "name_mr": "गोदावरी मेडिकल कॉलेज",
+   "stop_type": "boarding_stop",
+   "district": "Jalgaon",
+   "is_depot": false,
+   "api_calls": 3,
+   "search_result_types": [
+    "city",
+    "amenity",
+    "amenity",
+    "amenity",
+    "amenity"
+   ],
+   "hint_source": "facility",
+   "pilot_status": "no_mapped_transit_object",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city"
+     ],
+     "names": [
+      "Jalgaon"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "facility candidate found but no mapped transport object nearby"
+  },
+  {
+   "stop_id": "STOP_BSD_DHARASHIV_8E1563",
+   "name_en": "Dharashiv (परंडा)",
+   "name_mr": "परंडा",
+   "stop_type": "bus_station",
+   "district": "Dharashiv",
+   "is_depot": false,
+   "api_calls": 3,
+   "search_result_types": [
+    "amenity",
+    "city",
+    "amenity",
+    "amenity",
+    "city"
+   ],
+   "hint_source": "facility",
+   "pilot_status": "no_match_after_validation",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "state_mismatch",
+     "states": [
+      "Chhattisgarh"
+     ]
+    },
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city"
+     ],
+     "names": [
+      "Dharashiv"
+     ]
+    },
+    {
+     "reason": "object_type_or_operator",
+     "objects": [
+      {
+       "osm_key": "node/2062209006",
+       "osm_class": "railway",
+       "osm_name": "Dharashiv"
+      },
+      {
+       "osm_key": "way/671375552",
+       "osm_class": "railway",
+       "osm_name": null
+      },
+      {
+       "osm_key": "way/671375554",
+       "osm_class": "railway",
+       "osm_name": null
+      }
+     ]
+    }
+   ],
+   "evidence": {
+    "nearby_objects": [
+     {
+      "osm_key": "node/2062209006",
+      "osm_name": "Dharashiv",
+      "osm_class": "railway",
+      "distance_from_hint_m": 0.0,
+      "categories": [
+       "public_transport",
+       "public_transport.train"
+      ]
+     },
+     {
+      "osm_key": "way/671375552",
+      "osm_name": null,
+      "osm_class": "railway",
+      "distance_from_hint_m": 71.5,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "way/671375554",
+      "osm_name": null,
+      "osm_class": "railway",
+      "distance_from_hint_m": 41.4,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     }
+    ],
+    "matcher": {},
+    "n_mapped_objects": 3
+   },
+   "notes": "mapped objects exist nearby but none passed the strict name/type rules"
+  },
+  {
+   "stop_id": "STOP_NP_38539_TAKA_FATA",
+   "name_en": "TAKA FATA",
+   "name_mr": "टाका फाटा",
+   "stop_type": "boarding_stop",
+   "district": "Chhatrapati Sambhajinagar",
+   "is_depot": false,
+   "api_calls": 2,
+   "search_result_types": [
+    "city"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_match_after_validation",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city"
+     ],
+     "names": [
+      "Chhatrapati Sambhajinagar"
+     ]
+    }
+   ],
+   "evidence": {
+    "nearby_objects": [
+     {
+      "osm_key": "node/3230899381",
+      "osm_name": "Bus Stop",
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 1490.8,
+      "categories": [
+       "public_transport",
+       "public_transport.bus"
+      ]
+     },
+     {
+      "osm_key": "node/13244987645",
+      "osm_name": "Godavari Patbandhare",
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 399.0,
+      "categories": [
+       "public_transport",
+       "public_transport.bus"
+      ]
+     },
+     {
+      "osm_key": "node/14046218388",
+      "osm_name": "Kalda Corner",
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 819.8,
+      "categories": [
+       "public_transport",
+       "public_transport.bus",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "node/14087893625",
+      "osm_name": "Seven Hill",
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 1419.2,
+      "categories": [
+       "public_transport",
+       "public_transport.bus",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "node/14089349409",
+      "osm_name": "Doodh Dairy",
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 635.5,
+      "categories": [
+       "public_transport",
+       "public_transport.bus",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "node/14089978921",
+      "osm_name": "Godavari Patbandhare",
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 391.5,
+      "categories": [
+       "public_transport",
+       "public_transport.bus"
+      ]
+     }
+    ],
+    "matcher": {},
+    "n_mapped_objects": 6
+   },
+   "notes": "mapped objects exist nearby but none passed the strict name/type rules"
+  },
+  {
+   "stop_id": "STOP_NP_54804_KHAPA_FATA",
+   "name_en": "KHAPA FATA",
+   "name_mr": "खापा फाटा",
+   "stop_type": "boarding_stop",
+   "district": "Bhandara",
+   "is_depot": false,
+   "api_calls": 2,
+   "search_result_types": [
+    "city",
+    "city",
+    "city",
+    "amenity"
+   ],
+   "hint_source": "facility",
+   "pilot_status": "no_mapped_transit_object",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city"
+     ],
+     "names": [
+      "Mohadi Khapa",
+      "Khapa Dawadipar",
+      "Khapa"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "facility candidate found but no mapped transport object nearby"
+  },
+  {
+   "stop_id": "STOP_BSD_DHULE_7890D5",
+   "name_en": "Dhule (शहादा)",
+   "name_mr": "शहादा",
+   "stop_type": "bus_station",
+   "district": "Dhule",
+   "is_depot": false,
+   "api_calls": 2,
+   "search_result_types": [
+    "amenity"
+   ],
+   "hint_source": "facility",
+   "pilot_status": "no_mapped_transit_object",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [],
+   "evidence": {},
+   "notes": "facility candidate found but no mapped transport object nearby"
+  },
+  {
+   "stop_id": "STOP_NP_23313_BOPGAON",
+   "name_en": "BOPGAON",
+   "name_mr": "बोरगांव",
+   "stop_type": "bus_stand",
+   "district": "Kolhapur",
+   "is_depot": false,
+   "api_calls": 3,
+   "search_result_types": [
+    "city",
+    "city"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_match_after_validation",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city"
+     ],
+     "names": [
+      "Kolhapur",
+      "Bopgaon"
+     ]
+    },
+    {
+     "reason": "object_type_or_operator",
+     "objects": [
+      {
+       "osm_key": "node/713156473",
+       "osm_class": "railway",
+       "osm_name": "Shri Chatrapati Shahu Maharaj Terminus"
+      },
+      {
+       "osm_key": "way/433843073",
+       "osm_class": "railway",
+       "osm_name": null
+      }
+     ]
+    }
+   ],
+   "evidence": {
+    "nearby_objects": [
+     {
+      "osm_key": "node/713156473",
+      "osm_name": "Shri Chatrapati Shahu Maharaj Terminus",
+      "osm_class": "railway",
+      "distance_from_hint_m": 304.1,
+      "categories": [
+       "public_transport",
+       "public_transport.train"
+      ]
+     },
+     {
+      "osm_key": "way/433843073",
+      "osm_name": null,
+      "osm_class": "railway",
+      "distance_from_hint_m": 225.3,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "node/4323332056",
+      "osm_name": null,
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 260.5,
+      "categories": [
+       "public_transport",
+       "public_transport.bus"
+      ]
+     },
+     {
+      "osm_key": "node/9998845455",
+      "osm_name": null,
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 833.5,
+      "categories": [
+       "public_transport",
+       "public_transport.bus",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "node/9998845456",
+      "osm_name": null,
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 768.4,
+      "categories": [
+       "public_transport",
+       "public_transport.bus",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "node/13333445369",
+      "osm_name": null,
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 321.9,
+      "categories": [
+       "public_transport",
+       "public_transport.bus"
+      ]
+     }
+    ],
+    "matcher": {},
+    "n_mapped_objects": 6
+   },
+   "notes": "mapped objects exist nearby but none passed the strict name/type rules"
+  },
+  {
+   "stop_id": "STOP_NP_41163_RENAPUR_X_RD",
+   "name_en": "RENAPUR X RD.",
+   "name_mr": "रेणापूर X रोड",
+   "stop_type": "boarding_stop",
+   "district": "Latur",
+   "is_depot": false,
+   "api_calls": 3,
+   "search_result_types": [
+    "city",
+    "city"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_mapped_transit_object",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city"
+     ],
+     "names": [
+      "Latur",
+      "Renapur"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "facility candidate found but no mapped transport object nearby"
+  },
+  {
+   "stop_id": "DEPOT_DHULE_905CB7",
+   "name_en": "Dhule - शिरपूर",
+   "name_mr": "शिरपूर",
+   "stop_type": "depot",
+   "district": "Dhule",
+   "is_depot": true,
+   "api_calls": 3,
+   "search_result_types": [
+    "city",
+    "city",
+    "county"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_match_after_validation",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city",
+      "county"
+     ],
+     "names": [
+      "Dhule",
+      "Shirpur",
+      "Shirpur Taluka"
+     ]
+    },
+    {
+     "reason": "object_type_or_operator",
+     "objects": [
+      {
+       "osm_key": "node/1224887450",
+       "osm_class": "railway",
+       "osm_name": "Dhule"
+      },
+      {
+       "osm_key": "way/509798953",
+       "osm_class": "railway",
+       "osm_name": null
+      }
+     ]
+    }
+   ],
+   "evidence": {
+    "nearby_objects": [
+     {
+      "osm_key": "node/1224887450",
+      "osm_name": "Dhule",
+      "osm_class": "railway",
+      "distance_from_hint_m": 1244.3,
+      "categories": [
+       "public_transport",
+       "public_transport.train"
+      ]
+     },
+     {
+      "osm_key": "way/509798953",
+      "osm_name": null,
+      "osm_class": "railway",
+      "distance_from_hint_m": 1290.6,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     }
+    ],
+    "matcher": {},
+    "n_mapped_objects": 2
+   },
+   "notes": "mapped objects exist nearby but none passed the strict name/type rules"
+  },
+  {
+   "stop_id": "STOP_NP_4199_SHAHAPUR",
+   "name_en": "SHAHAPUR",
+   "name_mr": "शहापुर",
+   "stop_type": "bus_stand",
+   "district": "Thane",
+   "is_depot": false,
+   "api_calls": 3,
+   "search_result_types": [
+    "city",
+    "suburb"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_mapped_transit_object",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city",
+      "suburb"
+     ],
+     "names": [
+      "Shahapur",
+      "Shahapur"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "facility candidate found but no mapped transport object nearby"
+  },
+  {
+   "stop_id": "STOP_NP_27302_DHAMORI",
+   "name_en": "DHAMORI",
+   "name_mr": "धामोरी",
+   "stop_type": "bus_stand",
+   "district": "Amravati",
+   "is_depot": false,
+   "api_calls": 2,
+   "search_result_types": [
+    "amenity",
+    "city",
+    "city",
+    "suburb",
+    "city"
+   ],
+   "hint_source": "facility",
+   "pilot_status": "no_mapped_transit_object",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city",
+      "suburb"
+     ],
+     "names": [
+      "Amravati",
+      "Dhamori",
+      "Dhamori"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "facility candidate found but no mapped transport object nearby"
+  },
+  {
+   "stop_id": "STOP_NP_84040_VOLTAS_FACTORY",
+   "name_en": "VOLTAS FACTORY",
+   "name_mr": "व्होल्टास फॅकटरी",
+   "stop_type": "boarding_stop",
+   "district": "Chandrapur",
+   "is_depot": false,
+   "api_calls": 3,
+   "search_result_types": [
+    "amenity",
+    "city",
+    "amenity",
+    "amenity",
+    "suburb"
+   ],
+   "hint_source": "facility",
+   "pilot_status": "no_mapped_transit_object",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city",
+      "suburb"
+     ],
+     "names": [
+      "Chandrapur",
+      "Shrigonda Factory"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "facility candidate found but no mapped transport object nearby"
+  },
+  {
+   "stop_id": "STOP_NP_2904_PHONDA",
+   "name_en": "PHONDA",
+   "name_mr": "फोंडा",
+   "stop_type": "bus_stand",
+   "district": "Sindhudurg",
+   "is_depot": false,
+   "api_calls": 3,
+   "search_result_types": [
+    "county",
+    "amenity",
+    "city",
+    "amenity",
+    "amenity"
+   ],
+   "hint_source": "facility",
+   "pilot_status": "no_match_after_validation",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city",
+      "county"
+     ],
+     "names": [
+      "Sindhudurg",
+      "Sindhudurg Killa"
+     ]
+    },
+    {
+     "reason": "object_type_or_operator",
+     "objects": [
+      {
+       "osm_key": "node/6166996097",
+       "osm_class": "railway",
+       "osm_name": "Sindhudurg"
+      },
+      {
+       "osm_key": "way/1041592759",
+       "osm_class": "railway",
+       "osm_name": "Sindhudurg"
+      },
+      {
+       "osm_key": "way/1041592760",
+       "osm_class": "railway",
+       "osm_name": "Sindhudurg"
+      }
+     ]
+    }
+   ],
+   "evidence": {
+    "nearby_objects": [
+     {
+      "osm_key": "node/6166996097",
+      "osm_name": "Sindhudurg",
+      "osm_class": "railway",
+      "distance_from_hint_m": 0.0,
+      "categories": [
+       "public_transport",
+       "public_transport.train"
+      ]
+     },
+     {
+      "osm_key": "way/1041592759",
+      "osm_name": "Sindhudurg",
+      "osm_class": "railway",
+      "distance_from_hint_m": 37.0,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "way/1041592760",
+      "osm_name": "Sindhudurg",
+      "osm_class": "railway",
+      "distance_from_hint_m": 17.7,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     }
+    ],
+    "matcher": {},
+    "n_mapped_objects": 3
+   },
+   "notes": "mapped objects exist nearby but none passed the strict name/type rules"
+  },
+  {
+   "stop_id": "STOP_NP_70189_ADGAON_NAKA",
+   "name_en": "ADGAON NAKA",
+   "name_mr": "आडगाव ना",
+   "stop_type": "boarding_stop",
+   "district": "Nashik",
+   "is_depot": false,
+   "api_calls": 2,
+   "search_result_types": [
+    "city",
+    "amenity",
+    "city",
+    "city",
+    "city"
+   ],
+   "hint_source": "facility",
+   "pilot_status": "no_mapped_transit_object",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city"
+     ],
+     "names": [
+      "Nashik",
+      "Adgaon",
+      "Adgaon Bhuvan"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "facility candidate found but no mapped transport object nearby"
+  },
+  {
+   "stop_id": "STOP_NP_5494_PATHANWADI",
+   "name_en": "PATHANWADI",
+   "name_mr": "पठाणवाडी",
+   "stop_type": "bus_stand",
+   "district": "Mumbai City",
+   "is_depot": false,
+   "api_calls": 2,
+   "search_result_types": [
+    "amenity",
+    "city"
+   ],
+   "hint_source": "facility",
+   "pilot_status": "no_mapped_transit_object",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city"
+     ],
+     "names": [
+      "Pathanwadi"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "facility candidate found but no mapped transport object nearby"
+  },
+  {
+   "stop_id": "STOP_NP_7156_KASA",
+   "name_en": "KASA",
+   "name_mr": "कासा",
+   "stop_type": "bus_stand",
+   "district": "Palghar",
+   "is_depot": false,
+   "api_calls": 3,
+   "search_result_types": [
+    "city",
+    "city"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_mapped_transit_object",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city"
+     ],
+     "names": [
+      "Kasa",
+      "Kasa Khurd"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "facility candidate found but no mapped transport object nearby"
+  },
+  {
+   "stop_id": "STOP_NP_56376_VIVEKANAND_NAGAR",
+   "name_en": "VIVEKANAND NAGAR",
+   "name_mr": "विवेकानंद नगर",
+   "stop_type": "bus_station",
+   "district": "Buldhana",
+   "is_depot": false,
+   "api_calls": 3,
+   "search_result_types": [
+    "city",
+    "city",
+    "county",
+    "city",
+    "suburb"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_mapped_transit_object",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city",
+      "county",
+      "suburb"
+     ],
+     "names": [
+      "Buldhana",
+      "Buldana",
+      "Buldhana"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "facility candidate found but no mapped transport object nearby"
+  },
+  {
+   "stop_id": "STOP_NP_8965_WARJE",
+   "name_en": "WARJE",
+   "name_mr": "वारजे",
+   "stop_type": "bus_stand",
+   "district": "Pune",
+   "is_depot": false,
+   "api_calls": 2,
+   "search_result_types": [
+    "street"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_match_after_validation",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "street"
+     ],
+     "names": [
+      "Warje Road"
+     ]
+    },
+    {
+     "reason": "object_type_or_operator",
+     "objects": [
+      {
+       "osm_key": "node/7944597709",
+       "osm_class": "railway",
+       "osm_name": "Kothrud Bus Depot"
+      },
+      {
+       "osm_key": "node/13586876711",
+       "osm_class": "bus_stop",
+       "reason": "pmpml_operator"
+      },
+      {
+       "osm_key": "node/13586876712",
+       "osm_class": "bus_stop",
+       "reason": "pmpml_operator"
+      },
+      {
+       "osm_key": "node/13586876713",
+       "osm_class": "bus_stop",
+       "reason": "pmpml_operator"
+      },
+      {
+       "osm_key": "node/13586876714",
+       "osm_class": "bus_stop",
+       "reason": "pmpml_operator"
+      }
+     ]
+    }
+   ],
+   "evidence": {
+    "nearby_objects": [
+     {
+      "osm_key": "way/282484447",
+      "osm_name": "Sahajanand",
+      "osm_class": "platform",
+      "distance_from_hint_m": 1353.8,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "way/282484448",
+      "osm_name": "Sahajanand",
+      "osm_class": "platform",
+      "distance_from_hint_m": 1381.0,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "way/283124015",
+      "osm_name": "Bharati Nagar",
+      "osm_class": "platform",
+      "distance_from_hint_m": 1399.4,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "way/283124022",
+      "osm_name": "Kothrud Depot",
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 1329.9,
+      "categories": [
+       "public_transport",
+       "public_transport.bus",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "node/763448439",
+      "osm_name": "Kumbare Park",
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 1119.1,
+      "categories": [
+       "public_transport",
+       "public_transport.bus"
+      ]
+     },
+     {
+      "osm_key": "node/1109210919",
+      "osm_name": "Kothrud Depot",
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 1278.5,
+      "categories": [
+       "public_transport",
+       "public_transport.bus"
+      ]
+     },
+     {
+      "osm_key": "way/1188405748",
+      "osm_name": "Kachra Depot",
+      "osm_class": "platform",
+      "distance_from_hint_m": 1477.5,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "node/2455119582",
+      "osm_name": "Guruganesh Nagar",
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 1233.9,
+      "categories": [
+       "public_transport",
+       "public_transport.bus"
+      ]
+     },
+     {
+      "osm_key": "node/2455119590",
+      "osm_name": "Guruganesh Nagar",
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 1232.9,
+      "categories": [
+       "public_transport",
+       "public_transport.bus"
+      ]
+     },
+     {
+      "osm_key": "node/2864314859",
+      "osm_name": "Mahesh Vidyalaya",
+      "osm_class": "platform",
+      "distance_from_hint_m": 1397.0,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "node/2864314860",
+      "osm_name": "Mahesh Vidyalaya",
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 1397.1,
+      "categories": [
+       "public_transport",
+       "public_transport.bus"
+      ]
+     },
+     {
+      "osm_key": "node/2864314861",
+      "osm_name": "Mahesh Vidyalaya",
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 1386.1,
+      "categories": [
+       "public_transport",
+       "public_transport.bus"
+      ]
+     },
+     {
+      "osm_key": "node/2864314862",
+      "osm_name": "Mahesh Vidyalaya",
+      "osm_class": "platform",
+      "distance_from_hint_m": 1386.0,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "node/2864314876",
+      "osm_name": "Sahajanand",
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 1374.5,
+      "categories": [
+       "public_transport",
+       "public_transport.bus"
+      ]
+     },
+     {
+      "osm_key": "node/2864314877",
+      "osm_name": "Sahajanand",
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 1363.1,
+      "categories": [
+       "public_transport",
+       "public_transport.bus"
+      ]
+     }
+    ],
+    "matcher": {},
+    "n_mapped_objects": 31
+   },
+   "notes": "mapped objects exist nearby but none passed the strict name/type rules"
+  },
+  {
+   "stop_id": "STOP_NP_58346_SHIRASGAON_FATA",
+   "name_en": "SHIRASGAON FATA",
+   "name_mr": "शिरसगाव फाटा",
+   "stop_type": "boarding_stop",
+   "district": "Yavatmal",
+   "is_depot": false,
+   "api_calls": 3,
+   "search_result_types": [
+    "city",
+    "city"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_match_after_validation",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city"
+     ],
+     "names": [
+      "Yavatmal",
+      "Shirasgaon"
+     ]
+    },
+    {
+     "reason": "object_type_or_operator",
+     "objects": [
+      {
+       "osm_key": "node/1802916847",
+       "osm_class": "railway",
+       "osm_name": "Yavatmal 1"
+      }
+     ]
+    }
+   ],
+   "evidence": {
+    "nearby_objects": [
+     {
+      "osm_key": "node/1802916847",
+      "osm_name": "Yavatmal 1",
+      "osm_class": "railway",
+      "distance_from_hint_m": 1389.0,
+      "categories": [
+       "public_transport",
+       "public_transport.train"
+      ]
+     }
+    ],
+    "matcher": {},
+    "n_mapped_objects": 1
+   },
+   "notes": "mapped objects exist nearby but none passed the strict name/type rules"
+  },
+  {
+   "stop_id": "STOP_NP_75700_CHUMBLI_FATA",
+   "name_en": "CHUMBLI FATA",
+   "name_mr": "चूंबळी फाटा",
+   "stop_type": "boarding_stop",
+   "district": "Beed",
+   "is_depot": false,
+   "api_calls": 3,
+   "search_result_types": [
+    "city",
+    "suburb",
+    "county",
+    "city"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_match_after_validation",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city",
+      "county",
+      "suburb"
+     ],
+     "names": [
+      "Beed",
+      "Beed",
+      "Bid"
+     ]
+    }
+   ],
+   "evidence": {
+    "nearby_objects": [
+     {
+      "osm_key": "way/240974995",
+      "osm_name": "Beed Bus Stand",
+      "osm_class": "bus_station",
+      "distance_from_hint_m": 547.2,
+      "categories": [
+       "building",
+       "building.transportation",
+       "public_transport",
+       "public_transport.bus"
+      ]
+     },
+     {
+      "osm_key": "node/4570178757",
+      "osm_name": null,
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 563.5,
+      "categories": [
+       "public_transport",
+       "public_transport.bus"
+      ]
+     }
+    ],
+    "matcher": {},
+    "n_mapped_objects": 2
+   },
+   "notes": "mapped objects exist nearby but none passed the strict name/type rules"
+  },
+  {
+   "stop_id": "STOP_NP_36367_CHATRAPATI_SAMBHAJI_NA",
+   "name_en": "CHATRAPATI SAMBHAJI NAGAR",
+   "name_mr": "छत्रपती संभाजी नगर",
+   "stop_type": "bus_station",
+   "district": "Chhatrapati Sambhajinagar",
+   "is_depot": false,
+   "api_calls": 3,
+   "search_result_types": [
+    "amenity",
+    "amenity",
+    "amenity",
+    "city"
+   ],
+   "hint_source": "facility",
+   "pilot_status": "no_mapped_transit_object",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city"
+     ],
+     "names": [
+      "Chhatrapati Sambhajinagar"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "facility candidate found but no mapped transport object nearby"
+  },
+  {
+   "stop_id": "STOP_NP_18970_PNDHARI_BRIDGE",
+   "name_en": "PNDHARI BRIDGE",
+   "name_mr": "पांढरी पुल",
+   "stop_type": "boarding_stop",
+   "district": "Ahilyanagar",
+   "is_depot": false,
+   "api_calls": 2,
+   "search_result_types": [
+    "city"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_match_after_validation",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city"
+     ],
+     "names": [
+      "Ahilyanagar"
+     ]
+    }
+   ],
+   "evidence": {
+    "nearby_objects": [
+     {
+      "osm_key": "node/4330682848",
+      "osm_name": null,
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 850.7,
+      "categories": [
+       "public_transport",
+       "public_transport.bus"
+      ]
+     }
+    ],
+    "matcher": {},
+    "n_mapped_objects": 1
+   },
+   "notes": "mapped objects exist nearby but none passed the strict name/type rules"
+  },
+  {
+   "stop_id": "STOP_NP_86735_DALIMB",
+   "name_en": "DALIMB",
+   "name_mr": "दाळिंब",
+   "stop_type": "bus_stand",
+   "district": "Dharashiv",
+   "is_depot": false,
+   "api_calls": 2,
+   "search_result_types": [
+    "city"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_mapped_transit_object",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city"
+     ],
+     "names": [
+      "Dalimb"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "facility candidate found but no mapped transport object nearby"
+  },
+  {
+   "stop_id": "STOP_BSD_AHILYANAGAR_2C3E8A",
+   "name_en": "Ahilyanagar (श्रीरामपूर)",
+   "name_mr": "श्रीरामपूर",
+   "stop_type": "bus_station",
+   "district": "Ahilyanagar",
+   "is_depot": false,
+   "api_calls": 3,
+   "search_result_types": [
+    "city",
+    "street"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_match_after_validation",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city",
+      "street"
+     ],
+     "names": [
+      "Ahilyanagar",
+      "Ahilyanagar-Kalyan Road"
+     ]
+    }
+   ],
+   "evidence": {
+    "nearby_objects": [
+     {
+      "osm_key": "node/4330682848",
+      "osm_name": null,
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 850.7,
+      "categories": [
+       "public_transport",
+       "public_transport.bus"
+      ]
+     }
+    ],
+    "matcher": {},
+    "n_mapped_objects": 1
+   },
+   "notes": "mapped objects exist nearby but none passed the strict name/type rules"
+  },
+  {
+   "stop_id": "STOP_NP_41646_PAHELA",
+   "name_en": "PAHELA",
+   "name_mr": "पहेला",
+   "stop_type": "bus_stand",
+   "district": "Bhandara",
+   "is_depot": false,
+   "api_calls": 3,
+   "search_result_types": [
+    "city",
+    "suburb"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_mapped_transit_object",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city",
+      "suburb"
+     ],
+     "names": [
+      "Pahela",
+      "Pahela"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "facility candidate found but no mapped transport object nearby"
+  },
+  {
+   "stop_id": "STOP_NP_87429_PARDI_FATA",
+   "name_en": "PARDI FATA",
+   "name_mr": "पार्डी फाटा",
+   "stop_type": "boarding_stop",
+   "district": "Dharashiv",
+   "is_depot": false,
+   "api_calls": 3,
+   "search_result_types": [
+    "city",
+    "city",
+    "street",
+    "street",
+    "street"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_mapped_transit_object",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "state_mismatch",
+     "states": [
+      "Gujarat"
+     ]
+    },
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city",
+      "street"
+     ],
+     "names": [
+      "Pardi",
+      "Pardi Osmanabad Road",
+      "Pardi Osmanabad Road"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "facility candidate found but no mapped transport object nearby"
+  },
+  {
+   "stop_id": "STOP_NP_72994_UDHANA",
+   "name_en": "UDHANA",
+   "name_mr": "उधाना",
+   "stop_type": "bus_stand",
+   "district": "Guj",
+   "is_depot": false,
+   "api_calls": 2,
+   "search_result_types": [
+    "state",
+    "street",
+    "street"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_mapped_transit_object",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "state_mismatch",
+     "states": [
+      "Gujarat"
+     ]
+    },
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "state"
+     ],
+     "names": [
+      "Maharashtra"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "facility candidate found but no mapped transport object nearby"
+  },
+  {
+   "stop_id": "STOP_NP_83321_VIDYAPITH",
+   "name_en": "VIDYAPITH",
+   "name_mr": "विद्यापीठ",
+   "stop_type": "bus_stand",
+   "district": "Nanded",
+   "is_depot": false,
+   "api_calls": 1,
+   "search_result_types": [
+    "suburb",
+    "amenity",
+    "amenity",
+    "city",
+    "amenity"
+   ],
+   "hint_source": null,
+   "pilot_status": "provider_no_match",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "state_mismatch",
+     "states": [
+      "Gujarat",
+      "Jharkhand",
+      "Madhya Pradesh",
+      "West Bengal"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "no Maharashtra candidate of any type returned"
+  },
+  {
+   "stop_id": "STOP_NP_74882_LALBARRA",
+   "name_en": "LALBARRA",
+   "name_mr": "लालबर्रा",
+   "stop_type": "bus_stand",
+   "district": "Mp",
+   "is_depot": false,
+   "api_calls": 1,
+   "search_result_types": [
+    "city"
+   ],
+   "hint_source": null,
+   "pilot_status": "provider_no_match",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "state_mismatch",
+     "states": [
+      "Madhya Pradesh"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "no Maharashtra candidate of any type returned"
+  },
+  {
+   "stop_id": "STOP_NP_71908_MHAPSA",
+   "name_en": "MHAPSA",
+   "name_mr": "म्हापसा",
+   "stop_type": "bus_stand",
+   "district": "Goa",
+   "is_depot": false,
+   "api_calls": 1,
+   "search_result_types": [],
+   "hint_source": null,
+   "pilot_status": "provider_no_match",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [],
+   "evidence": {},
+   "notes": "provider responded; no candidate of any type"
+  },
+  {
+   "stop_id": "STOP_NP_5529_SHANKAR_MANDIR_KANDIVA",
+   "name_en": "SHANKAR MANDIR KANDIVALI WEST",
+   "name_mr": "शंकर मंदीर कांदिवली (प.)",
+   "stop_type": "boarding_stop",
+   "district": "Mumbai Suburban",
+   "is_depot": false,
+   "api_calls": 2,
+   "search_result_types": [
+    "amenity"
+   ],
+   "hint_source": "facility",
+   "pilot_status": "no_mapped_transit_object",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [],
+   "evidence": {},
+   "notes": "facility candidate found but no mapped transport object nearby"
+  },
+  {
+   "stop_id": "STOP_NP_39199_GHAIGAON_FATA",
+   "name_en": "GHAIGAON FATA",
+   "name_mr": "घाइगाव फाटा",
+   "stop_type": "boarding_stop",
+   "district": "Chhatrapati Sambhajinagar",
+   "is_depot": false,
+   "api_calls": 3,
+   "search_result_types": [
+    "city",
+    "city"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_match_after_validation",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city"
+     ],
+     "names": [
+      "Chhatrapati Sambhajinagar",
+      "Sambhajinagar"
+     ]
+    }
+   ],
+   "evidence": {
+    "nearby_objects": [
+     {
+      "osm_key": "node/3230899381",
+      "osm_name": "Bus Stop",
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 1490.8,
+      "categories": [
+       "public_transport",
+       "public_transport.bus"
+      ]
+     },
+     {
+      "osm_key": "node/13244987645",
+      "osm_name": "Godavari Patbandhare",
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 399.0,
+      "categories": [
+       "public_transport",
+       "public_transport.bus"
+      ]
+     },
+     {
+      "osm_key": "node/14046218388",
+      "osm_name": "Kalda Corner",
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 819.8,
+      "categories": [
+       "public_transport",
+       "public_transport.bus",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "node/14087893625",
+      "osm_name": "Seven Hill",
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 1419.2,
+      "categories": [
+       "public_transport",
+       "public_transport.bus",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "node/14089349409",
+      "osm_name": "Doodh Dairy",
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 635.5,
+      "categories": [
+       "public_transport",
+       "public_transport.bus",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "node/14089978921",
+      "osm_name": "Godavari Patbandhare",
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 391.5,
+      "categories": [
+       "public_transport",
+       "public_transport.bus"
+      ]
+     }
+    ],
+    "matcher": {},
+    "n_mapped_objects": 6
+   },
+   "notes": "mapped objects exist nearby but none passed the strict name/type rules"
+  },
+  {
+   "stop_id": "STOP_NP_81511_HADGAON_X_RD",
+   "name_en": "HADGAON X RD.",
+   "name_mr": "हदगाव X रोड",
+   "stop_type": "boarding_stop",
+   "district": "Nanded",
+   "is_depot": false,
+   "api_calls": 3,
+   "search_result_types": [
+    "city",
+    "suburb",
+    "city",
+    "city"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_mapped_transit_object",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "state_mismatch",
+     "states": [
+      "Madhya Pradesh"
+     ]
+    },
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city"
+     ],
+     "names": [
+      "Nanded",
+      "Hadgaon"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "facility candidate found but no mapped transport object nearby"
+  },
+  {
+   "stop_id": "STOP_NP_41822_LONARA_FATA",
+   "name_en": "LONARA FATA",
+   "name_mr": "लोणारा फाटा",
+   "stop_type": "boarding_stop",
+   "district": "Chandrapur",
+   "is_depot": false,
+   "api_calls": 2,
+   "search_result_types": [
+    "city",
+    "city",
+    "amenity",
+    "suburb"
+   ],
+   "hint_source": "facility",
+   "pilot_status": "no_mapped_transit_object",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city",
+      "suburb"
+     ],
+     "names": [
+      "Chandrapur",
+      "Lonara",
+      "Newasa Fata"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "facility candidate found but no mapped transport object nearby"
+  },
+  {
+   "stop_id": "DEPOT_BULDHANA_1A87E0",
+   "name_en": "Buldhana - शेगांव",
+   "name_mr": "शेगांव",
+   "stop_type": "depot",
+   "district": "Buldhana",
+   "is_depot": true,
+   "api_calls": 3,
+   "search_result_types": [
+    "city",
+    "amenity",
+    "amenity",
+    "amenity",
+    "county"
+   ],
+   "hint_source": "facility",
+   "pilot_status": "no_mapped_transit_object",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city",
+      "county"
+     ],
+     "names": [
+      "Buldhana",
+      "Buldhana"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "facility candidate found but no mapped transport object nearby"
+  },
+  {
+   "stop_id": "DEPOT_AMRAVATI_A56209",
+   "name_en": "Amravati - अमरावती",
+   "name_mr": "अमरावती",
+   "stop_type": "depot",
+   "district": "Amravati",
+   "is_depot": true,
+   "api_calls": 2,
+   "search_result_types": [
+    "city"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_match_after_validation",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city"
+     ],
+     "names": [
+      "Amravati"
+     ]
+    },
+    {
+     "reason": "object_type_or_operator",
+     "objects": [
+      {
+       "osm_key": "node/4758155108",
+       "osm_class": "railway",
+       "osm_name": "Amravati"
+      },
+      {
+       "osm_key": "way/937080510",
+       "osm_class": "railway",
+       "osm_name": null
+      }
+     ]
+    }
+   ],
+   "evidence": {
+    "nearby_objects": [
+     {
+      "osm_key": "node/4758155108",
+      "osm_name": "Amravati",
+      "osm_class": "railway",
+      "distance_from_hint_m": 129.1,
+      "categories": [
+       "public_transport",
+       "public_transport.train"
+      ]
+     },
+     {
+      "osm_key": "way/937080510",
+      "osm_name": null,
+      "osm_class": "railway",
+      "distance_from_hint_m": 265.2,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "node/4899552001",
+      "osm_name": null,
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 489.7,
+      "categories": [
+       "public_transport",
+       "public_transport.bus"
+      ]
+     }
+    ],
+    "matcher": {},
+    "n_mapped_objects": 3
+   },
+   "notes": "mapped objects exist nearby but none passed the strict name/type rules"
+  },
+  {
+   "stop_id": "STOP_NP_89637_MANDAMARI",
+   "name_en": "MANDAMARI",
+   "name_mr": "मंदामारी",
+   "stop_type": "bus_stand",
+   "district": "Mancherial",
+   "is_depot": false,
+   "api_calls": 1,
+   "search_result_types": [
+    "city"
+   ],
+   "hint_source": null,
+   "pilot_status": "provider_no_match",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "state_mismatch",
+     "states": [
+      "Telangana"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "no Maharashtra candidate of any type returned"
+  },
+  {
+   "stop_id": "STOP_NP_84646_MINIWADA_FATA",
+   "name_en": "MINIWADA FATA",
+   "name_mr": "मिनिवाडा फाटा",
+   "stop_type": "boarding_stop",
+   "district": "Nagpur",
+   "is_depot": false,
+   "api_calls": 2,
+   "search_result_types": [
+    "city",
+    "city",
+    "amenity",
+    "city",
+    "suburb"
+   ],
+   "hint_source": "facility",
+   "pilot_status": "no_mapped_transit_object",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city",
+      "suburb"
+     ],
+     "names": [
+      "Nagpur",
+      "Miniwada",
+      "Lift Fata"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "facility candidate found but no mapped transport object nearby"
+  },
+  {
+   "stop_id": "STOP_NP_40308_PETH",
+   "name_en": "PETH",
+   "name_mr": "पेठ",
+   "stop_type": "bus_stand",
+   "district": "Latur",
+   "is_depot": false,
+   "api_calls": 3,
+   "search_result_types": [
+    "city",
+    "city"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_mapped_transit_object",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city"
+     ],
+     "names": [
+      "Latur",
+      "Peth"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "facility candidate found but no mapped transport object nearby"
+  },
+  {
+   "stop_id": "STOP_NP_33561_OZARDE",
+   "name_en": "OZARDE",
+   "name_mr": "ओझर्डे",
+   "stop_type": "bus_stand",
+   "district": "Satara",
+   "is_depot": false,
+   "api_calls": 3,
+   "search_result_types": [
+    "city",
+    "city"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_mapped_transit_object",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city"
+     ],
+     "names": [
+      "Ozarde",
+      "Ozarde Nv"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "facility candidate found but no mapped transport object nearby"
+  },
+  {
+   "stop_id": "STOP_NP_47160_MARKANDA_K",
+   "name_en": "MARKANDA K",
+   "name_mr": "मार्खंडा क",
+   "stop_type": "bus_stand",
+   "district": "Gadchiroli",
+   "is_depot": false,
+   "api_calls": 3,
+   "search_result_types": [
+    "city",
+    "city",
+    "county"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_mapped_transit_object",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city",
+      "county"
+     ],
+     "names": [
+      "Gadchiroli",
+      "Markanda",
+      "Gadchiroli"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "facility candidate found but no mapped transport object nearby"
+  },
+  {
+   "stop_id": "STOP_NP_61572_RAMI_FATA",
+   "name_en": "RAMI FATA",
+   "name_mr": "रामी फाटा",
+   "stop_type": "boarding_stop",
+   "district": "Dhule",
+   "is_depot": false,
+   "api_calls": 3,
+   "search_result_types": [
+    "city",
+    "city",
+    "city",
+    "city",
+    "suburb"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_match_after_validation",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city",
+      "suburb"
+     ],
+     "names": [
+      "Dhule",
+      "Rami",
+      "Tarti Fata"
+     ]
+    },
+    {
+     "reason": "object_type_or_operator",
+     "objects": [
+      {
+       "osm_key": "node/1224887450",
+       "osm_class": "railway",
+       "osm_name": "Dhule"
+      },
+      {
+       "osm_key": "way/509798953",
+       "osm_class": "railway",
+       "osm_name": null
+      }
+     ]
+    }
+   ],
+   "evidence": {
+    "nearby_objects": [
+     {
+      "osm_key": "node/1224887450",
+      "osm_name": "Dhule",
+      "osm_class": "railway",
+      "distance_from_hint_m": 1244.3,
+      "categories": [
+       "public_transport",
+       "public_transport.train"
+      ]
+     },
+     {
+      "osm_key": "way/509798953",
+      "osm_name": null,
+      "osm_class": "railway",
+      "distance_from_hint_m": 1290.6,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     }
+    ],
+    "matcher": {},
+    "n_mapped_objects": 2
+   },
+   "notes": "mapped objects exist nearby but none passed the strict name/type rules"
+  },
+  {
+   "stop_id": "STOP_NP_67042_GARKHEDE",
+   "name_en": "GARKHEDE",
+   "name_mr": "गारखेडे",
+   "stop_type": "bus_stand",
+   "district": "Jalgaon",
+   "is_depot": false,
+   "api_calls": 2,
+   "search_result_types": [
+    "city",
+    "amenity",
+    "city",
+    "suburb",
+    "city"
+   ],
+   "hint_source": "facility",
+   "pilot_status": "no_mapped_transit_object",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city",
+      "suburb"
+     ],
+     "names": [
+      "Jalgaon",
+      "Garkhede Bk",
+      "Garkhede Kh"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "facility candidate found but no mapped transport object nearby"
+  },
+  {
+   "stop_id": "STOP_NP_70917_ASIFABAD_FATA",
+   "name_en": "ASIFABAD FATA",
+   "name_mr": "असिफाबाद फाटा",
+   "stop_type": "boarding_stop",
+   "district": "Telangana",
+   "is_depot": false,
+   "api_calls": 1,
+   "search_result_types": [
+    "city",
+    "city"
+   ],
+   "hint_source": null,
+   "pilot_status": "provider_no_match",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "state_mismatch",
+     "states": [
+      "Telangana"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "no Maharashtra candidate of any type returned"
+  },
+  {
+   "stop_id": "STOP_NP_40674_BHIMA_NAGAR_FATA",
+   "name_en": "BHIMA NAGAR FATA",
+   "name_mr": "भिमा नगर फाटा",
+   "stop_type": "boarding_stop",
+   "district": "Solapur",
+   "is_depot": false,
+   "api_calls": 2,
+   "search_result_types": [
+    "city",
+    "street",
+    "street",
+    "street",
+    "street"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_match_after_validation",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "state_mismatch",
+     "states": [
+      "Karnataka",
+      "Tamil Nadu"
+     ]
+    },
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city"
+     ],
+     "names": [
+      "Solapur"
+     ]
+    }
+   ],
+   "evidence": {
+    "nearby_objects": [
+     {
+      "osm_key": "node/4408022650",
+      "osm_name": "Rangbhavan Bus Stop",
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 1027.9,
+      "categories": [
+       "public_transport",
+       "public_transport.bus"
+      ]
+     },
+     {
+      "osm_key": "node/4413078312",
+      "osm_name": null,
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 1197.6,
+      "categories": [
+       "public_transport",
+       "public_transport.bus"
+      ]
+     },
+     {
+      "osm_key": "node/4413078348",
+      "osm_name": null,
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 1290.0,
+      "categories": [
+       "public_transport",
+       "public_transport.bus"
+      ]
+     },
+     {
+      "osm_key": "node/4413078351",
+      "osm_name": null,
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 1292.6,
+      "categories": [
+       "public_transport",
+       "public_transport.bus"
+      ]
+     }
+    ],
+    "matcher": {},
+    "n_mapped_objects": 4
+   },
+   "notes": "mapped objects exist nearby but none passed the strict name/type rules"
+  },
+  {
+   "stop_id": "STOP_NP_4018_JAWHAR_FATA",
+   "name_en": "JAWHAR FATA",
+   "name_mr": "जव्हार फाटा",
+   "stop_type": "boarding_stop",
+   "district": "Palghar",
+   "is_depot": false,
+   "api_calls": 2,
+   "search_result_types": [
+    "city",
+    "city",
+    "city",
+    "amenity",
+    "amenity"
+   ],
+   "hint_source": "facility",
+   "pilot_status": "no_mapped_transit_object",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "state_mismatch",
+     "states": [
+      "Chhattisgarh"
+     ]
+    },
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city"
+     ],
+     "names": [
+      "Jawhar",
+      "Khare Jawhar Wadi",
+      "Juni Jawhar"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "facility candidate found but no mapped transport object nearby"
+  },
+  {
+   "stop_id": "STOP_NP_26400_PATUR_NANDPUR_FATA",
+   "name_en": "PATUR NANDPUR FATA",
+   "name_mr": "पातुर नंदापुर फाटा",
+   "stop_type": "boarding_stop",
+   "district": "Akola",
+   "is_depot": false,
+   "api_calls": 3,
+   "search_result_types": [
+    "city",
+    "city",
+    "city"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_mapped_transit_object",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "state_mismatch",
+     "states": [
+      "Andhra Pradesh"
+     ]
+    },
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city"
+     ],
+     "names": [
+      "Patur",
+      "Patur Nandapur"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "facility candidate found but no mapped transport object nearby"
+  },
+  {
+   "stop_id": "STOP_NP_65341_PURNEPADA",
+   "name_en": "PURNEPADA",
+   "name_mr": "पुरमेपाडा",
+   "stop_type": "bus_stand",
+   "district": "Dhule",
+   "is_depot": false,
+   "api_calls": 2,
+   "search_result_types": [
+    "city"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_match_after_validation",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city"
+     ],
+     "names": [
+      "Dhule"
+     ]
+    },
+    {
+     "reason": "object_type_or_operator",
+     "objects": [
+      {
+       "osm_key": "node/1224887450",
+       "osm_class": "railway",
+       "osm_name": "Dhule"
+      },
+      {
+       "osm_key": "way/509798953",
+       "osm_class": "railway",
+       "osm_name": null
+      }
+     ]
+    }
+   ],
+   "evidence": {
+    "nearby_objects": [
+     {
+      "osm_key": "node/1224887450",
+      "osm_name": "Dhule",
+      "osm_class": "railway",
+      "distance_from_hint_m": 1244.3,
+      "categories": [
+       "public_transport",
+       "public_transport.train"
+      ]
+     },
+     {
+      "osm_key": "way/509798953",
+      "osm_name": null,
+      "osm_class": "railway",
+      "distance_from_hint_m": 1290.6,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     }
+    ],
+    "matcher": {},
+    "n_mapped_objects": 2
+   },
+   "notes": "mapped objects exist nearby but none passed the strict name/type rules"
+  },
+  {
+   "stop_id": "STOP_NP_10983_PEDHAMBE_BRIDGE",
+   "name_en": "PEDHAMBE BRIDGE",
+   "name_mr": "पेढांबे पूल",
+   "stop_type": "boarding_stop",
+   "district": "Ratnagiri",
+   "is_depot": false,
+   "api_calls": 2,
+   "search_result_types": [
+    "city",
+    "city",
+    "city",
+    "city"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_match_after_validation",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "state_mismatch",
+     "states": [
+      "Andhra Pradesh",
+      "Kerala",
+      "Telangana"
+     ]
+    },
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city"
+     ],
+     "names": [
+      "Ratnagiri"
+     ]
+    }
+   ],
+   "evidence": {
+    "nearby_objects": [
+     {
+      "osm_key": "node/9794516136",
+      "osm_name": "Gita Bhavan",
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 589.1,
+      "categories": [
+       "public_transport",
+       "public_transport.bus"
+      ]
+     }
+    ],
+    "matcher": {},
+    "n_mapped_objects": 1
+   },
+   "notes": "mapped objects exist nearby but none passed the strict name/type rules"
+  },
+  {
+   "stop_id": "STOP_NP_37871_VERUL_GAON",
+   "name_en": "VERUL GAON",
+   "name_mr": "वेरुळ गाव",
+   "stop_type": "bus_stand",
+   "district": "Chhatrapati Sambhajinagar",
+   "is_depot": false,
+   "api_calls": 2,
+   "search_result_types": [
+    "city"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_match_after_validation",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city"
+     ],
+     "names": [
+      "Chhatrapati Sambhajinagar"
+     ]
+    }
+   ],
+   "evidence": {
+    "nearby_objects": [
+     {
+      "osm_key": "node/3230899381",
+      "osm_name": "Bus Stop",
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 1490.8,
+      "categories": [
+       "public_transport",
+       "public_transport.bus"
+      ]
+     },
+     {
+      "osm_key": "node/13244987645",
+      "osm_name": "Godavari Patbandhare",
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 399.0,
+      "categories": [
+       "public_transport",
+       "public_transport.bus"
+      ]
+     },
+     {
+      "osm_key": "node/14046218388",
+      "osm_name": "Kalda Corner",
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 819.8,
+      "categories": [
+       "public_transport",
+       "public_transport.bus",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "node/14087893625",
+      "osm_name": "Seven Hill",
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 1419.2,
+      "categories": [
+       "public_transport",
+       "public_transport.bus",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "node/14089349409",
+      "osm_name": "Doodh Dairy",
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 635.5,
+      "categories": [
+       "public_transport",
+       "public_transport.bus",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "node/14089978921",
+      "osm_name": "Godavari Patbandhare",
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 391.5,
+      "categories": [
+       "public_transport",
+       "public_transport.bus"
+      ]
+     }
+    ],
+    "matcher": {},
+    "n_mapped_objects": 6
+   },
+   "notes": "mapped objects exist nearby but none passed the strict name/type rules"
+  },
+  {
+   "stop_id": "STOP_NP_73843_MK_BORDER_BIDAR_ROAD",
+   "name_en": "MK BORDER BIDAR ROAD",
+   "name_mr": "एम के बा",
+   "stop_type": "bus_stand",
+   "district": "Kar",
+   "is_depot": false,
+   "api_calls": 3,
+   "search_result_types": [
+    "city",
+    "city",
+    "city",
+    "street",
+    "street"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_mapped_transit_object",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city",
+      "street"
+     ],
+     "names": [
+      "Kar Wadi",
+      "Kar Wasti",
+      "Nimbal Kar Wast"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "facility candidate found but no mapped transport object nearby"
+  },
+  {
+   "stop_id": "STOP_NP_21436_BALAM_TAKALI",
+   "name_en": "BALAM TAKALI",
+   "name_mr": "बालमटाकळी",
+   "stop_type": "bus_stand",
+   "district": "Ahilyanagar",
+   "is_depot": false,
+   "api_calls": 3,
+   "search_result_types": [
+    "city",
+    "city",
+    "city",
+    "city",
+    "city"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_match_after_validation",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "state_mismatch",
+     "states": [
+      "Bihar",
+      "Uttarakhand"
+     ]
+    },
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city"
+     ],
+     "names": [
+      "Ahilyanagar",
+      "Balam Takli",
+      "Balam Yelim"
+     ]
+    }
+   ],
+   "evidence": {
+    "nearby_objects": [
+     {
+      "osm_key": "node/4330682848",
+      "osm_name": null,
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 850.7,
+      "categories": [
+       "public_transport",
+       "public_transport.bus"
+      ]
+     }
+    ],
+    "matcher": {},
+    "n_mapped_objects": 1
+   },
+   "notes": "mapped objects exist nearby but none passed the strict name/type rules"
+  },
+  {
+   "stop_id": "STOP_NP_18951_NEWASA_FATA",
+   "name_en": "NEWASA FATA",
+   "name_mr": "नेवासा फाटा",
+   "stop_type": "boarding_stop",
+   "district": "Ahilyanagar",
+   "is_depot": false,
+   "api_calls": 3,
+   "search_result_types": [
+    "city",
+    "suburb"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_match_after_validation",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city",
+      "suburb"
+     ],
+     "names": [
+      "Ahilyanagar",
+      "Newasa Fata"
+     ]
+    }
+   ],
+   "evidence": {
+    "nearby_objects": [
+     {
+      "osm_key": "node/4330682848",
+      "osm_name": null,
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 850.7,
+      "categories": [
+       "public_transport",
+       "public_transport.bus"
+      ]
+     }
+    ],
+    "matcher": {},
+    "n_mapped_objects": 1
+   },
+   "notes": "mapped objects exist nearby but none passed the strict name/type rules"
+  },
+  {
+   "stop_id": "STOP_NP_26426_SONALI",
+   "name_en": "SONALI",
+   "name_mr": "सोनाळी",
+   "stop_type": "bus_stand",
+   "district": "Akola",
+   "is_depot": false,
+   "api_calls": 2,
+   "search_result_types": [
+    "city"
+   ],
+   "hint_source": "settlement",
+   "pilot_status": "no_match_after_validation",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city"
+     ],
+     "names": [
+      "Akola"
+     ]
+    },
+    {
+     "reason": "object_type_or_operator",
+     "objects": [
+      {
+       "osm_key": "node/717322357",
+       "osm_class": "railway",
+       "osm_name": "Akola"
+      },
+      {
+       "osm_key": "node/1596307445",
+       "osm_class": "railway",
+       "osm_name": "Akola Junction"
+      },
+      {
+       "osm_key": "way/202307448",
+       "osm_class": "railway",
+       "osm_name": null
+      },
+      {
+       "osm_key": "way/202307519",
+       "osm_class": "railway",
+       "osm_name": null
+      },
+      {
+       "osm_key": "way/1099639335",
+       "osm_class": "railway",
+       "osm_name": null
+      }
+     ]
+    }
+   ],
+   "evidence": {
+    "nearby_objects": [
+     {
+      "osm_key": "node/717322357",
+      "osm_name": "Akola",
+      "osm_class": "railway",
+      "distance_from_hint_m": 1266.8,
+      "categories": [
+       "public_transport",
+       "public_transport.train"
+      ]
+     },
+     {
+      "osm_key": "node/1596307445",
+      "osm_name": "Akola Junction",
+      "osm_class": "railway",
+      "distance_from_hint_m": 1425.2,
+      "categories": [
+       "public_transport",
+       "public_transport.train"
+      ]
+     },
+     {
+      "osm_key": "way/202307448",
+      "osm_name": null,
+      "osm_class": "railway",
+      "distance_from_hint_m": 1313.2,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "way/202307519",
+      "osm_name": null,
+      "osm_class": "railway",
+      "distance_from_hint_m": 1313.2,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "way/1099639335",
+      "osm_name": null,
+      "osm_class": "railway",
+      "distance_from_hint_m": 1262.5,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "way/1099639338",
+      "osm_name": null,
+      "osm_class": "railway",
+      "distance_from_hint_m": 1313.2,
+      "categories": [
+       "public_transport",
+       "public_transport.platform"
+      ]
+     }
+    ],
+    "matcher": {},
+    "n_mapped_objects": 6
+   },
+   "notes": "mapped objects exist nearby but none passed the strict name/type rules"
+  },
+  {
+   "stop_id": "STOP_NP_47853_GAJANAN_KHARKHANA",
+   "name_en": "GAJANAN KHARKHANA",
+   "name_mr": "गजानन कारखाना",
+   "stop_type": "bus_stand",
+   "district": "Beed",
+   "is_depot": false,
+   "api_calls": 3,
+   "search_result_types": [
+    "city",
+    "amenity",
+    "amenity",
+    "amenity",
+    "amenity"
+   ],
+   "hint_source": "facility",
+   "pilot_status": "no_match_after_validation",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "settlement_centroid",
+     "result_types": [
+      "city"
+     ],
+     "names": [
+      "Gajanan Wadi"
+     ]
+    },
+    {
+     "reason": "object_type_or_operator",
+     "objects": [
+      {
+       "osm_key": "node/13392226293",
+       "osm_class": "bus_stop",
+       "reason": "pmpml_operator"
+      }
+     ]
+    }
+   ],
+   "evidence": {
+    "nearby_objects": [
+     {
+      "osm_key": "node/13392226293",
+      "osm_name": "Charholi Phata",
+      "osm_class": "bus_stop",
+      "distance_from_hint_m": 85.1,
+      "categories": [
+       "public_transport",
+       "public_transport.bus",
+       "public_transport.platform"
+      ]
+     },
+     {
+      "osm_key": "way/1531022581",
+      "osm_name": null,
+      "osm_class": "platform",
+      "distance_from_hint_m": 85.3,
+      "categories": [
+       "public_transport",
+       "public_transport.platform",
+       "wheelchair",
+       "wheelchair.yes"
+      ]
+     }
+    ],
+    "matcher": {},
+    "n_mapped_objects": 2
+   },
+   "notes": "mapped objects exist nearby but none passed the strict name/type rules"
+  },
+  {
+   "stop_id": "STOP_NP_74578_BHILAI",
+   "name_en": "BHILAI",
+   "name_mr": "भिलाई",
+   "stop_type": "bus_stand",
+   "district": "Betul",
+   "is_depot": false,
+   "api_calls": 1,
+   "search_result_types": [
+    "city",
+    "suburb"
+   ],
+   "hint_source": null,
+   "pilot_status": "provider_no_match",
+   "matched_confidence": null,
+   "disposition": "unresolved",
+   "candidate": null,
+   "rejections": [
+    {
+     "reason": "state_mismatch",
+     "states": [
+      "Madhya Pradesh"
+     ]
+    }
+   ],
+   "evidence": {},
+   "notes": "no Maharashtra candidate of any type returned"
+  }
+ ]
+}

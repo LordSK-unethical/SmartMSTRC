@@ -1,0 +1,36 @@
+{
+  "from_id": "5427",
+  "to_id": "36367",
+  "from_key": "KURLA",
+  "to_key": "CSN",
+  "from_label": "कुर्ला नेहरु नगर KNN-KURLA NEHRU NAGAR-MUMBAI-MUMBAI",
+  "to_label": "छत्रपती संभाजी नगर CSNGR-CHATRAPATI SAMBHAJI NAGAR-CHHATRAPATI SAMBHAJINAGAR-CHHATRAPATI SAMBHAJINAGAR",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 1,
+  "services": [
+    {
+      "row_index": 0,
+      "btn_id": "datatable-avl-bus-services:0:j_idt210",
+      "service_no": "L720/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_0_j_idt210\",{id:\"datatable-avl-bus-services:0:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 740.0,
+      "route_name": "KURLA NEHRU NAGAR TO JAFRABAD",
+      "starting_point": "KURLA NEHRU NAGAR",
+      "ending_point": "CHATRAPATI SAMBHAJI NAGAR",
+      "departure_time": "06:45",
+      "arrival_time": "16:25",
+      "duration_raw": "09:40"
+    }
+  ],
+  "route_details": {
+    "L720/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_0_j_idt210\",{id:\"datatable-avl-bus-services:0:j_idt210\"});});": {
+      "route_name": "KURLA NEHRU NAGAR TO JAFRABAD",
+      "bus_type": "ORDINARY",
+      "starting_point": "KURLA NEHRU NAGAR",
+      "ending_point": "CHATRAPATI SAMBHAJI NAGAR",
+      "stops": []
+    }
+  },
+  "no_services_message": false
+}

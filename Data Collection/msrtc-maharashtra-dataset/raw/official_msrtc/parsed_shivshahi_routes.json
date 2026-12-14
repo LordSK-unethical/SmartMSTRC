@@ -1,0 +1,1868 @@
+[
+  {
+    "division_mr": "मुंबई",
+    "route_mr": "मुंबई सेंट्रल ते अलिबाग",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "मुंबई",
+    "route_mr": "अलिबाग ते मुंबई सेंट्रल",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "मुंबई",
+    "route_mr": "मुंबई सेंट्रल ते त्रिंबकेश्व, मार्गे नाशिक सीबीएस",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "मुंबई",
+    "route_mr": "त्रिंबकेश्वर ते मुंबई सेंट्रल, मार्गे नाशिक महामार्ग",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "ठाणे",
+    "route_mr": "बोरीवली सुकुर्वादी ते ठाणे (रेल्वे स्टेशन ) ,मार्गे वर्सोवा",
+    "daily_trips": "72",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "ठाणे",
+    "route_mr": "ठाणे (रेल्वे स्टेशन ) ते बोरीवली सुकुर्वादी ,मार्गे वर्सोवा",
+    "daily_trips": "72",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "ठाणे",
+    "route_mr": "कोल्हापुर ते ठाणे ( सी बी एस ),मार्गे कात्रज बायपास कॉर्नर",
+    "daily_trips": "3",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "ठाणे",
+    "route_mr": "ठाणे (सी बी एस ) ते शेगाव ,मार्गे धुळे",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "ठाणे",
+    "route_mr": "शेगाव ते ठाणे (सी बी एस ) ,मार्गे धुळे",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "ठाणे",
+    "route_mr": "ठाणे (सी बी एस ) ते कोल्हापुर ,मार्गे कात्रज बायपास कॉर्नर",
+    "daily_trips": "3",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "रायगड",
+    "route_mr": "बोरीवली(नॅन्सी कॉलनी) ते महाड",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "रायगड",
+    "route_mr": "मुंबई सेंट्रल ते महाड",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "रायगड",
+    "route_mr": "महाड ते मुंबई सेन्ट्रल",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "रायगड",
+    "route_mr": "महाड ते बोरीवली (नॅन्सी कॉलनी)",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "रायगड",
+    "route_mr": "महाड ते जळगाव",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "रायगड",
+    "route_mr": "जळगाव ते महाड",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "रायगड",
+    "route_mr": "मुरुड ते पुणे (स्वारगेट)",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "रायगड",
+    "route_mr": "पुणे (स्वारगेट ) ते मुरुड",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "रायगड",
+    "route_mr": "भिवंडी ते श्रीवर्धन",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "रायगड",
+    "route_mr": "मुंबई सेन्ट्रल ते श्रीवर्धन",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "रायगड",
+    "route_mr": "श्रीवर्धन ते मुंबई सेन्ट्रल",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "रायगड",
+    "route_mr": "श्रीवर्धन ते भिवंडी",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "रत्नागिरी",
+    "route_mr": "चिंचवड ते चिपळूण",
+    "daily_trips": "11",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "रत्नागिरी",
+    "route_mr": "चिपळूण ते चिंचवड",
+    "daily_trips": "3",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "रत्नागिरी",
+    "route_mr": "मुंबई सेन्ट्रल ते दापोली",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "रत्नागिरी",
+    "route_mr": "बोरीवली(नॅन्सी कॉलनी) ते दापोली ,मार्गे पेन",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "रत्नागिरी",
+    "route_mr": "दापोली ते बोरीवली(नॅन्सी कॉलनी) ,मार्गे पेन",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "रत्नागिरी",
+    "route_mr": "दापोली ते मुंबई सेन्ट्रल",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "रत्नागिरी",
+    "route_mr": "बोरीवली(नॅन्सी कॉलनी) ते दापोली, मार्गे चारकोप",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "रत्नागिरी",
+    "route_mr": "मुंबई सेन्ट्रल ते रत्नागिरी",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "रत्नागिरी",
+    "route_mr": "रत्नागिरी ते मुंबई सेन्ट्रल",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "रत्नागिरी",
+    "route_mr": "रत्नागिरी ते बोरीवली(नॅन्सी कॉलनी)",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "रत्नागिरी",
+    "route_mr": "रत्नागिरी ते कोल्हापुर",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "रत्नागिरी",
+    "route_mr": "कोल्हापुर ते रत्नागिरी",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "रत्नागिरी",
+    "route_mr": "बोरीवली(नॅन्सी कॉलनी) ते रत्नागिरी, मार्गे पठाण वाडी",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "रत्नागिरी",
+    "route_mr": "रत्नागिरी ते निगडी ,मार्गे कोकरूड",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "रत्नागिरी",
+    "route_mr": "निगडी ते रत्नागिरी ,मार्गे कोकरूड",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "सिंधुदूर्ग",
+    "route_mr": "चिंचवड ते कुडाळ",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "सिंधुदूर्ग",
+    "route_mr": "कुडाळ ते चिंचवड",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "सिंधुदूर्ग",
+    "route_mr": "निगडी ते मालवण",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "सिंधुदूर्ग",
+    "route_mr": "मालवण ते निगडी, मार्गे फोंडा",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "सिंधुदूर्ग",
+    "route_mr": "निगडी ते सावंतवाडी",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "सिंधुदूर्ग",
+    "route_mr": "निगडी ते सावंतवाडी, मार्गे गाधीन्ग्लाज",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "सिंधुदूर्ग",
+    "route_mr": "सावंतवाडी ते निगडी",
+    "daily_trips": "3",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "सिंधुदूर्ग",
+    "route_mr": "सावंतवाडी ते निगडी, मार्गे गाधीन्ग्लाज",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "सिंधुदूर्ग",
+    "route_mr": "वेंगुर्ले ते चिंचवड ,मार्गे तरला",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "सिंधुदूर्ग",
+    "route_mr": "चिंचवड ते वेंगुर्ले ,मार्गे तरला",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "पुणे",
+    "route_mr": "चिंचवड ते चिपळूण, मार्गे शिरवळ",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "पुणे",
+    "route_mr": "चिंचवड ते दापोली",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "पुणे",
+    "route_mr": "पुणे (शिवाजीनगर ) ते नाशिक (सी बी एस ) ,मार्गे दापोडी ऑक्ट्रोई नाक",
+    "daily_trips": "3",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "पुणे",
+    "route_mr": "दापोली ते चिंचवड",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "पुणे",
+    "route_mr": "चिपळूण ते चिंचवड",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "पुणे",
+    "route_mr": "चिंचवड ते उमरगा मार्गे हडपसर",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "पुणे",
+    "route_mr": "नाशिक (सी बी एस) ते पुणे (शिवाजीनगर ), मार्गे दापोडी ऑक्ट्रोई नाका",
+    "daily_trips": "6",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "पुणे",
+    "route_mr": "चिंचवड ते तुळजापूर मार्गे सोलापुर",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "पुणे",
+    "route_mr": "तुळजापूर ते चिंचवड मार्गे सोलापुर",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "पुणे",
+    "route_mr": "चिंचवड ते नाशिक (सी बी एस )",
+    "daily_trips": "3",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "पुणे",
+    "route_mr": "नाशिक (सी बी एस ) ते चिंचवड",
+    "daily_trips": "3",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "पुणे",
+    "route_mr": "उमरगा ते चिंचवड , मार्गे हडपसर",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "पुणे",
+    "route_mr": "पुणे (शिवाजीनगर ) ते शिर्डी , मार्गे लोणी",
+    "daily_trips": "8",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "पुणे",
+    "route_mr": "पुणे (शिवाजीनगर ) ते तुळजापूर ,मार्गे हडपसर",
+    "daily_trips": "5",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "पुणे",
+    "route_mr": "पुणे (शिवाजीनगर ) ते त्रीम्ब्केश्वर ,मार्गे भोसरी",
+    "daily_trips": "6",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "पुणे",
+    "route_mr": "पुणे (शिवाजीनगर ) ते महाबळेश्वर ,मार्गे कात्रज",
+    "daily_trips": "3",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "पुणे",
+    "route_mr": "पुणे (शिवाजीनगर ) ते पंजीम, मार्गे पुणे (स्वारगेट)",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "पुणे",
+    "route_mr": "पुणे (शिवाजीनगर ) ते पेठ ,मार्गे भोसरी",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "पुणे",
+    "route_mr": "तुळजापूर ते पुणे (शिवाजीनगर )",
+    "daily_trips": "5",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "पुणे",
+    "route_mr": "पंजीम ते पुणे (शिवाजीनगर ), मार्गे (पुणे )स्वारगेट",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "पुणे",
+    "route_mr": "पेठ ते पुणे (शिवाजीनगर )",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "पुणे",
+    "route_mr": "शिर्डी ते पुणे (शिवाजीनगर ), मार्गे लोणी",
+    "daily_trips": "8",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "पुणे",
+    "route_mr": "त्रिंबकेश्वर ते पुणे (शिवाजीनगर )",
+    "daily_trips": "6",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "पुणे",
+    "route_mr": "पुणे (शिवाजीनगर ) ते पंजीम ,मार्गे गगनबावडा",
+    "daily_trips": "3",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "पुणे",
+    "route_mr": "पंजीम ते पुणे (शिवाजीनगर ), मार्गे गगनबावडा",
+    "daily_trips": "3",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "पुणे",
+    "route_mr": "महाबळेश्वर ते पुणे (शिवाजीनगर ), मार्गे कात्रज",
+    "daily_trips": "3",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "पुणे",
+    "route_mr": "पुणे (शिवाजीनगर ) ते नाशिक मेला स्टेन्ड , मार्गे संगमनेर बायपास",
+    "daily_trips": "21",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "पुणे",
+    "route_mr": "नाशिक मेला स्टेन्ड ते पुणे (शिवाजीनगर ) ,मार्गे संगमनेर बायपास",
+    "daily_trips": "21",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "पुणे",
+    "route_mr": "पुणे (स्वारगेट ) ते कोल्हापुर ,मार्गे सातारा बायपास",
+    "daily_trips": "10",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "पुणे",
+    "route_mr": "कोल्हापुर ते पुणे (स्वारगेट ) ,मार्गे बायपास",
+    "daily_trips": "10",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "कोल्हापूर",
+    "route_mr": "बोरीवली(नॅन्सी कॉलनी) ते चंडगड",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "कोल्हापूर",
+    "route_mr": "चंडगड ते बोरीवली(नॅन्सी कॉलनी)",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "कोल्हापूर",
+    "route_mr": "गाधीनगज ते निजाडी ,मार्गे कोल्हापूर",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "कोल्हापूर",
+    "route_mr": "निजाडी ते गाधीनगज ,मार्गे कोल्हापूर",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "कोल्हापूर",
+    "route_mr": "नाशिक (सीबीएस)ते कोल्हापूर ,मार्गे पुणे (स्वारगेट)",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "कोल्हापूर",
+    "route_mr": "कोल्हापूर ते हैद्राबाद",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "कोल्हापूर",
+    "route_mr": "कोल्हापूर ते रत्नागिरी",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "कोल्हापूर",
+    "route_mr": "कोल्हापूर ते नाशिक (सीबीएस),मार्गे पुणे (स्वारगेट)",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "कोल्हापूर",
+    "route_mr": "रत्नागिरी ते कोल्हापूर",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "कोल्हापूर",
+    "route_mr": "हैद्राबाद ते कोल्हापूर",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "कोल्हापूर",
+    "route_mr": "कोल्हापूर ते पुणे (स्वारगेट),मार्गे सातारा बायपास",
+    "daily_trips": "20",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "कोल्हापूर",
+    "route_mr": "पुणे (स्वारगेट) ते कोल्हापूर,मार्गे सातारा बायपास",
+    "daily_trips": "20",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "कोल्हापूर",
+    "route_mr": "कोल्हापूर ते मुंबई सेंट्रल ,मार्गे सातारा बायपास",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "कोल्हापूर",
+    "route_mr": "मुंबई सेंट्रल ते कोल्हापूर ,मार्गे कराड नाका",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "कोल्हापूर",
+    "route_mr": "बोरीवली(नॅन्सी कॉलनी) ते कोल्हापूर ,मार्गे चांदनी चोक",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "कोल्हापूर",
+    "route_mr": "कोल्हापूर ते बोरीवली(नॅन्सी कॉलनी),मार्गे चांदनी चोक",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "सातारा",
+    "route_mr": "कराड ते सोलापुर , मार्गे विटा",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "सातारा",
+    "route_mr": "सोलापुर ते कराड ,मार्गे विटा",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "सातारा",
+    "route_mr": "पुणे (रेल्वे स्टेशन ) ते महाबळेश्वर ,मार्गे पांचगणी",
+    "daily_trips": "3",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "सातारा",
+    "route_mr": "महाबळेश्वर ते पुणे (रेल्वे स्टेशन ) ,मार्गे पांचगणी",
+    "daily_trips": "3",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "सातारा",
+    "route_mr": "पुणे (स्वारगेट ) ते सातारा",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "सांगली",
+    "route_mr": "नाशिक (सी बी एस ) ते मिरज",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "सांगली",
+    "route_mr": "मिरज ते नाशिक (सी बी एस )",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "सांगली",
+    "route_mr": "मुंबई सेन्ट्रल ते मिरज ,मार्गे कात्रज बायपास",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "सांगली",
+    "route_mr": "मिरज ते मुंबई सेन्ट्रल ,मार्गे कात्रज बायपास",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "सांगली",
+    "route_mr": "सांगली ते शेगाव",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "सांगली",
+    "route_mr": "शेगाव ते सांगली",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "सांगली",
+    "route_mr": "सांगली ते पुणे (स्वारगेट ), मार्गे सातारा बायपास",
+    "daily_trips": "18",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "सांगली",
+    "route_mr": "पुणे (स्वारगेट ) ते सांगली ,मार्गे सातारा बायपास",
+    "daily_trips": "18",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "सांगली",
+    "route_mr": "सांगली ते नाशिक (सी बी एस ), मार्गे पुणे(शिवाजीनगर )",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "सांगली",
+    "route_mr": "नाशिक (सी बी एस ) ते सांगली , मार्गे पुणे (शिवाजीनगर )",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "सांगली",
+    "route_mr": "पुणे (स्वारगेट ) ते विश्राम बाग ,मार्गे सातारा बायपास",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "सांगली",
+    "route_mr": "विश्राम बाग ते पुणे (स्वारगेट ), मार्गे सातारा बायपास",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "सांगली",
+    "route_mr": "विटा ते बेंगलोर",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "सांगली",
+    "route_mr": "बेंगलोर ते विटा",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "सांगली",
+    "route_mr": "मुंबई सेन्ट्रल ते विटा, मार्गे कराड",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "सांगली",
+    "route_mr": "विटा ते मुंबई सेन्ट्रल ,मार्गे कराड",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "सोलापुर",
+    "route_mr": "अक्कलकोट ते पुणे (स्वारगेट ) ,मार्गे सोलापुर",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "सोलापुर",
+    "route_mr": "पुणे (स्वारगेट ) ते अक्कलकोट ,मार्गे सोलापुर",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "सोलापुर",
+    "route_mr": "अकलूज ते पुणे (स्वारगेट ) ,मार्गे भिगवण",
+    "daily_trips": "4",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "सोलापुर",
+    "route_mr": "पुणे (स्वारगेट ) ते अकलूज ,मार्गे भिगवण",
+    "daily_trips": "4",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "सोलापुर",
+    "route_mr": "सोलापुर ते पुणे (स्वारगेट ) ,मार्गे तेम्भूर्णी",
+    "daily_trips": "18",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "सोलापुर",
+    "route_mr": "पुणे(स्वारगेट) ते सोलापुर ,मार्गे तेम्भूर्णी",
+    "daily_trips": "19",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "नाशिक",
+    "route_mr": "नाशिक(सीबीएस) ते बोरीवली(नॅन्सी कॉलनी)",
+    "daily_trips": "6",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "नाशिक",
+    "route_mr": "बोरीवली(नॅन्सी कॉलनी) ते नाशिक(सीबीएस)",
+    "daily_trips": "6",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "नाशिक",
+    "route_mr": "नाशिक(सीबीएस )ते ओरंगाबाद",
+    "daily_trips": "9",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "नाशिक",
+    "route_mr": "ओरंगाबाद ते नाशिक(सीबीएस )",
+    "daily_trips": "9",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "नाशिक",
+    "route_mr": "नाशिक(सीबीएस ) ते पुणे (स्वारगेट)",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "नाशिक",
+    "route_mr": "पुणे (स्वारगेट) ते नाशिक(सीबीएस )",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "नाशिक",
+    "route_mr": "नाशिक(सीबीएस ) ते मुंबई सेंट्रल",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "नाशिक",
+    "route_mr": "मुंबई सेंट्रल ते नाशिक(सीबीएस )",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "नाशिक",
+    "route_mr": "नाशिक मेला स्टेन्ड ते पुणे (शिवाजीनगर) ,मार्गे संगमनेर बायपास",
+    "daily_trips": "21",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "नाशिक",
+    "route_mr": "पुणे (शिवाजीनगर) ते नाशिक मेला स्टेन्ड,मार्गे संगमनेर बायपास",
+    "daily_trips": "20",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "नाशिक",
+    "route_mr": "नाशिक(सीबीएस) ते कोल्हापूर",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "नाशिक",
+    "route_mr": "कोल्हापूर ते नाशिक(सीबीएस)",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "नाशिक",
+    "route_mr": "नाशिक मेला स्टेन्ड ते ,मार्गे संगमनेर बायपास",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "नाशिक",
+    "route_mr": "हिंजवाडी फेज ते नाशिक मेला स्टेन्ड,मार्गे संगमनेर बायपास",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "जळगाव",
+    "route_mr": "पुणे (शिवाजीनगर) ते चोपडा",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "जळगाव",
+    "route_mr": "चोपडा ते पुणे (शिवाजीनगर)",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "जळगाव",
+    "route_mr": "जळगाव ते पुणे (शिवाजीनगर) ,मार्गे ओरंगाबाद",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "जळगाव",
+    "route_mr": "पुणे (शिवाजीनगर) ते जळगाव ,मार्गे ओरंगाबाद",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "जळगाव",
+    "route_mr": "जळगाव ते पुणे (शिवाजीनगर) ,मार्गे सिल्लोड",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "जळगाव",
+    "route_mr": "पुणे (शिवाजीनगर) ते जळगाव ,मार्गे सिल्लोड",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "जळगाव",
+    "route_mr": "रावेर ते पुणे (शिवाजीनगर) ,मार्गे जळगाव",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "जळगाव",
+    "route_mr": "पुणे (शिवाजीनगर) ते रावेर,मार्गे जळगाव",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अ. क्रं",
+    "route_mr": "विभागाचे नाव",
+    "daily_trips": "आगार",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "१",
+    "route_mr": "धुळे",
+    "daily_trips": "धुळे",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "धुळे",
+    "route_mr": "पुणे(सांगवी) ते धुळे(देवपुर बस स्थानक), मार्गे शिर्डी",
+    "daily_trips": "3",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "धुळे",
+    "route_mr": "धुळे(देवपुर बस स्थानक) ते पुणे(सांगवी) ,मार्गे शिर्डी",
+    "daily_trips": "4",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "धुळे",
+    "route_mr": "पुणे(सांगवी) ते नंदुरबार, मार्गे शिर्डी",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "धुळे",
+    "route_mr": "नंदुरबार ते पुणे(सांगवी) ,मार्गे शिर्डी",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "धुळे",
+    "route_mr": "पुणे(सांगवी) ते शिरपुर,मार्गे शिर्डी",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "धुळे",
+    "route_mr": "शिरपुर ते पुणे(सांगवी) ,मार्गे शिर्डी",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अहमदनगर",
+    "route_mr": "मुंबई सेंट्रल ते जामखेड,मार्गे कोकण भवन",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अहमदनगर",
+    "route_mr": "जामखेड ते मुंबई सेंट्रल",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अहमदनगर",
+    "route_mr": "जामखेड ते मुंबई सेंट्रल, मार्गे अहमदनगर(मालीवाडा)",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अहमदनगर",
+    "route_mr": "परळ ते शिर्डी, मार्गे नाशिक सीबीएस",
+    "daily_trips": "3",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अहमदनगर",
+    "route_mr": "दादर ते शिर्डी, मार्गे नाशिक सीबीएस",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अहमदनगर",
+    "route_mr": "कोपरगांव ते शिर्डी",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अहमदनगर",
+    "route_mr": "शिर्डी ते दादर, मार्गे नाशिक सीबीएस",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अहमदनगर",
+    "route_mr": "पुणे (शिवाजीनगर) ते कोपरगांव , मार्गे अहमदनगर(मालीवाडा)",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अहमदनगर",
+    "route_mr": "कोपरगांव ते पुणे (शिवाजीनगर),मार्गे अहमदनगर(मालीवाडा)",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अहमदनगर",
+    "route_mr": "पुणे (शिवाजीनगर) ते कोपरगांव ,मार्गे लोणी",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अहमदनगर",
+    "route_mr": "कोपरगांव ते पुणे (शिवाजीनगर) ,मार्गे लोणी",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अहमदनगर",
+    "route_mr": "कोपरगांवा ते शिग्नापूर, मार्गे राहुरी",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अहमदनगर",
+    "route_mr": "शिग्नापूर ते कोपरगांव, मार्गे राहुरी",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अहमदनगर",
+    "route_mr": "शिर्डी ते कोपरगांव",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अहमदनगर",
+    "route_mr": "शिर्डी ते परळ,मार्गे नाशिक सीबीएस",
+    "daily_trips": "3",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अहमदनगर",
+    "route_mr": "मालेगाव ते शिर्डी",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अहमदनगर",
+    "route_mr": "शिर्डी ते नाशिक",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अहमदनगर",
+    "route_mr": "नाशिक ते शिर्डी",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अहमदनगर",
+    "route_mr": "कोपरगांव ते मालेगाव",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अहमदनगर",
+    "route_mr": "कोपरगांव ते औरंगाबाद ,मार्गे नेवासा",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अहमदनगर",
+    "route_mr": "औरंगाबाद ते कोपरगांव ,मार्गे नेवासा",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अहमदनगर",
+    "route_mr": "शिर्डी ते काकडी विमंटल",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अहमदनगर",
+    "route_mr": "काकडी विमंटल ते शिर्डी",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अहमदनगर",
+    "route_mr": "मुंबई सेंट्रल ते कोपरगांव ,नाशिक सीबीएस मार्गे",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अहमदनगर",
+    "route_mr": "कोपरगांव ते मुंबई सेंट्रल,नाशिक सीबीएस मार्गे",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अहमदनगर",
+    "route_mr": "मुंबई सेंट्रल ते पाथर्डी,मार्गे अहमदनगर(मालीवाडा)",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अहमदनगर",
+    "route_mr": "पाथर्डी ते मुंबई सेंट्रल",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अहमदनगर",
+    "route_mr": "श्रीरामपूर ते कोल्हापूर,मार्गे पुणे (स्वारगेट)",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अहमदनगर",
+    "route_mr": "कोल्हापूर ते श्रीरामपूर,मार्गे पुणे(स्वारगेट)",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अहमदनगर",
+    "route_mr": "अहमदनगर(मालीवाडा) ते नाशिक महामार्ग,मार्गे सिन्नर",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अहमदनगर",
+    "route_mr": "नाशिक महामार्ग ते अहमदनगर(मालीवाडा),मार्गे सिन्नर",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अहमदनगर",
+    "route_mr": "तारकपूर ते सोलापूर",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अहमदनगर",
+    "route_mr": "सोलापूर ते तारकपूर",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अहमदनगर",
+    "route_mr": "तारकपूर ते (शिवाजीनगर) पुणे",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अहमदनगर",
+    "route_mr": "(शिवाजीनगर) पुणे ते तारकपूर",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "औरंगाबाद",
+    "route_mr": "सिडको औरंगाबाद ते नागपूर",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "औरंगाबाद",
+    "route_mr": "नागपूर ते सिडको औरंगाबाद",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "औरंगाबाद",
+    "route_mr": "सिडको औरंगाबाद ते आकोला",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "औरंगाबाद",
+    "route_mr": "आकोला ते सिडको औरंगाबाद",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "औरंगाबाद",
+    "route_mr": "सिडको औरंगाबाद ते मुंबई सेंट्रल ,मार्गे पनवेल",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "औरंगाबाद",
+    "route_mr": "मुंबई सेंट्रल ते सिडको औरंगाबाद ,मार्गे पनवेल",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "औरंगाबाद",
+    "route_mr": "औरंगाबाद ते नागपूर",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "औरंगाबाद",
+    "route_mr": "औरंगाबाद ते आकालो",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "औरंगाबाद",
+    "route_mr": "नाशिक सीबीएस ते ओरंगाबाद",
+    "daily_trips": "10",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "औरंगाबाद",
+    "route_mr": "नागपूर ते औरंगाबाद",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "औरंगाबाद",
+    "route_mr": "औरंगाबाद ते नाशिक सीबीएस",
+    "daily_trips": "8",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "औरंगाबाद",
+    "route_mr": "अकोला ते औरंगाबाद",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "औरंगाबाद",
+    "route_mr": "औरंगाबाद ते कोल्हापूर ,मार्गे स्वारगेट(पुणे)",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "औरंगाबाद",
+    "route_mr": "कोल्हापूर ते औरंगाबाद ,मार्गे स्वारगेट(पुणे)",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "बीड",
+    "route_mr": "अंबाजोगाई ते वल्लभ नगर",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "बीड",
+    "route_mr": "अंबाजोगाई ते वल्लभ नगर,मार्गे पाटोदा",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "बीड",
+    "route_mr": "वल्लभ नगर ते अंबाजोगाई,मार्गे पाटोदा",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "बीड",
+    "route_mr": "अंबाजोगाई ते हैदराबाद,मार्गे निलंगा",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "बीड",
+    "route_mr": "हैदराबाद ते अंबाजोगाई,मार्गे निलंगा",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "बीड",
+    "route_mr": "पुणे (शिवाजीनगर)ते बीड ,मार्गे अस्थी",
+    "daily_trips": "4",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "बीड",
+    "route_mr": "बीड ते पुणे (शिवाजीनगर),मार्गे अस्थी",
+    "daily_trips": "3",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "बीड",
+    "route_mr": "बीड ते वल्लभ नगर",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "बीड",
+    "route_mr": "वल्लभ नगर ते बीड",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "नांदेड",
+    "route_mr": "नांदेड ते हैदराबाद , मार्गे बोधान",
+    "daily_trips": "6",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "नांदेड",
+    "route_mr": "हैदराबाद ते नांदेड ,मार्गे बोधान",
+    "daily_trips": "6",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "परभणी",
+    "route_mr": "जिंतूर ते पुणे (शिवाजीनगर) ,मार्गे ओरंगाबाद",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "परभणी",
+    "route_mr": "पुणे (शिवाजीनगर) ते जिंतूर ,मार्गे ओरंगाबाद",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "परभणी",
+    "route_mr": "परभणी ते पुणे (शिवाजीनगर) ,मार्गे गेओराई",
+    "daily_trips": "4",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "परभणी",
+    "route_mr": "पुणे (शिवाजीनगर) ते परभणी,मार्गे गेओराई",
+    "daily_trips": "3",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "जालना",
+    "route_mr": "कोल्हापूर ते जालना",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "जालना",
+    "route_mr": "जालना ते कोल्हापूर",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "धाराशिव",
+    "route_mr": "चिंचवड ते तुळजापूर ,मार्गे बार्शी",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "धाराशिव",
+    "route_mr": "तुळजापूर ते नाशिक सी बी एस, मार्गे संगमनेर",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "धाराशिव",
+    "route_mr": "तुळजापूर ते नाशिक सी बी एस, मार्गे शिर्डी",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "धाराशिव",
+    "route_mr": "तुळजापूर तो चिंचवड ,मार्गे बार्शी",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "धाराशिव",
+    "route_mr": "नाशिक सी बी एस ते तुळजापूर ,मार्गे संगमनेर",
+    "daily_trips": "3",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "धाराशिव",
+    "route_mr": "नाशिक सी बी एस तो तुळजापूर, मार्गे शिर्डी",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "लातूर",
+    "route_mr": "पुणे (शिवाजीनगर)ते लातूर",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "लातूर",
+    "route_mr": "लातूर ते जळगाव",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "लातूर",
+    "route_mr": "लातूर ते सोलापूर",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "लातूर",
+    "route_mr": "लातूर ते पुणे (शिवाजीनगर)",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "लातूर",
+    "route_mr": "जळगाव ते लातूर",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "लातूर",
+    "route_mr": "सोलापूर ते लातूर",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "लातूर",
+    "route_mr": "लातूर ते हैद्राबाद,मार्गे बिदार",
+    "daily_trips": "3",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "लातूर",
+    "route_mr": "हैद्राबाद ते लातूर ,मार्गे बिदार",
+    "daily_trips": "3",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "लातूर",
+    "route_mr": "लातूर ते पुणे (शिवाजीनगर),मार्गे बार्शी",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "लातूर",
+    "route_mr": "पुणे (शिवाजीनगर)ते लातूर ,मार्गे बार्शी",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "लातूर",
+    "route_mr": "पुणे (शिवाजीनगर)ते लातूर",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "लातूर",
+    "route_mr": "लातूर ते जळगाव",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "लातूर",
+    "route_mr": "लातूर ते सोलापूर",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "लातूर",
+    "route_mr": "लातूर ते पुणे (शिवाजीनगर)",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "लातूर",
+    "route_mr": "जळगाव ते लातूर",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "लातूर",
+    "route_mr": "सोलापूर ते लातूर",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "लातूर",
+    "route_mr": "लातूर ते हैद्राबाद,मार्गे बिदार",
+    "daily_trips": "3",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "लातूर",
+    "route_mr": "हैद्राबाद ते लातूर ,मार्गे बिदार",
+    "daily_trips": "3",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "लातूर",
+    "route_mr": "लातूर ते पुणे (शिवाजीनगर),मार्गे बार्शी",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "लातूर",
+    "route_mr": "पुणे (शिवाजीनगर)ते लातूर ,मार्गे बार्शी",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अमरावती",
+    "route_mr": "अमरावती ते परतवाडा ,मार्गे आसेगाव",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अमरावती",
+    "route_mr": "अमरावती ते यवतमाळ",
+    "daily_trips": "9",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अमरावती",
+    "route_mr": "अमरावती ते हैदराबाद",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अमरावती",
+    "route_mr": "नागपूर ते अमरावती",
+    "daily_trips": "5",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अमरावती",
+    "route_mr": "यवतमाल ते अमरावती",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अमरावती",
+    "route_mr": "हैद्राबाद ते अमरावती",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अमरावती",
+    "route_mr": "अमरावती ते नागपूर ,मार्गे तिवसा",
+    "daily_trips": "4",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अमरावती",
+    "route_mr": "अमरावती ते सांगवी स्टँड ,मार्गे खामगाव",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अमरावती",
+    "route_mr": "सांगवी स्टँड ते अमरावती,मार्गे खामगाव",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अमरावती",
+    "route_mr": "अमरावती ते नागपूर",
+    "daily_trips": "22",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अमरावती",
+    "route_mr": "बडनेरा ते अमरावती",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अमरावती",
+    "route_mr": "बडनेरा ते नागपूर",
+    "daily_trips": "7",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अमरावती",
+    "route_mr": "चांदूर रेल्वे ते औरंगाबादला, लोणीमार्गे",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अमरावती",
+    "route_mr": "औरंगाबाद ते चांदूर रेल्वे , लोणीमार्गे",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अमरावती",
+    "route_mr": "दर्यापूर ते नागपूर, मार्गे तिवसा",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अमरावती",
+    "route_mr": "नागपूर ते दर्यापूर ,मार्गे तिवसा",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अमरावती",
+    "route_mr": "परतवाडा ते अमरावती ,मार्गे आसेगाव",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अमरावती",
+    "route_mr": "परतवाडा ते नागपूर ,मार्गे पूर्णानगर",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अमरावती",
+    "route_mr": "नागपूर ते परतवाडा ,मार्गे पूर्णानगर",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "आकोला",
+    "route_mr": "आकोला ते नागपूर",
+    "daily_trips": "4",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "आकोला",
+    "route_mr": "नागपूर ते आकोला",
+    "daily_trips": "4",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "आकोला",
+    "route_mr": "आकोला ते खमगाव",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "आकोला",
+    "route_mr": "खमगाव ते आकोल",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "आकोला",
+    "route_mr": "आकोला ते शेगाव",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "आकोला",
+    "route_mr": "शेगाव ते आकोला",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "आकोला",
+    "route_mr": "आकोला ते सिडको औरंगाबाद",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "आकोला",
+    "route_mr": "सिडको औरंगाबाद ते अकोला",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "आकोला",
+    "route_mr": "रिसोद ते पिंपरी चिंचवड",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "आकोला",
+    "route_mr": "पिंपरी चिंचवड ते रिसोद",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "आकोला",
+    "route_mr": "रिसोद ते नाशिक,मार्गे लोनार",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "आकोला",
+    "route_mr": "नाशिक ते रिसोद,मार्गे लोनार",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "बुलढाणा",
+    "route_mr": "बुलढाणा ते चिंचवड ,मार्गे",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "बुलढाणा",
+    "route_mr": "चिंचवड ते बुलढाणा,मार्गे",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "बुलढाणा",
+    "route_mr": "चिंचवड ते चिखली",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "बुलढाणा",
+    "route_mr": "चिखली ते चिंचवड,मार्गे औरंगाबाद",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "बुलढाणा",
+    "route_mr": "अकोला ते खमगाव",
+    "daily_trips": "8",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "बुलढाणा",
+    "route_mr": "खमगाव ते अकोला",
+    "daily_trips": "8",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "बुलढाणा",
+    "route_mr": "शेगाव ते आकोला",
+    "daily_trips": "16",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "बुलढाणा",
+    "route_mr": "आकोला ते शेगाव",
+    "daily_trips": "16",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "बुलढाणा",
+    "route_mr": "शेगाव ते चिंचवड",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "बुलढाणा",
+    "route_mr": "चिंचवड ते शेगाव",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "यवतमाळ",
+    "route_mr": "अमरावती ते यवतमाळ ,मार्गे नेर",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "यवतमाळ",
+    "route_mr": "यवतमाळ ते अमरावती ,मार्गे नेर",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "यवतमाळ",
+    "route_mr": "यवतमाळ ते चिंचवड ,मार्गे वाशीम",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "यवतमाळ",
+    "route_mr": "चिंचवड ते यवतमाळ ,मार्गे वाशीम",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "नागपूर",
+    "route_mr": "नागपूर ते भंडारा ,मार्गे वडोदा",
+    "daily_trips": "4",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "नागपूर",
+    "route_mr": "भंडारा ते नागपूर, मार्गे वडोदा",
+    "daily_trips": "4",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "नागपूर",
+    "route_mr": "पुणे (शिवाजीनगर) ते नागपूर ,मार्गे ओरंगाबाद",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "नागपूर",
+    "route_mr": "नागपूर ते पुणे (शिवाजीनगर) ,मार्गे ओरंगाबाद",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "नागपूर",
+    "route_mr": "नागपूर ते पंढरपुर",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "नागपूर",
+    "route_mr": "नागपूर ते ओरंगाबाद",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "नागपूर",
+    "route_mr": "नागपूर ते हैदराबाद",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "नागपूर",
+    "route_mr": "पंढरपुर ते नागपूर",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "नागपूर",
+    "route_mr": "ओरंगाबाद ते नागपूर",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "नागपूर",
+    "route_mr": "हैद्राबाद ते नागपूर",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "नागपूर",
+    "route_mr": "नागपूर ते सोलापूर",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "नागपूर",
+    "route_mr": "नागपूर ते नांदेड,मार्गे दिग्रास",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "नागपूर",
+    "route_mr": "नागपूर ते शेगाव,मार्गे कारंजा",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "नागपूर",
+    "route_mr": "नांदेड ते नागपूर,मार्गे दिग्रास",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "नागपूर",
+    "route_mr": "शेगाव ते नागपूर,मार्गे मोझरी",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "नागपूर",
+    "route_mr": "सोलापूर ते नागपूर",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "अ. क्रं",
+    "route_mr": "विभागाचे नाव",
+    "daily_trips": "आगार",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "२९",
+    "route_mr": "चंद्रपुर",
+    "daily_trips": "चंद्रपुर",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "भंडारा",
+    "route_mr": "गोंदिया ते नागपूर ,मार्गे साकोली",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "भंडारा",
+    "route_mr": "नागपूर ते गोंदिय,मार्गे साकोली",
+    "daily_trips": "2",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "भंडारा",
+    "route_mr": "साकोली ते अमरावती सुटण्याची वेळ = 07:12",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "भंडारा",
+    "route_mr": "अमरावती ते साकोली सुटण्याची वेळ = 14:12",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "चंद्रपूर",
+    "route_mr": "चंद्रपूर ते औरंगाबाद सुटण्याची वेळ = 17:11",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  },
+  {
+    "division_mr": "चंद्रपूर",
+    "route_mr": "औरंगाबाद ते चंद्रपूर सुटण्याची वेळ =17:11",
+    "daily_trips": "1",
+    "category": "SHIVSHAHI"
+  }
+]

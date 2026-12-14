@@ -1,0 +1,14 @@
+{
+  "from_id": "66856",
+  "to_id": "74760",
+  "from_key": "JALGAON",
+  "to_key": "INDORE",
+  "from_label": "जळगाव खान्देश JLG-JALGAON-JALGAON-JALGAON",
+  "to_label": "इंदौर INDR-INDORE-MP-MP",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 0,
+  "services": [],
+  "route_details": {},
+  "no_services_message": true
+}

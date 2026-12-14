@@ -1,0 +1,96 @@
+{
+  "from_id": "8041",
+  "to_id": "8934",
+  "from_key": "BOISAR",
+  "to_key": "SWARGATE",
+  "from_label": "बोईसर BSR-BOISAR-PALGHAR-PALGHAR",
+  "to_label": "स्वारगेट पुणे SWR-SWARGATE, PUNE-HAVELI-PUNE",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 4,
+  "services": [
+    {
+      "row_index": 0,
+      "btn_id": "datatable-avl-bus-services:0:j_idt210",
+      "service_no": "L2621/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_0_j_idt210\",{id:\"datatable-avl-bus-services:0:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 510.0,
+      "route_name": "BOISAR TO KOLHAPUR VIA PALGHAR",
+      "starting_point": "BOISAR",
+      "ending_point": "SWARGATE, PUNE",
+      "departure_time": "06:30",
+      "arrival_time": "12:37",
+      "duration_raw": "06:07"
+    },
+    {
+      "row_index": 1,
+      "btn_id": "datatable-avl-bus-services:1:j_idt210",
+      "service_no": "L2607/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_1_j_idt210\",{id:\"datatable-avl-bus-services:1:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 500.0,
+      "route_name": "BOISAR TO GONDAVALE VIA SWARGATE, PUNE",
+      "starting_point": "BOISAR",
+      "ending_point": "SWARGATE, PUNE",
+      "departure_time": "07:30",
+      "arrival_time": "13:06",
+      "duration_raw": "05:36"
+    },
+    {
+      "row_index": 2,
+      "btn_id": "datatable-avl-bus-services:2:j_idt210",
+      "service_no": "L2614/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_2_j_idt210\",{id:\"datatable-avl-bus-services:2:j_idt210\"});});",
+      "bus_type": "SLEEPER SEATER ORDINARY",
+      "fare_inr": 690.0,
+      "route_name": "BOISAR TO TULJAPUR",
+      "starting_point": "BOISAR",
+      "ending_point": "SWARGATE, PUNE",
+      "departure_time": "16:30",
+      "arrival_time": "22:24",
+      "duration_raw": "05:54"
+    },
+    {
+      "row_index": 3,
+      "btn_id": "datatable-avl-bus-services:3:j_idt210",
+      "service_no": "L3553/2 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_3_j_idt210\",{id:\"datatable-avl-bus-services:3:j_idt210\"});});",
+      "bus_type": "SLEEPER SEATER ORDINARY",
+      "fare_inr": 675.0,
+      "route_name": "BOISAR TO NARSOBAVADI VIA CHILHAR FATA",
+      "starting_point": "BOISAR",
+      "ending_point": "SWARGATE, PUNE",
+      "departure_time": "17:30",
+      "arrival_time": "23:30",
+      "duration_raw": "06:00"
+    }
+  ],
+  "route_details": {
+    "L2621/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_0_j_idt210\",{id:\"datatable-avl-bus-services:0:j_idt210\"});});": {
+      "route_name": "BOISAR TO KOLHAPUR VIA PALGHAR",
+      "bus_type": "ORDINARY",
+      "starting_point": "BOISAR",
+      "ending_point": "SWARGATE, PUNE",
+      "stops": []
+    },
+    "L2607/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_1_j_idt210\",{id:\"datatable-avl-bus-services:1:j_idt210\"});});": {
+      "route_name": "BOISAR TO GONDAVALE VIA SWARGATE, PUNE",
+      "bus_type": "ORDINARY",
+      "starting_point": "BOISAR",
+      "ending_point": "SWARGATE, PUNE",
+      "stops": []
+    },
+    "L2614/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_2_j_idt210\",{id:\"datatable-avl-bus-services:2:j_idt210\"});});": {
+      "route_name": "BOISAR TO TULJAPUR",
+      "bus_type": "SLEEPER SEATER ORDINARY",
+      "starting_point": "BOISAR",
+      "ending_point": "SWARGATE, PUNE",
+      "stops": []
+    },
+    "L3553/2 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_3_j_idt210\",{id:\"datatable-avl-bus-services:3:j_idt210\"});});": {
+      "route_name": "BOISAR TO NARSOBAVADI VIA CHILHAR FATA",
+      "bus_type": "SLEEPER SEATER ORDINARY",
+      "starting_point": "BOISAR",
+      "ending_point": "SWARGATE, PUNE",
+      "stops": []
+    }
+  },
+  "no_services_message": false
+}

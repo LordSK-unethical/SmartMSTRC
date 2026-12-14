@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Smart MSRTC · Conductor (test client)</title>
+  <link rel="stylesheet" href="../shared/css/common.css" />
+  <link rel="stylesheet" href="css/conductor.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="app-header__bar">
+      <div class="brand">
+        <span class="brand__name">Smart MSRTC · Conductor</span>
+        <span class="brand__sub">Operational dashboard · API test build</span>
+      </div>
+      <div class="row" id="headerAuth">
+        <span class="badge" id="headerRole">Not signed in</span>
+        <button class="btn btn--sm btn--ghost" id="headerLogoutBtn" type="button" hidden>Log out</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="notice" id="dataNotice">
+      Testing client. Data is served by the backend's in-memory mock provider and is
+      <strong>not</strong> verified real MSRTC information. Conductor assignment data does not exist yet.
+    </div>
+
+    <!-- ======================= LOGIN / ROLE GATE ====================== -->
+    <section id="loginGate">
+      <div class="card" style="max-width: 34rem">
+        <h1>Conductor sign-in</h1>
+        <p class="muted small">
+          The conductor dashboard requires an account whose backend role is
+          <span class="mono">conductor</span>. A passenger account is rejected here — the backend's
+          authorization is not bypassed by this client.
+        </p>
+        <div id="loginMessage" role="status" aria-live="polite"></div>
+        <form id="loginForm" novalidate>
+          <div class="field">
+            <label for="conEmail">Email</label>
+            <input id="conEmail" type="email" autocomplete="username" required />
+          </div>
+          <div class="field">
+            <label for="conPassword">Password</label>
+            <input id="conPassword" type="password" autocomplete="current-password" required />
+          </div>
+          <button class="btn btn--primary" id="conLoginBtn" type="submit">Sign in</button>
+        </form>
+      </div>
+
+      <details class="settings">
+        <summary>How do I get a conductor test account?</summary>
+        <div style="margin-top:.5rem" class="small">
+          <p>
+            The mock user provider seeds no conductor by default. Provision one through the
+            backend's own supported mechanism:
+          </p>
+          <ol>
+            <li>Register a normal passenger account (e.g. in the passenger client).</li>
+            <li>
+              As an administrator, promote it with
+              <span class="mono">PATCH /api/v1/admin/users/{user_id}/role</span> with
+              <span class="mono">{"role":"conductor"}</span>.
+            </li>
+            <li>Sign in here with that account.</li>
+          </ol>
+          <p class="muted">
+            Mock accounts live only in the running server's memory and are lost on restart.
+          </p>
+        </div>
+      </details>
+    </section>
+
+    <!-- ============================ APP ============================== -->
+    <div id="conductorApp" hidden>
+      <nav class="nav" aria-label="Sections">
+        <button class="nav__btn" data-view="dashboard" aria-current="true" type="button">Dashboard</button>
+        <button class="nav__btn" data-view="routes" aria-current="false" type="button">Routes</button>
+        <button class="nav__btn" data-view="authz" aria-current="false" type="button">Authorization</button>
+      </nav>
+
+      <!-- ------------------------- DASHBOARD ------------------------- -->
+      <section class="view is-active" id="view-dashboard" aria-labelledby="dashHeading">
+        <h1 id="dashHeading">Dashboard</h1>
+        <div class="grid grid--2">
+          <div class="card">
+            <div class="card__title">
+              <h2>Account</h2>
+              <span class="badge" id="dashRole"></span>
+            </div>
+            <div id="dashAccount"></div>
+          </div>
+          <div class="card">
+            <h2>Authentication status</h2>
+            <div id="dashAuth"></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>Assignments</h2>
+          <div class="alert alert--warn">
+            <div class="alert__title">Not implemented by the backend</div>
+            <div>
+              There is no conductor&ndash;route&ndash;service assignment data or endpoint in the current
+              backend. This client does not invent one. The route and service browsers below use the
+              same public data endpoints as the passenger client.
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card__title">
+            <h2>Data available</h2>
+            <span class="card__subtitle" id="dashDataSub"></span>
+          </div>
+          <div id="dashData"></div>
+        </div>
+      </section>
+
+      <!-- --------------------------- ROUTES -------------------------- -->
+      <section class="view" id="view-routes" aria-labelledby="routesHeading">
+        <div class="card">
+          <h1 id="routesHeading">Routes</h1>
+          <form id="routesFilterForm" novalidate>
+            <div class="grid grid--2">
+              <div class="field">
+                <label for="routesSearch">Search</label>
+                <input id="routesSearch" type="text" autocomplete="off"
+                       placeholder="name, identifier, origin or destination" />
+              </div>
+              <div class="field">
+                <label for="routesDistrict">District</label>
+                <input id="routesDistrict" type="text" autocomplete="off" placeholder="e.g. Pune" />
+              </div>
+            </div>
+            <div class="row">
+              <button class="btn btn--primary" type="submit" id="routesFilterBtn">Filter</button>
+              <button class="btn" type="button" id="routesResetBtn">Reset</button>
+            </div>
+          </form>
+          <div id="routesMessage" role="status" aria-live="polite"></div>
+        </div>
+
+        <div class="card">
+          <div class="card__title">
+            <h2>Available routes</h2>
+            <span class="card__subtitle" id="routesSummary"></span>
+          </div>
+          <div id="routesList"></div>
+          <div id="routesPager"></div>
+        </div>
+      </section>
+
+      <!-- ------------------------ ROUTE DETAIL ---------------------- -->
+      <section class="view" id="view-route" aria-labelledby="routeHeading">
+        <div class="row" style="margin-bottom:.75rem">
+          <button class="btn btn--sm" id="routeBack" type="button">← Back</button>
+          <span class="muted small" id="routeIdLabel"></span>
+        </div>
+        <div id="routeMessage" role="status" aria-live="polite"></div>
+        <div id="routeDetail"></div>
+      </section>
+
+      <!-- -------------------------- AUTHZ --------------------------- -->
+      <section class="view" id="view-authz" aria-labelledby="authzHeading">
+        <div class="card">
+          <h1 id="authzHeading">Authorization probes</h1>
+          <div class="alert alert--warn">
+            <div class="alert__title">Finding: no conductor-only endpoint exists</div>
+            <div>
+              A <span class="mono">require_conductor</span> guard exists in the backend code but no route
+              uses it, and every read endpoint except
+              <span class="mono">/auth/*</span> and <span class="mono">/admin/*</span> is public. These
+              probes report the backend's <em>actual</em> responses rather than demonstrating a bypass.
+            </div>
+          </div>
+          <p class="small muted">
+            Each probe issues a real HTTP request and records the exact status the backend returned.
+          </p>
+          <button class="btn btn--primary" id="runProbesBtn" type="button">Run probes</button>
+          <div id="authzMessage" role="status" aria-live="polite" style="margin-top:.75rem"></div>
+          <div id="authzResults"></div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ============================ SETTINGS ========================== -->
+    <details class="settings">
+      <summary>Backend connection</summary>
+      <div class="field" style="margin-top:.5rem">
+        <label for="apiBaseInput">API base URL</label>
+        <input id="apiBaseInput" type="url" />
+        <div class="hint">
+          Default <span class="mono">http://127.0.0.1:8000/api/v1</span>. Saved in this browser.
+          The backend must allow this page's origin via CORS.
+        </div>
+      </div>
+      <div class="row">
+        <button class="btn btn--sm" id="apiBaseSave" type="button">Save</button>
+        <button class="btn btn--sm" id="healthCheckBtn" type="button">Test connection</button>
+        <span id="healthResult" class="small"></span>
+      </div>
+    </details>
+  </main>
+
+  <footer class="app-footer">
+    <div class="container small muted">
+      Stage 4 API validation client · plain HTML/CSS/JS · not the final product UI
+    </div>
+  </footer>
+
+  <script src="../shared/js/config.js"></script>
+  <script src="../shared/js/helpers.js"></script>
+  <script src="../shared/js/api.js"></script>
+  <script src="../shared/js/auth.js"></script>
+  <script src="js/conductor.js"></script>
+</body>
+</html>

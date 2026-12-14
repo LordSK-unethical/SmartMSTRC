@@ -1,0 +1,14 @@
+{
+  "from_id": "48932",
+  "to_id": "20185",
+  "from_key": "SOLAPUR",
+  "to_key": "BARSHI",
+  "from_label": "सोलापूर SLP-SOLAPUR-SOLAPUR-SOLAPUR",
+  "to_label": "बार्शी BRS-BARSHI-BARSHI-SOLAPUR",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 0,
+  "services": [],
+  "route_details": {},
+  "no_services_message": true
+}

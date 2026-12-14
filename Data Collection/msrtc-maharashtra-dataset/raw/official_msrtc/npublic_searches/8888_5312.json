@@ -1,0 +1,14 @@
+{
+  "from_id": "8888",
+  "to_id": "5312",
+  "from_key": "PUNE_RLY",
+  "to_key": "BORIVALI_SWD",
+  "from_label": "पुणे रेल्वे स्टेशन PNESTN-PUNE RLY. STN.-HAVELI-PUNE",
+  "to_label": "बोरीवली सुकुरवाडी BVISWD-BORIVALI SUKURWADI-MUMBAI-MUMBAI",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 0,
+  "services": [],
+  "route_details": {},
+  "no_services_message": true
+}

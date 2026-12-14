@@ -1,0 +1,8 @@
+route_id,origin_name,destination_name,distance_m,duration_s,geolocated_stops_used,geometry_class,official_geometry
+RTE_NP_BARAMATI_SWARGATE_PUNE_650DEA,BARAMATI,"SWARGATE, PUNE",101723.5,4413.9,2,route_geometry_derived_road_network_osrm,False
+RTE_NP_BARAMATI_SWARGATE_PUNE_F99F07,BARAMATI,"SWARGATE, PUNE",101723.5,4413.9,2,route_geometry_derived_road_network_osrm,False
+RTE_NP_TARAKPUR_NEW_SHIVAJI_NA_7496A1,TARAKPUR,NEW SHIVAJI NAGAR PUNE,224950.9,9955.9,2,route_geometry_derived_road_network_osrm,False
+RTE_NP_KOLHAPUR_RATNAGIRI_93C4B9,KOLHAPUR,RATNAGIRI,457173.8,21194.7,3,route_geometry_derived_road_network_osrm,False
+RTE_NP_KOLHAPUR_SATARA_0B233F,KOLHAPUR,SATARA,24044.7,1474.8,2,route_geometry_derived_road_network_osrm,False
+RTE_NP_KOLHAPUR_DADAR_EAST_44D5E5,KOLHAPUR,DADAR EAST,253480.1,13068.2,3,route_geometry_derived_road_network_osrm,False
+RTE_NP_KOLHAPUR_MUMBAI_CENTRAL_0FC17A,KOLHAPUR,MUMBAI CENTRAL,253480.1,13068.2,3,route_geometry_derived_road_network_osrm,False

@@ -1,0 +1,82 @@
+{
+  "from_id": "8922",
+  "to_id": "83193",
+  "from_key": "SHIVAJINAGAR",
+  "to_key": "NANDED",
+  "from_label": "नविन शिवाजीनगर पुणे SNGR-NEW SHIVAJI NAGAR PUNE-HAVELI-PUNE",
+  "to_label": "नांदेड NND-NANDED-NANDED-NANDED",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 4,
+  "services": [
+    {
+      "row_index": 0,
+      "btn_id": "datatable-avl-bus-services:0:j_idt210",
+      "service_no": "L1451/2 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_0_j_idt210\",{id:\"datatable-avl-bus-services:0:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 920.0,
+      "route_name": "VALLABH NAGAR TO NANDED VIA PARALI",
+      "starting_point": "NEW SHIVAJI NAGAR PUNE",
+      "ending_point": "NANDED",
+      "departure_time": "06:30",
+      "arrival_time": "17:30",
+      "duration_raw": "11:00"
+    },
+    {
+      "row_index": 1,
+      "btn_id": "datatable-avl-bus-services:1:j_idt210",
+      "service_no": "L1244/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_1_j_idt210\",{id:\"datatable-avl-bus-services:1:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 920.0,
+      "route_name": "VALLABH NAGAR TO NANDED VIA PARALI",
+      "starting_point": "NEW SHIVAJI NAGAR PUNE",
+      "ending_point": "NANDED",
+      "departure_time": "07:30",
+      "arrival_time": "18:30",
+      "duration_raw": "11:00"
+    },
+    {
+      "row_index": 2,
+      "btn_id": "datatable-avl-bus-services:2:j_idt210",
+      "service_no": "L5916/2 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_2_j_idt210\",{id:\"datatable-avl-bus-services:2:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 920.0,
+      "route_name": "NEW SHIVAJI NAGAR PUNE TO NANDED VIA AMBAJOGAI",
+      "starting_point": "NEW SHIVAJI NAGAR PUNE",
+      "ending_point": "NANDED",
+      "departure_time": "08:00",
+      "arrival_time": "18:00",
+      "duration_raw": "10:00"
+    },
+    {
+      "row_index": 3,
+      "btn_id": "datatable-avl-bus-services:3:j_idt210",
+      "service_no": "L1246/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_3_j_idt210\",{id:\"datatable-avl-bus-services:3:j_idt210\"});});",
+      "bus_type": "SLEEPER ORDINARY",
+      "fare_inr": 1350.0,
+      "route_name": "VALLABH NAGAR TO NANDED VIA PARALI",
+      "starting_point": "NEW SHIVAJI NAGAR PUNE",
+      "ending_point": "NANDED",
+      "departure_time": "20:30",
+      "arrival_time": "06:30",
+      "duration_raw": "10:00"
+    }
+  ],
+  "route_details": {
+    "L1451/2 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_0_j_idt210\",{id:\"datatable-avl-bus-services:0:j_idt210\"});});": {
+      "route_name": "VALLABH NAGAR TO NANDED VIA PARALI",
+      "bus_type": "ORDINARY",
+      "starting_point": "NEW SHIVAJI NAGAR PUNE",
+      "ending_point": "NANDED",
+      "stops": []
+    },
+    "L5916/2 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_2_j_idt210\",{id:\"datatable-avl-bus-services:2:j_idt210\"});});": {
+      "route_name": "NEW SHIVAJI NAGAR PUNE TO NANDED VIA AMBAJOGAI",
+      "bus_type": "ORDINARY",
+      "starting_point": "NEW SHIVAJI NAGAR PUNE",
+      "ending_point": "NANDED",
+      "stops": []
+    }
+  },
+  "no_services_message": false
+}

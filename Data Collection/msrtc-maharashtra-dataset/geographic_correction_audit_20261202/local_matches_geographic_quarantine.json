@@ -1,0 +1,2879 @@
+{
+  "generated_at": "2026-12-02T13:04:16.898030+00:00",
+  "source_of_flags": "raw/geographic/verified_matches_audit.json :: coordinate_inconsistent_with_target_district",
+  "reason": "Verified coordinate sits geometrically far from the target district (>150 km from its HQ, or >100 km and clearly closer to another district's HQ). The matched OSM object is a same-name place in the WRONG district.",
+  "count": 23,
+  "records": [
+    {
+      "stop_id": "DEPOT_PUNE_SHIVAJIN",
+      "preserved": {
+        "original_name_en": "Shivajinagar Depot",
+        "original_name_mr": "शिवाजीनगर",
+        "stop_type": "depot",
+        "target_district": "Pune",
+        "raw_district_name": null,
+        "state": null,
+        "district_class": null,
+        "matched_osm_key": "way/189924611",
+        "matched_osm_name": "Shivajinagar Bus Stand",
+        "matched_osm_class": "bus_station",
+        "latitude": 17.5255944,
+        "longitude": 73.5228791,
+        "confidence": "verified",
+        "status": "success",
+        "entries": {
+          "status": "success",
+          "latitude": 17.5255944,
+          "longitude": 73.5228791,
+          "confidence": "verified",
+          "coordinate_source": "SRC_OSM_OSM_PBF_LOCAL",
+          "coordinate_accuracy": "bus_station",
+          "coordinate_verification_status": "verified",
+          "osm_id": "way/189924611",
+          "provider": "osm_pbf_local",
+          "provider_ids": {
+            "way/189924611": 189924611
+          },
+          "attempts": 0,
+          "last_attempt": "2026-12-02T12:29:18.894602+00:00",
+          "next_retry_at": null,
+          "evidence": {
+            "osm_class": "bus_station",
+            "name_overlap": 1.0,
+            "osm_name": "Shivajinagar Bus Stand",
+            "operator": "MSRTC",
+            "exact_name": true,
+            "osm_distinctive": [
+              "SHIVAJINAGAR"
+            ],
+            "stop_distinctive": [
+              "SHIVAJINAGAR"
+            ]
+          },
+          "notes": null
+        },
+        "pre_correction": {
+          "confidence": "verified",
+          "status": "success",
+          "matched_osm_key": "way/189924611",
+          "latitude": 17.5255944,
+          "longitude": 73.5228791
+        }
+      },
+      "geographic_inconsistency": {
+        "evidence": "coordinate_inconsistent_with_target_district",
+        "hq_plausibility": {
+          "own_hq": [
+            18.5204,
+            73.8567
+          ],
+          "own_hq_km": 116.1,
+          "nearest_other_hq_district": "Satara",
+          "nearest_other_hq_km": 55.3,
+          "implausible": true
+        },
+        "matched_object_nearest_hq": {
+          "district": "Satara",
+          "km": 55.3
+        },
+        "matched_locality": "Chiplun",
+        "nearby_named_features": [
+          {
+            "name": "Chiplun",
+            "distance_km": 0.78,
+            "class": "bus_station",
+            "osm_key": "node/8016661124"
+          },
+          {
+            "name": "Chiplun Bus Stand",
+            "distance_km": 0.81,
+            "class": "bus_station",
+            "osm_key": "way/189924629"
+          }
+        ]
+      },
+      "investigation": {
+        "source_district_for_stop": "Pune",
+        "same_name_candidates_in_target_district": [
+          {
+            "osm_key": "node/7822566346",
+            "name": "Shivajinagar Railway Station",
+            "dist_to_target_hq_km": 1.4,
+            "nearest_hq": "Pune",
+            "nearest_hq_km": 1.4,
+            "class": "stop_position",
+            "is_bus": true,
+            "in_target_district": true
+          },
+          {
+            "osm_key": "node/7822586029",
+            "name": "Shivajinagar Railway Station",
+            "dist_to_target_hq_km": 1.4,
+            "nearest_hq": "Pune",
+            "nearest_hq_km": 1.4,
+            "class": "stop_position",
+            "is_bus": true,
+            "in_target_district": true
+          },
+          {
+            "osm_key": "node/13598401780",
+            "name": "Simla Office Shivajinagar",
+            "dist_to_target_hq_km": 1.5,
+            "nearest_hq": "Pune",
+            "nearest_hq_km": 1.5,
+            "class": "platform",
+            "is_bus": true,
+            "in_target_district": true
+          },
+          {
+            "osm_key": "node/13598401781",
+            "name": "Simla Office Shivajinagar",
+            "dist_to_target_hq_km": 1.5,
+            "nearest_hq": "Pune",
+            "nearest_hq_km": 1.5,
+            "class": "platform",
+            "is_bus": true,
+            "in_target_district": true
+          }
+        ],
+        "nearby_bus_facilities_at_matched_coord": [
+          {
+            "osm_key": "node/8016661124",
+            "name": "Chiplun",
+            "distance_km": 0.78,
+            "class": "bus_station"
+          },
+          {
+            "osm_key": "way/189924629",
+            "name": "Chiplun Bus Stand",
+            "distance_km": 0.81,
+            "class": "bus_station"
+          }
+        ],
+        "genuine_in_district_bus_candidates": [
+          {
+            "osm_key": "node/7822566346",
+            "name": "Shivajinagar Railway Station",
+            "dist_to_target_hq_km": 1.4,
+            "nearest_hq": "Pune",
+            "nearest_hq_km": 1.4,
+            "class": "stop_position",
+            "is_bus": true,
+            "in_target_district": true
+          },
+          {
+            "osm_key": "node/7822586029",
+            "name": "Shivajinagar Railway Station",
+            "dist_to_target_hq_km": 1.4,
+            "nearest_hq": "Pune",
+            "nearest_hq_km": 1.4,
+            "class": "stop_position",
+            "is_bus": true,
+            "in_target_district": true
+          },
+          {
+            "osm_key": "node/13598401780",
+            "name": "Simla Office Shivajinagar",
+            "dist_to_target_hq_km": 1.5,
+            "nearest_hq": "Pune",
+            "nearest_hq_km": 1.5,
+            "class": "platform",
+            "is_bus": true,
+            "in_target_district": true
+          },
+          {
+            "osm_key": "node/13598401781",
+            "name": "Simla Office Shivajinagar",
+            "dist_to_target_hq_km": 1.5,
+            "nearest_hq": "Pune",
+            "nearest_hq_km": 1.5,
+            "class": "platform",
+            "is_bus": true,
+            "in_target_district": true
+          }
+        ],
+        "candidate_strength": "weak",
+        "intended_location_found_in_local_extract": true
+      },
+      "reclassification": {
+        "status": "manual_review",
+        "confidence": "ambiguous",
+        "reason": "wrong-district object quarantined; a same-named BUS facility exists inside the target district -> human must confirm the intended physical location before any re-verify"
+      }
+    },
+    {
+      "stop_id": "DEPOT_PUNE_TALEGAON",
+      "preserved": {
+        "original_name_en": "Talegaon Depot",
+        "original_name_mr": "तळेगाव",
+        "stop_type": "depot",
+        "target_district": "Pune",
+        "raw_district_name": null,
+        "state": null,
+        "district_class": null,
+        "matched_osm_key": "node/1632586987",
+        "matched_osm_name": "Talegaon",
+        "matched_osm_class": "bus_station",
+        "latitude": 21.1057318,
+        "longitude": 78.2027981,
+        "confidence": "verified",
+        "status": "success",
+        "entries": {
+          "status": "success",
+          "latitude": 21.1057318,
+          "longitude": 78.2027981,
+          "confidence": "verified",
+          "coordinate_source": "SRC_OSM_OSM_PBF_LOCAL",
+          "coordinate_accuracy": "bus_station",
+          "coordinate_verification_status": "verified",
+          "osm_id": "node/1632586987",
+          "provider": "osm_pbf_local",
+          "provider_ids": {
+            "node/1632586987": 1632586987
+          },
+          "attempts": 0,
+          "last_attempt": "2026-12-02T12:29:18.927243+00:00",
+          "next_retry_at": null,
+          "evidence": {
+            "osm_class": "bus_station",
+            "name_overlap": 1.0,
+            "osm_name": "Talegaon",
+            "operator": null,
+            "exact_name": true,
+            "osm_distinctive": [
+              "TALEGAON"
+            ],
+            "stop_distinctive": [
+              "TALEGAON"
+            ]
+          },
+          "notes": null
+        },
+        "pre_correction": {
+          "confidence": "ambiguous",
+          "status": "manual_review",
+          "matched_osm_key": null,
+          "latitude": null,
+          "longitude": null
+        }
+      },
+      "geographic_inconsistency": {
+        "evidence": "coordinate_inconsistent_with_target_district",
+        "hq_plausibility": {
+          "own_hq": [
+            18.5204,
+            73.8567
+          ],
+          "own_hq_km": 537.9,
+          "nearest_other_hq_district": "Amravati",
+          "nearest_other_hq_km": 50.6,
+          "implausible": true
+        },
+        "matched_object_nearest_hq": {
+          "district": "Amravati",
+          "km": 50.6
+        },
+        "matched_locality": null,
+        "nearby_named_features": []
+      },
+      "investigation": {
+        "source_district_for_stop": "Pune",
+        "same_name_candidates_in_target_district": [
+          {
+            "osm_key": "node/5149282123",
+            "name": "Talegaon Phata S.T. Stand",
+            "dist_to_target_hq_km": 26.2,
+            "nearest_hq": "Pune",
+            "nearest_hq_km": 26.2,
+            "class": "bus_stop",
+            "is_bus": true,
+            "in_target_district": true
+          },
+          {
+            "osm_key": "node/5149351036",
+            "name": "Talegaon Phata S.T. Stand",
+            "dist_to_target_hq_km": 26.2,
+            "nearest_hq": "Pune",
+            "nearest_hq_km": 26.2,
+            "class": "bus_station",
+            "is_bus": true,
+            "in_target_district": true
+          },
+          {
+            "osm_key": "way/815070255",
+            "name": "Talegaon Dabhade ST Stand",
+            "dist_to_target_hq_km": 30.8,
+            "nearest_hq": "Pune",
+            "nearest_hq_km": 30.8,
+            "class": "bus_station",
+            "is_bus": true,
+            "in_target_district": true
+          }
+        ],
+        "nearby_bus_facilities_at_matched_coord": [],
+        "genuine_in_district_bus_candidates": [
+          {
+            "osm_key": "node/5149282123",
+            "name": "Talegaon Phata S.T. Stand",
+            "dist_to_target_hq_km": 26.2,
+            "nearest_hq": "Pune",
+            "nearest_hq_km": 26.2,
+            "class": "bus_stop",
+            "is_bus": true,
+            "in_target_district": true
+          },
+          {
+            "osm_key": "node/5149351036",
+            "name": "Talegaon Phata S.T. Stand",
+            "dist_to_target_hq_km": 26.2,
+            "nearest_hq": "Pune",
+            "nearest_hq_km": 26.2,
+            "class": "bus_station",
+            "is_bus": true,
+            "in_target_district": true
+          },
+          {
+            "osm_key": "way/815070255",
+            "name": "Talegaon Dabhade ST Stand",
+            "dist_to_target_hq_km": 30.8,
+            "nearest_hq": "Pune",
+            "nearest_hq_km": 30.8,
+            "class": "bus_station",
+            "is_bus": true,
+            "in_target_district": true
+          }
+        ],
+        "candidate_strength": "strong",
+        "intended_location_found_in_local_extract": true
+      },
+      "reclassification": {
+        "status": "manual_review",
+        "confidence": "ambiguous",
+        "reason": "wrong-district object quarantined; a same-named BUS facility exists inside the target district -> human must confirm the intended physical location before any re-verify"
+      }
+    },
+    {
+      "stop_id": "STOP_NP_11172_SHIVAJI_NAGAR",
+      "preserved": {
+        "original_name_en": "SHIVAJI NAGAR",
+        "original_name_mr": "िशवाजी नगर",
+        "stop_type": "bus_station",
+        "target_district": "Ratnagiri",
+        "raw_district_name": "RATNAGIRI",
+        "state": "Maharashtra",
+        "district_class": "maharashtra_district",
+        "matched_osm_key": "way/395230147",
+        "matched_osm_name": "Shivaji Nagar Bus Depot",
+        "matched_osm_class": "bus_station",
+        "latitude": 19.0660207,
+        "longitude": 72.9290527,
+        "confidence": "verified",
+        "status": "success",
+        "entries": {
+          "status": "success",
+          "latitude": 19.0660207,
+          "longitude": 72.9290527,
+          "confidence": "verified",
+          "coordinate_source": "SRC_OSM_OSM_PBF_LOCAL",
+          "coordinate_accuracy": "bus_station",
+          "coordinate_verification_status": "verified",
+          "osm_id": "way/395230147",
+          "provider": "osm_pbf_local",
+          "provider_ids": {
+            "way/395230147": 395230147
+          },
+          "attempts": 0,
+          "last_attempt": "2026-12-02T12:29:15.000247+00:00",
+          "next_retry_at": null,
+          "evidence": {
+            "osm_class": "bus_station",
+            "name_overlap": 1.0,
+            "osm_name": "Shivaji Nagar Bus Depot",
+            "operator": null,
+            "exact_name": true,
+            "osm_distinctive": [
+              "SHIVAJI"
+            ],
+            "stop_distinctive": [
+              "SHIVAJI"
+            ]
+          },
+          "notes": null
+        },
+        "pre_correction": {
+          "confidence": "unresolved",
+          "status": "no_match",
+          "matched_osm_key": null,
+          "latitude": null,
+          "longitude": null
+        }
+      },
+      "geographic_inconsistency": {
+        "evidence": "coordinate_inconsistent_with_target_district",
+        "hq_plausibility": {
+          "own_hq": [
+            16.9944,
+            73.3
+          ],
+          "own_hq_km": 233.7,
+          "nearest_other_hq_district": "Mumbai Suburban",
+          "nearest_other_hq_km": 8.2,
+          "implausible": true
+        },
+        "matched_object_nearest_hq": {
+          "district": "Mumbai Suburban",
+          "km": 8.2
+        },
+        "matched_locality": "Shivaji Nagar BEST Bus Depot",
+        "nearby_named_features": [
+          {
+            "name": "Shivaji Nagar BEST Bus Depot",
+            "distance_km": 0.09,
+            "class": "",
+            "osm_key": "way/222972350"
+          },
+          {
+            "name": "Ninety Feet Jhangri Masjid",
+            "distance_km": 0.25,
+            "class": "",
+            "osm_key": "node/3205954461"
+          },
+          {
+            "name": "Shivaji Nagar Bus Terminus",
+            "distance_km": 0.72,
+            "class": "",
+            "osm_key": "node/3204252766"
+          },
+          {
+            "name": "Plot no.1;jafri schoole",
+            "distance_km": 0.86,
+            "class": "",
+            "osm_key": "node/1495198407"
+          },
+          {
+            "name": "jafary bus stop",
+            "distance_km": 0.88,
+            "class": "",
+            "osm_key": "node/3224770453"
+          },
+          {
+            "name": "Bainganwadi",
+            "distance_km": 0.92,
+            "class": "",
+            "osm_key": "node/3439107263"
+          }
+        ]
+      },
+      "investigation": {
+        "source_district_for_stop": "Ratnagiri",
+        "same_name_candidates_in_target_district": [
+          {
+            "osm_key": "node/13568677454",
+            "name": "Shivaji Chawk",
+            "dist_to_target_hq_km": 35.0,
+            "nearest_hq": "Ratnagiri",
+            "nearest_hq_km": 35.0,
+            "class": "bus_stop",
+            "is_bus": true,
+            "in_target_district": true
+          }
+        ],
+        "nearby_bus_facilities_at_matched_coord": [
+          {
+            "osm_key": "node/3981413853",
+            "name": null,
+            "distance_km": 0.01,
+            "class": ""
+          },
+          {
+            "osm_key": "node/3981413855",
+            "name": null,
+            "distance_km": 0.02,
+            "class": ""
+          },
+          {
+            "osm_key": "node/3981413856",
+            "name": null,
+            "distance_km": 0.02,
+            "class": ""
+          },
+          {
+            "osm_key": "node/3981415657",
+            "name": null,
+            "distance_km": 0.02,
+            "class": ""
+          },
+          {
+            "osm_key": "node/3981415659",
+            "name": null,
+            "distance_km": 0.04,
+            "class": ""
+          },
+          {
+            "osm_key": "node/3981415661",
+            "name": null,
+            "distance_km": 0.04,
+            "class": ""
+          },
+          {
+            "osm_key": "node/3205954461",
+            "name": "Ninety Feet Jhangri Masjid",
+            "distance_km": 0.25,
+            "class": ""
+          },
+          {
+            "osm_key": "node/3215568899",
+            "name": null,
+            "distance_km": 0.31,
+            "class": ""
+          }
+        ],
+        "genuine_in_district_bus_candidates": [
+          {
+            "osm_key": "node/13568677454",
+            "name": "Shivaji Chawk",
+            "dist_to_target_hq_km": 35.0,
+            "nearest_hq": "Ratnagiri",
+            "nearest_hq_km": 35.0,
+            "class": "bus_stop",
+            "is_bus": true,
+            "in_target_district": true
+          }
+        ],
+        "candidate_strength": "weak",
+        "intended_location_found_in_local_extract": true
+      },
+      "reclassification": {
+        "status": "manual_review",
+        "confidence": "ambiguous",
+        "reason": "wrong-district object quarantined; a same-named BUS facility exists inside the target district -> human must confirm the intended physical location before any re-verify"
+      }
+    },
+    {
+      "stop_id": "STOP_NP_16416_PALI",
+      "preserved": {
+        "original_name_en": "PALI",
+        "original_name_mr": "पाली",
+        "stop_type": "bus_stand",
+        "target_district": "Ratnagiri",
+        "raw_district_name": "RATNAGIRI",
+        "state": "Maharashtra",
+        "district_class": "maharashtra_district",
+        "matched_osm_key": "way/1456452358",
+        "matched_osm_name": "Pali ST Stand",
+        "matched_osm_class": "bus_station",
+        "latitude": 18.5404693,
+        "longitude": 73.2179409,
+        "confidence": "verified",
+        "status": "success",
+        "entries": {
+          "status": "success",
+          "latitude": 18.5404693,
+          "longitude": 73.2179409,
+          "confidence": "verified",
+          "coordinate_source": "SRC_OSM_OSM_PBF_LOCAL",
+          "coordinate_accuracy": "bus_station",
+          "coordinate_verification_status": "verified",
+          "osm_id": "way/1456452358",
+          "provider": "osm_pbf_local",
+          "provider_ids": {
+            "way/1456452358": 1456452358
+          },
+          "attempts": 0,
+          "last_attempt": "2026-12-02T12:29:15.183724+00:00",
+          "next_retry_at": null,
+          "evidence": {
+            "osm_class": "bus_station",
+            "name_overlap": 1.0,
+            "osm_name": "Pali ST Stand",
+            "operator": null,
+            "exact_name": true,
+            "osm_distinctive": [
+              "PALI"
+            ],
+            "stop_distinctive": [
+              "PALI"
+            ]
+          },
+          "notes": null
+        },
+        "pre_correction": {
+          "confidence": "unresolved",
+          "status": "no_match",
+          "matched_osm_key": null,
+          "latitude": null,
+          "longitude": null
+        }
+      },
+      "geographic_inconsistency": {
+        "evidence": "coordinate_inconsistent_with_target_district",
+        "hq_plausibility": {
+          "own_hq": [
+            16.9944,
+            73.3
+          ],
+          "own_hq_km": 172.1,
+          "nearest_other_hq_district": "Raigad",
+          "nearest_other_hq_km": 38.1,
+          "implausible": true
+        },
+        "matched_object_nearest_hq": {
+          "district": "Raigad",
+          "km": 38.1
+        },
+        "matched_locality": null,
+        "nearby_named_features": []
+      },
+      "investigation": {
+        "source_district_for_stop": "Ratnagiri",
+        "same_name_candidates_in_target_district": [],
+        "nearby_bus_facilities_at_matched_coord": [],
+        "genuine_in_district_bus_candidates": [],
+        "candidate_strength": "none",
+        "intended_location_found_in_local_extract": false
+      },
+      "reclassification": {
+        "status": "no_match",
+        "confidence": "unresolved",
+        "reason": "wrong-district object quarantined; no same-named bus facility found inside the target district in the local extract -> intended location not established offline"
+      }
+    },
+    {
+      "stop_id": "STOP_NP_16994_CHIKHLI",
+      "preserved": {
+        "original_name_en": "CHIKHLI",
+        "original_name_mr": "चिखली",
+        "stop_type": "bus_stand",
+        "target_district": "Ahilyanagar",
+        "raw_district_name": "AHMEDNAGAR",
+        "state": "Maharashtra",
+        "district_class": "maharashtra_district",
+        "matched_osm_key": "way/1246963198",
+        "matched_osm_name": "Chikhli",
+        "matched_osm_class": "bus_station",
+        "latitude": 20.3465523,
+        "longitude": 76.2606471,
+        "confidence": "verified",
+        "status": "success",
+        "entries": {
+          "status": "success",
+          "latitude": 20.3465523,
+          "longitude": 76.2606471,
+          "confidence": "verified",
+          "coordinate_source": "SRC_OSM_OSM_PBF_LOCAL",
+          "coordinate_accuracy": "bus_station",
+          "coordinate_verification_status": "verified",
+          "osm_id": "way/1246963198",
+          "provider": "osm_pbf_local",
+          "provider_ids": {
+            "way/1246963198": 1246963198
+          },
+          "attempts": 0,
+          "last_attempt": "2026-12-02T12:29:15.295820+00:00",
+          "next_retry_at": null,
+          "evidence": {
+            "osm_class": "bus_station",
+            "name_overlap": 1.0,
+            "osm_name": "Chikhli",
+            "operator": null,
+            "exact_name": true,
+            "osm_distinctive": [
+              "CHIKHLI"
+            ],
+            "stop_distinctive": [
+              "CHIKHLI"
+            ]
+          },
+          "notes": null
+        },
+        "pre_correction": {
+          "confidence": "unresolved",
+          "status": "no_match",
+          "matched_osm_key": null,
+          "latitude": null,
+          "longitude": null
+        }
+      },
+      "geographic_inconsistency": {
+        "evidence": "coordinate_inconsistent_with_target_district",
+        "hq_plausibility": {
+          "own_hq": [
+            19.0948,
+            74.748
+          ],
+          "own_hq_km": 210.8,
+          "nearest_other_hq_district": "Buldhana",
+          "nearest_other_hq_km": 21.8,
+          "implausible": true
+        },
+        "matched_object_nearest_hq": {
+          "district": "Buldhana",
+          "km": 21.8
+        },
+        "matched_locality": null,
+        "nearby_named_features": []
+      },
+      "investigation": {
+        "source_district_for_stop": "Ahilyanagar",
+        "same_name_candidates_in_target_district": [],
+        "nearby_bus_facilities_at_matched_coord": [
+          {
+            "osm_key": "node/4417189014",
+            "name": null,
+            "distance_km": 3.65,
+            "class": ""
+          }
+        ],
+        "genuine_in_district_bus_candidates": [],
+        "candidate_strength": "none",
+        "intended_location_found_in_local_extract": false
+      },
+      "reclassification": {
+        "status": "no_match",
+        "confidence": "unresolved",
+        "reason": "wrong-district object quarantined; no same-named bus facility found inside the target district in the local extract -> intended location not established offline"
+      }
+    },
+    {
+      "stop_id": "STOP_NP_17097_KHANDALA",
+      "preserved": {
+        "original_name_en": "KHANDALA",
+        "original_name_mr": "खंडाळा",
+        "stop_type": "bus_stand",
+        "target_district": "Ahilyanagar",
+        "raw_district_name": "AHMEDNAGAR",
+        "state": "Maharashtra",
+        "district_class": "maharashtra_district",
+        "matched_osm_key": "way/1068993941",
+        "matched_osm_name": "Khandala",
+        "matched_osm_class": "bus_station",
+        "latitude": 17.2364102,
+        "longitude": 73.2691932,
+        "confidence": "verified",
+        "status": "success",
+        "entries": {
+          "status": "success",
+          "latitude": 17.2364102,
+          "longitude": 73.2691932,
+          "confidence": "verified",
+          "coordinate_source": "SRC_OSM_OSM_PBF_LOCAL",
+          "coordinate_accuracy": "bus_station",
+          "coordinate_verification_status": "verified",
+          "osm_id": "way/1068993941",
+          "provider": "osm_pbf_local",
+          "provider_ids": {
+            "way/1068993941": 1068993941
+          },
+          "attempts": 0,
+          "last_attempt": "2026-12-02T12:29:15.301696+00:00",
+          "next_retry_at": null,
+          "evidence": {
+            "osm_class": "bus_station",
+            "name_overlap": 1.0,
+            "osm_name": "Khandala",
+            "operator": null,
+            "exact_name": true,
+            "osm_distinctive": [
+              "KHANDALA"
+            ],
+            "stop_distinctive": [
+              "KHANDALA"
+            ]
+          },
+          "notes": null
+        },
+        "pre_correction": {
+          "confidence": "unresolved",
+          "status": "no_match",
+          "matched_osm_key": null,
+          "latitude": null,
+          "longitude": null
+        }
+      },
+      "geographic_inconsistency": {
+        "evidence": "coordinate_inconsistent_with_target_district",
+        "hq_plausibility": {
+          "own_hq": [
+            19.0948,
+            74.748
+          ],
+          "own_hq_km": 259.1,
+          "nearest_other_hq_district": "Ratnagiri",
+          "nearest_other_hq_km": 27.1,
+          "implausible": true
+        },
+        "matched_object_nearest_hq": {
+          "district": "Ratnagiri",
+          "km": 27.1
+        },
+        "matched_locality": "Khandala",
+        "nearby_named_features": [
+          {
+            "name": "Khandala",
+            "distance_km": 0.01,
+            "class": "platform",
+            "osm_key": "node/9774529929"
+          },
+          {
+            "name": "Sutarwadi",
+            "distance_km": 1.79,
+            "class": "",
+            "osm_key": "node/9789443423"
+          },
+          {
+            "name": "Jaivinayak Mandir",
+            "distance_km": 3.8,
+            "class": "platform",
+            "osm_key": "way/1068989325"
+          }
+        ]
+      },
+      "investigation": {
+        "source_district_for_stop": "Ahilyanagar",
+        "same_name_candidates_in_target_district": [],
+        "nearby_bus_facilities_at_matched_coord": [
+          {
+            "osm_key": "node/9774529929",
+            "name": "Khandala",
+            "distance_km": 0.01,
+            "class": "platform"
+          },
+          {
+            "osm_key": "node/9789443423",
+            "name": "Sutarwadi",
+            "distance_km": 1.79,
+            "class": ""
+          },
+          {
+            "osm_key": "way/1068989325",
+            "name": "Jaivinayak Mandir",
+            "distance_km": 3.8,
+            "class": "platform"
+          }
+        ],
+        "genuine_in_district_bus_candidates": [],
+        "candidate_strength": "none",
+        "intended_location_found_in_local_extract": false
+      },
+      "reclassification": {
+        "status": "no_match",
+        "confidence": "unresolved",
+        "reason": "wrong-district object quarantined; no same-named bus facility found inside the target district in the local extract -> intended location not established offline"
+      }
+    },
+    {
+      "stop_id": "STOP_NP_19070_WADALA",
+      "preserved": {
+        "original_name_en": "WADALA",
+        "original_name_mr": "वडाळा",
+        "stop_type": "bus_stand",
+        "target_district": "Ahilyanagar",
+        "raw_district_name": "AHMEDNAGAR",
+        "state": "Maharashtra",
+        "district_class": "maharashtra_district",
+        "matched_osm_key": "node/1640942358",
+        "matched_osm_name": "Wadala Depot",
+        "matched_osm_class": "bus_station",
+        "latitude": 19.0147784,
+        "longitude": 72.8523974,
+        "confidence": "verified",
+        "status": "success",
+        "entries": {
+          "status": "success",
+          "latitude": 19.0147784,
+          "longitude": 72.8523974,
+          "confidence": "verified",
+          "coordinate_source": "SRC_OSM_OSM_PBF_LOCAL",
+          "coordinate_accuracy": "bus_station",
+          "coordinate_verification_status": "verified",
+          "osm_id": "node/1640942358",
+          "provider": "osm_pbf_local",
+          "provider_ids": {
+            "node/1640942358": 1640942358
+          },
+          "attempts": 0,
+          "last_attempt": "2026-12-02T12:29:15.340106+00:00",
+          "next_retry_at": null,
+          "evidence": {
+            "osm_class": "bus_station",
+            "name_overlap": 1.0,
+            "osm_name": "Wadala Depot",
+            "operator": null,
+            "exact_name": true,
+            "osm_distinctive": [
+              "WADALA"
+            ],
+            "stop_distinctive": [
+              "WADALA"
+            ]
+          },
+          "notes": null
+        },
+        "pre_correction": {
+          "confidence": "unresolved",
+          "status": "no_match",
+          "matched_osm_key": null,
+          "latitude": null,
+          "longitude": null
+        }
+      },
+      "geographic_inconsistency": {
+        "evidence": "nearby_names_other_district/coordinate_inconsistent_with_target_district",
+        "hq_plausibility": {
+          "own_hq": [
+            19.0948,
+            74.748
+          ],
+          "own_hq_km": 199.4,
+          "nearest_other_hq_district": "Mumbai City",
+          "nearest_other_hq_km": 8.6,
+          "implausible": true
+        },
+        "matched_object_nearest_hq": {
+          "district": "Mumbai City",
+          "km": 8.6
+        },
+        "matched_locality": "Wadala Depot",
+        "nearby_named_features": [
+          {
+            "name": "Wadala Depot",
+            "distance_km": 0.01,
+            "class": "platform",
+            "osm_key": "node/3214176979"
+          },
+          {
+            "name": "Wadala Depot",
+            "distance_km": 0.02,
+            "class": "platform",
+            "osm_key": "node/4803297906"
+          },
+          {
+            "name": "Wadala Depot",
+            "distance_km": 0.03,
+            "class": "platform",
+            "osm_key": "node/3214188918"
+          },
+          {
+            "name": "Wadala BEST Bus Depot",
+            "distance_km": 0.06,
+            "class": "",
+            "osm_key": "way/152813164"
+          },
+          {
+            "name": "Dadar BEST Workshop",
+            "distance_km": 0.34,
+            "class": "",
+            "osm_key": "way/112798409"
+          },
+          {
+            "name": "Dadasaheb Sarfare Chowk",
+            "distance_km": 0.43,
+            "class": "platform",
+            "osm_key": "node/13978699981"
+          }
+        ]
+      },
+      "investigation": {
+        "source_district_for_stop": "Ahilyanagar",
+        "same_name_candidates_in_target_district": [],
+        "nearby_bus_facilities_at_matched_coord": [
+          {
+            "osm_key": "node/3214176979",
+            "name": "Wadala Depot",
+            "distance_km": 0.01,
+            "class": "platform"
+          },
+          {
+            "osm_key": "node/4803297906",
+            "name": "Wadala Depot",
+            "distance_km": 0.02,
+            "class": "platform"
+          },
+          {
+            "osm_key": "node/3214188918",
+            "name": "Wadala Depot",
+            "distance_km": 0.03,
+            "class": "platform"
+          },
+          {
+            "osm_key": "node/3464561137",
+            "name": null,
+            "distance_km": 0.09,
+            "class": "platform"
+          },
+          {
+            "osm_key": "node/13978699981",
+            "name": "Dadasaheb Sarfare Chowk",
+            "distance_km": 0.43,
+            "class": "platform"
+          },
+          {
+            "osm_key": "node/2446139795",
+            "name": "Khodadad Circle",
+            "distance_km": 0.58,
+            "class": "platform"
+          },
+          {
+            "osm_key": "node/9739425785",
+            "name": "Khodadad Circle",
+            "distance_km": 0.58,
+            "class": "platform"
+          },
+          {
+            "osm_key": "node/13388552782",
+            "name": "Khodadad Circle",
+            "distance_km": 0.59,
+            "class": "platform"
+          }
+        ],
+        "genuine_in_district_bus_candidates": [],
+        "candidate_strength": "none",
+        "intended_location_found_in_local_extract": false
+      },
+      "reclassification": {
+        "status": "no_match",
+        "confidence": "unresolved",
+        "reason": "wrong-district object quarantined; no same-named bus facility found inside the target district in the local extract -> intended location not established offline"
+      }
+    },
+    {
+      "stop_id": "STOP_NP_22197_KHANDALA",
+      "preserved": {
+        "original_name_en": "KHANDALA",
+        "original_name_mr": "खंडाळा",
+        "stop_type": "bus_stand",
+        "target_district": "Ahilyanagar",
+        "raw_district_name": "AHMEDNAGAR",
+        "state": "Maharashtra",
+        "district_class": "maharashtra_district",
+        "matched_osm_key": "way/1068993941",
+        "matched_osm_name": "Khandala",
+        "matched_osm_class": "bus_station",
+        "latitude": 17.2364102,
+        "longitude": 73.2691932,
+        "confidence": "verified",
+        "status": "success",
+        "entries": {
+          "status": "success",
+          "latitude": 17.2364102,
+          "longitude": 73.2691932,
+          "confidence": "verified",
+          "coordinate_source": "SRC_OSM_OSM_PBF_LOCAL",
+          "coordinate_accuracy": "bus_station",
+          "coordinate_verification_status": "verified",
+          "osm_id": "way/1068993941",
+          "provider": "osm_pbf_local",
+          "provider_ids": {
+            "way/1068993941": 1068993941
+          },
+          "attempts": 0,
+          "last_attempt": "2026-12-02T12:29:15.412332+00:00",
+          "next_retry_at": null,
+          "evidence": {
+            "osm_class": "bus_station",
+            "name_overlap": 1.0,
+            "osm_name": "Khandala",
+            "operator": null,
+            "exact_name": true,
+            "osm_distinctive": [
+              "KHANDALA"
+            ],
+            "stop_distinctive": [
+              "KHANDALA"
+            ]
+          },
+          "notes": null
+        },
+        "pre_correction": {
+          "confidence": "unresolved",
+          "status": "no_match",
+          "matched_osm_key": null,
+          "latitude": null,
+          "longitude": null
+        }
+      },
+      "geographic_inconsistency": {
+        "evidence": "coordinate_inconsistent_with_target_district",
+        "hq_plausibility": {
+          "own_hq": [
+            19.0948,
+            74.748
+          ],
+          "own_hq_km": 259.1,
+          "nearest_other_hq_district": "Ratnagiri",
+          "nearest_other_hq_km": 27.1,
+          "implausible": true
+        },
+        "matched_object_nearest_hq": {
+          "district": "Ratnagiri",
+          "km": 27.1
+        },
+        "matched_locality": "Khandala",
+        "nearby_named_features": [
+          {
+            "name": "Khandala",
+            "distance_km": 0.01,
+            "class": "platform",
+            "osm_key": "node/9774529929"
+          },
+          {
+            "name": "Sutarwadi",
+            "distance_km": 1.79,
+            "class": "",
+            "osm_key": "node/9789443423"
+          },
+          {
+            "name": "Jaivinayak Mandir",
+            "distance_km": 3.8,
+            "class": "platform",
+            "osm_key": "way/1068989325"
+          }
+        ]
+      },
+      "investigation": {
+        "source_district_for_stop": "Ahilyanagar",
+        "same_name_candidates_in_target_district": [],
+        "nearby_bus_facilities_at_matched_coord": [
+          {
+            "osm_key": "node/9774529929",
+            "name": "Khandala",
+            "distance_km": 0.01,
+            "class": "platform"
+          },
+          {
+            "osm_key": "node/9789443423",
+            "name": "Sutarwadi",
+            "distance_km": 1.79,
+            "class": ""
+          },
+          {
+            "osm_key": "way/1068989325",
+            "name": "Jaivinayak Mandir",
+            "distance_km": 3.8,
+            "class": "platform"
+          }
+        ],
+        "genuine_in_district_bus_candidates": [],
+        "candidate_strength": "none",
+        "intended_location_found_in_local_extract": false
+      },
+      "reclassification": {
+        "status": "no_match",
+        "confidence": "unresolved",
+        "reason": "wrong-district object quarantined; no same-named bus facility found inside the target district in the local extract -> intended location not established offline"
+      }
+    },
+    {
+      "stop_id": "STOP_NP_22773_MALEGAON",
+      "preserved": {
+        "original_name_en": "MALEGAON",
+        "original_name_mr": "मलेगोन",
+        "stop_type": "bus_stand",
+        "target_district": "Washim",
+        "raw_district_name": "WASHIM",
+        "state": "Maharashtra",
+        "district_class": "maharashtra_district",
+        "matched_osm_key": "node/2202914276",
+        "matched_osm_name": "Malegaon Bus Depot",
+        "matched_osm_class": "bus_station",
+        "latitude": 20.5546611,
+        "longitude": 74.5346218,
+        "confidence": "verified",
+        "status": "success",
+        "entries": {
+          "status": "success",
+          "latitude": 20.5546611,
+          "longitude": 74.5346218,
+          "confidence": "verified",
+          "coordinate_source": "SRC_OSM_OSM_PBF_LOCAL",
+          "coordinate_accuracy": "bus_station",
+          "coordinate_verification_status": "verified",
+          "osm_id": "node/2202914276",
+          "provider": "osm_pbf_local",
+          "provider_ids": {
+            "node/2202914276": 2202914276
+          },
+          "attempts": 0,
+          "last_attempt": "2026-12-02T12:29:15.443611+00:00",
+          "next_retry_at": null,
+          "evidence": {
+            "osm_class": "bus_station",
+            "name_overlap": 1.0,
+            "osm_name": "Malegaon Bus Depot",
+            "operator": null,
+            "exact_name": true,
+            "osm_distinctive": [
+              "MALEGAON"
+            ],
+            "stop_distinctive": [
+              "MALEGAON"
+            ]
+          },
+          "notes": null
+        },
+        "pre_correction": {
+          "confidence": "unresolved",
+          "status": "no_match",
+          "matched_osm_key": null,
+          "latitude": null,
+          "longitude": null
+        }
+      },
+      "geographic_inconsistency": {
+        "evidence": "coordinate_inconsistent_with_target_district",
+        "hq_plausibility": {
+          "own_hq": [
+            20.1111,
+            77.1333
+          ],
+          "own_hq_km": 275.4,
+          "nearest_other_hq_district": "Dhule",
+          "nearest_other_hq_km": 46.2,
+          "implausible": true
+        },
+        "matched_object_nearest_hq": {
+          "district": "Dhule",
+          "km": 46.2
+        },
+        "matched_locality": "Patra Depot",
+        "nearby_named_features": [
+          {
+            "name": "Patra Depot",
+            "distance_km": 1.98,
+            "class": "",
+            "osm_key": "node/10288927956"
+          }
+        ]
+      },
+      "investigation": {
+        "source_district_for_stop": "Washim",
+        "same_name_candidates_in_target_district": [],
+        "nearby_bus_facilities_at_matched_coord": [],
+        "genuine_in_district_bus_candidates": [],
+        "candidate_strength": "none",
+        "intended_location_found_in_local_extract": false
+      },
+      "reclassification": {
+        "status": "no_match",
+        "confidence": "unresolved",
+        "reason": "wrong-district object quarantined; no same-named bus facility found inside the target district in the local extract -> intended location not established offline"
+      }
+    },
+    {
+      "stop_id": "STOP_NP_26880_MALEGAON",
+      "preserved": {
+        "original_name_en": "MALEGAON",
+        "original_name_mr": "मालेगाव",
+        "stop_type": "bus_stand",
+        "target_district": "Washim",
+        "raw_district_name": "WASHIM",
+        "state": "Maharashtra",
+        "district_class": "maharashtra_district",
+        "matched_osm_key": "node/2202914276",
+        "matched_osm_name": "Malegaon Bus Depot",
+        "matched_osm_class": "bus_station",
+        "latitude": 20.5546611,
+        "longitude": 74.5346218,
+        "confidence": "verified",
+        "status": "success",
+        "entries": {
+          "status": "success",
+          "latitude": 20.5546611,
+          "longitude": 74.5346218,
+          "confidence": "verified",
+          "coordinate_source": "SRC_OSM_OSM_PBF_LOCAL",
+          "coordinate_accuracy": "bus_station",
+          "coordinate_verification_status": "verified",
+          "osm_id": "node/2202914276",
+          "provider": "osm_pbf_local",
+          "provider_ids": {
+            "node/2202914276": 2202914276
+          },
+          "attempts": 0,
+          "last_attempt": "2026-12-02T12:29:15.697294+00:00",
+          "next_retry_at": null,
+          "evidence": {
+            "osm_class": "bus_station",
+            "name_overlap": 1.0,
+            "osm_name": "Malegaon Bus Depot",
+            "operator": null,
+            "exact_name": true,
+            "osm_distinctive": [
+              "MALEGAON"
+            ],
+            "stop_distinctive": [
+              "MALEGAON"
+            ]
+          },
+          "notes": null
+        },
+        "pre_correction": {
+          "confidence": "unresolved",
+          "status": "no_match",
+          "matched_osm_key": null,
+          "latitude": null,
+          "longitude": null
+        }
+      },
+      "geographic_inconsistency": {
+        "evidence": "coordinate_inconsistent_with_target_district",
+        "hq_plausibility": {
+          "own_hq": [
+            20.1111,
+            77.1333
+          ],
+          "own_hq_km": 275.4,
+          "nearest_other_hq_district": "Dhule",
+          "nearest_other_hq_km": 46.2,
+          "implausible": true
+        },
+        "matched_object_nearest_hq": {
+          "district": "Dhule",
+          "km": 46.2
+        },
+        "matched_locality": "Patra Depot",
+        "nearby_named_features": [
+          {
+            "name": "Patra Depot",
+            "distance_km": 1.98,
+            "class": "",
+            "osm_key": "node/10288927956"
+          }
+        ]
+      },
+      "investigation": {
+        "source_district_for_stop": "Washim",
+        "same_name_candidates_in_target_district": [],
+        "nearby_bus_facilities_at_matched_coord": [],
+        "genuine_in_district_bus_candidates": [],
+        "candidate_strength": "none",
+        "intended_location_found_in_local_extract": false
+      },
+      "reclassification": {
+        "status": "no_match",
+        "confidence": "unresolved",
+        "reason": "wrong-district object quarantined; no same-named bus facility found inside the target district in the local extract -> intended location not established offline"
+      }
+    },
+    {
+      "stop_id": "STOP_NP_29331_LONI",
+      "preserved": {
+        "original_name_en": "LONI",
+        "original_name_mr": "लोणी",
+        "stop_type": "bus_stand",
+        "target_district": "Amravati",
+        "raw_district_name": "AMRAVATI",
+        "state": "Maharashtra",
+        "district_class": "maharashtra_district",
+        "matched_osm_key": "node/3679865419",
+        "matched_osm_name": "Loni Bus Stand",
+        "matched_osm_class": "bus_station",
+        "latitude": 19.5777001,
+        "longitude": 74.4683028,
+        "confidence": "verified",
+        "status": "success",
+        "entries": {
+          "status": "success",
+          "latitude": 19.5777001,
+          "longitude": 74.4683028,
+          "confidence": "verified",
+          "coordinate_source": "SRC_OSM_OSM_PBF_LOCAL",
+          "coordinate_accuracy": "bus_station",
+          "coordinate_verification_status": "verified",
+          "osm_id": "node/3679865419",
+          "provider": "osm_pbf_local",
+          "provider_ids": {
+            "node/3679865419": 3679865419
+          },
+          "attempts": 0,
+          "last_attempt": "2026-12-02T12:29:15.847151+00:00",
+          "next_retry_at": null,
+          "evidence": {
+            "osm_class": "bus_station",
+            "name_overlap": 1.0,
+            "osm_name": "Loni Bus Stand",
+            "operator": null,
+            "exact_name": true,
+            "osm_distinctive": [
+              "LONI"
+            ],
+            "stop_distinctive": [
+              "LONI"
+            ]
+          },
+          "notes": null
+        },
+        "pre_correction": {
+          "confidence": "unresolved",
+          "status": "no_match",
+          "matched_osm_key": null,
+          "latitude": null,
+          "longitude": null
+        }
+      },
+      "geographic_inconsistency": {
+        "evidence": "coordinate_inconsistent_with_target_district",
+        "hq_plausibility": {
+          "own_hq": [
+            20.932,
+            77.7523
+          ],
+          "own_hq_km": 374.2,
+          "nearest_other_hq_district": "Ahilyanagar",
+          "nearest_other_hq_km": 61.2,
+          "implausible": true
+        },
+        "matched_object_nearest_hq": {
+          "district": "Ahilyanagar",
+          "km": 61.2
+        },
+        "matched_locality": "ITI Bus Stop",
+        "nearby_named_features": [
+          {
+            "name": "ITI Bus Stop",
+            "distance_km": 3.2,
+            "class": "",
+            "osm_key": "node/3680320386"
+          }
+        ]
+      },
+      "investigation": {
+        "source_district_for_stop": "Amravati",
+        "same_name_candidates_in_target_district": [],
+        "nearby_bus_facilities_at_matched_coord": [
+          {
+            "osm_key": "node/3680320386",
+            "name": "ITI Bus Stop",
+            "distance_km": 3.2,
+            "class": ""
+          }
+        ],
+        "genuine_in_district_bus_candidates": [],
+        "candidate_strength": "none",
+        "intended_location_found_in_local_extract": false
+      },
+      "reclassification": {
+        "status": "no_match",
+        "confidence": "unresolved",
+        "reason": "wrong-district object quarantined; no same-named bus facility found inside the target district in the local extract -> intended location not established offline"
+      }
+    },
+    {
+      "stop_id": "STOP_NP_30828_TALEGAON_RLY_STN",
+      "preserved": {
+        "original_name_en": "TALEGAON RLY. STN.",
+        "original_name_mr": "तळेगाव रेल्वेस्टेशन",
+        "stop_type": "bus_station",
+        "target_district": "Pune",
+        "raw_district_name": "PUNE",
+        "state": "Maharashtra",
+        "district_class": "maharashtra_district",
+        "matched_osm_key": "node/1632586987",
+        "matched_osm_name": "Talegaon",
+        "matched_osm_class": "bus_station",
+        "latitude": 21.1057318,
+        "longitude": 78.2027981,
+        "confidence": "verified",
+        "status": "success",
+        "entries": {
+          "status": "success",
+          "latitude": 21.1057318,
+          "longitude": 78.2027981,
+          "confidence": "verified",
+          "coordinate_source": "SRC_OSM_OSM_PBF_LOCAL",
+          "coordinate_accuracy": "bus_station",
+          "coordinate_verification_status": "verified",
+          "osm_id": "node/1632586987",
+          "provider": "osm_pbf_local",
+          "provider_ids": {
+            "node/1632586987": 1632586987
+          },
+          "attempts": 0,
+          "last_attempt": "2026-12-02T12:29:15.924129+00:00",
+          "next_retry_at": null,
+          "evidence": {
+            "osm_class": "bus_station",
+            "name_overlap": 1.0,
+            "osm_name": "Talegaon",
+            "operator": null,
+            "exact_name": true,
+            "osm_distinctive": [
+              "TALEGAON"
+            ],
+            "stop_distinctive": [
+              "TALEGAON"
+            ]
+          },
+          "notes": null
+        },
+        "pre_correction": {
+          "confidence": "unresolved",
+          "status": "no_match",
+          "matched_osm_key": null,
+          "latitude": null,
+          "longitude": null
+        }
+      },
+      "geographic_inconsistency": {
+        "evidence": "coordinate_inconsistent_with_target_district",
+        "hq_plausibility": {
+          "own_hq": [
+            18.5204,
+            73.8567
+          ],
+          "own_hq_km": 537.9,
+          "nearest_other_hq_district": "Amravati",
+          "nearest_other_hq_km": 50.6,
+          "implausible": true
+        },
+        "matched_object_nearest_hq": {
+          "district": "Amravati",
+          "km": 50.6
+        },
+        "matched_locality": null,
+        "nearby_named_features": []
+      },
+      "investigation": {
+        "source_district_for_stop": "Pune",
+        "same_name_candidates_in_target_district": [
+          {
+            "osm_key": "node/5149282123",
+            "name": "Talegaon Phata S.T. Stand",
+            "dist_to_target_hq_km": 26.2,
+            "nearest_hq": "Pune",
+            "nearest_hq_km": 26.2,
+            "class": "bus_stop",
+            "is_bus": true,
+            "in_target_district": true
+          },
+          {
+            "osm_key": "node/5149351036",
+            "name": "Talegaon Phata S.T. Stand",
+            "dist_to_target_hq_km": 26.2,
+            "nearest_hq": "Pune",
+            "nearest_hq_km": 26.2,
+            "class": "bus_station",
+            "is_bus": true,
+            "in_target_district": true
+          },
+          {
+            "osm_key": "way/815070255",
+            "name": "Talegaon Dabhade ST Stand",
+            "dist_to_target_hq_km": 30.8,
+            "nearest_hq": "Pune",
+            "nearest_hq_km": 30.8,
+            "class": "bus_station",
+            "is_bus": true,
+            "in_target_district": true
+          }
+        ],
+        "nearby_bus_facilities_at_matched_coord": [],
+        "genuine_in_district_bus_candidates": [
+          {
+            "osm_key": "node/5149282123",
+            "name": "Talegaon Phata S.T. Stand",
+            "dist_to_target_hq_km": 26.2,
+            "nearest_hq": "Pune",
+            "nearest_hq_km": 26.2,
+            "class": "bus_stop",
+            "is_bus": true,
+            "in_target_district": true
+          },
+          {
+            "osm_key": "node/5149351036",
+            "name": "Talegaon Phata S.T. Stand",
+            "dist_to_target_hq_km": 26.2,
+            "nearest_hq": "Pune",
+            "nearest_hq_km": 26.2,
+            "class": "bus_station",
+            "is_bus": true,
+            "in_target_district": true
+          },
+          {
+            "osm_key": "way/815070255",
+            "name": "Talegaon Dabhade ST Stand",
+            "dist_to_target_hq_km": 30.8,
+            "nearest_hq": "Pune",
+            "nearest_hq_km": 30.8,
+            "class": "bus_station",
+            "is_bus": true,
+            "in_target_district": true
+          }
+        ],
+        "candidate_strength": "strong",
+        "intended_location_found_in_local_extract": true
+      },
+      "reclassification": {
+        "status": "manual_review",
+        "confidence": "ambiguous",
+        "reason": "wrong-district object quarantined; a same-named BUS facility exists inside the target district -> human must confirm the intended physical location before any re-verify"
+      }
+    },
+    {
+      "stop_id": "STOP_NP_33329_SHIVAJI_NAGAR",
+      "preserved": {
+        "original_name_en": "SHIVAJI NAGAR",
+        "original_name_mr": "शिवाजीनगर",
+        "stop_type": "bus_station",
+        "target_district": "Sangli",
+        "raw_district_name": "SANGLI",
+        "state": "Maharashtra",
+        "district_class": "maharashtra_district",
+        "matched_osm_key": "way/395230147",
+        "matched_osm_name": "Shivaji Nagar Bus Depot",
+        "matched_osm_class": "bus_station",
+        "latitude": 19.0660207,
+        "longitude": 72.9290527,
+        "confidence": "verified",
+        "status": "success",
+        "entries": {
+          "status": "success",
+          "latitude": 19.0660207,
+          "longitude": 72.9290527,
+          "confidence": "verified",
+          "coordinate_source": "SRC_OSM_OSM_PBF_LOCAL",
+          "coordinate_accuracy": "bus_station",
+          "coordinate_verification_status": "verified",
+          "osm_id": "way/395230147",
+          "provider": "osm_pbf_local",
+          "provider_ids": {
+            "way/395230147": 395230147
+          },
+          "attempts": 0,
+          "last_attempt": "2026-12-02T12:29:16.090175+00:00",
+          "next_retry_at": null,
+          "evidence": {
+            "osm_class": "bus_station",
+            "name_overlap": 1.0,
+            "osm_name": "Shivaji Nagar Bus Depot",
+            "operator": null,
+            "exact_name": true,
+            "osm_distinctive": [
+              "SHIVAJI"
+            ],
+            "stop_distinctive": [
+              "SHIVAJI"
+            ]
+          },
+          "notes": null
+        },
+        "pre_correction": {
+          "confidence": "unresolved",
+          "status": "no_match",
+          "matched_osm_key": null,
+          "latitude": null,
+          "longitude": null
+        }
+      },
+      "geographic_inconsistency": {
+        "evidence": "coordinate_inconsistent_with_target_district",
+        "hq_plausibility": {
+          "own_hq": [
+            16.8524,
+            74.5815
+          ],
+          "own_hq_km": 301.9,
+          "nearest_other_hq_district": "Mumbai Suburban",
+          "nearest_other_hq_km": 8.2,
+          "implausible": true
+        },
+        "matched_object_nearest_hq": {
+          "district": "Mumbai Suburban",
+          "km": 8.2
+        },
+        "matched_locality": "Shivaji Nagar BEST Bus Depot",
+        "nearby_named_features": [
+          {
+            "name": "Shivaji Nagar BEST Bus Depot",
+            "distance_km": 0.09,
+            "class": "",
+            "osm_key": "way/222972350"
+          },
+          {
+            "name": "Ninety Feet Jhangri Masjid",
+            "distance_km": 0.25,
+            "class": "",
+            "osm_key": "node/3205954461"
+          },
+          {
+            "name": "Shivaji Nagar Bus Terminus",
+            "distance_km": 0.72,
+            "class": "",
+            "osm_key": "node/3204252766"
+          },
+          {
+            "name": "Plot no.1;jafri schoole",
+            "distance_km": 0.86,
+            "class": "",
+            "osm_key": "node/1495198407"
+          },
+          {
+            "name": "jafary bus stop",
+            "distance_km": 0.88,
+            "class": "",
+            "osm_key": "node/3224770453"
+          },
+          {
+            "name": "Bainganwadi",
+            "distance_km": 0.92,
+            "class": "",
+            "osm_key": "node/3439107263"
+          }
+        ]
+      },
+      "investigation": {
+        "source_district_for_stop": "Sangli",
+        "same_name_candidates_in_target_district": [],
+        "nearby_bus_facilities_at_matched_coord": [
+          {
+            "osm_key": "node/3981413853",
+            "name": null,
+            "distance_km": 0.01,
+            "class": ""
+          },
+          {
+            "osm_key": "node/3981413855",
+            "name": null,
+            "distance_km": 0.02,
+            "class": ""
+          },
+          {
+            "osm_key": "node/3981413856",
+            "name": null,
+            "distance_km": 0.02,
+            "class": ""
+          },
+          {
+            "osm_key": "node/3981415657",
+            "name": null,
+            "distance_km": 0.02,
+            "class": ""
+          },
+          {
+            "osm_key": "node/3981415659",
+            "name": null,
+            "distance_km": 0.04,
+            "class": ""
+          },
+          {
+            "osm_key": "node/3981415661",
+            "name": null,
+            "distance_km": 0.04,
+            "class": ""
+          },
+          {
+            "osm_key": "node/3205954461",
+            "name": "Ninety Feet Jhangri Masjid",
+            "distance_km": 0.25,
+            "class": ""
+          },
+          {
+            "osm_key": "node/3215568899",
+            "name": null,
+            "distance_km": 0.31,
+            "class": ""
+          }
+        ],
+        "genuine_in_district_bus_candidates": [],
+        "candidate_strength": "none",
+        "intended_location_found_in_local_extract": false
+      },
+      "reclassification": {
+        "status": "no_match",
+        "confidence": "unresolved",
+        "reason": "wrong-district object quarantined; no same-named bus facility found inside the target district in the local extract -> intended location not established offline"
+      }
+    },
+    {
+      "stop_id": "STOP_NP_34027_PRIMARY_HEALTH_CENTRE",
+      "preserved": {
+        "original_name_en": "PRIMARY HEALTH CENTRE",
+        "original_name_mr": "प्राथमिक आरोग्य केंद्र",
+        "stop_type": "bus_stand",
+        "target_district": "Sangli",
+        "raw_district_name": "SANGLI",
+        "state": "Maharashtra",
+        "district_class": "maharashtra_district",
+        "matched_osm_key": "node/7655922216",
+        "matched_osm_name": "Primary Health Centre, Agar",
+        "matched_osm_class": "depot",
+        "latitude": 20.8198269,
+        "longitude": 76.951957,
+        "confidence": "verified",
+        "status": "success",
+        "entries": {
+          "status": "success",
+          "latitude": 20.8198269,
+          "longitude": 76.951957,
+          "confidence": "verified",
+          "coordinate_source": "SRC_OSM_OSM_PBF_LOCAL",
+          "coordinate_accuracy": "depot",
+          "coordinate_verification_status": "verified",
+          "osm_id": "node/7655922216",
+          "provider": "osm_pbf_local",
+          "provider_ids": {
+            "node/7655922216": 7655922216
+          },
+          "attempts": 0,
+          "last_attempt": "2026-12-02T12:29:16.109423+00:00",
+          "next_retry_at": null,
+          "evidence": {
+            "osm_class": "depot",
+            "name_overlap": 1.0,
+            "osm_name": "Primary Health Centre, Agar",
+            "operator": null,
+            "exact_name": true,
+            "osm_distinctive": [
+              "CENTRE",
+              "HEALTH",
+              "PRIMARY"
+            ],
+            "stop_distinctive": [
+              "CENTRE",
+              "HEALTH",
+              "PRIMARY"
+            ]
+          },
+          "notes": null
+        },
+        "pre_correction": {
+          "confidence": "verified",
+          "status": "success",
+          "matched_osm_key": "node/7655922216",
+          "latitude": 20.8198269,
+          "longitude": 76.951957
+        }
+      },
+      "geographic_inconsistency": {
+        "evidence": "coordinate_inconsistent_with_target_district",
+        "hq_plausibility": {
+          "own_hq": [
+            16.8524,
+            74.5815
+          ],
+          "own_hq_km": 506.8,
+          "nearest_other_hq_district": "Akola",
+          "nearest_other_hq_km": 14.5,
+          "implausible": true
+        },
+        "matched_object_nearest_hq": {
+          "district": "Akola",
+          "km": 14.5
+        },
+        "matched_locality": "Agar",
+        "nearby_named_features": [
+          {
+            "name": "Agar",
+            "distance_km": 0.29,
+            "class": "village",
+            "osm_key": "node/9806646681"
+          }
+        ]
+      },
+      "investigation": {
+        "source_district_for_stop": "Sangli",
+        "same_name_candidates_in_target_district": [],
+        "nearby_bus_facilities_at_matched_coord": [],
+        "genuine_in_district_bus_candidates": [],
+        "candidate_strength": "none",
+        "intended_location_found_in_local_extract": false
+      },
+      "reclassification": {
+        "status": "no_match",
+        "confidence": "unresolved",
+        "reason": "wrong-district object quarantined; no same-named bus facility found inside the target district in the local extract -> intended location not established offline"
+      }
+    },
+    {
+      "stop_id": "STOP_NP_39248_KHANDALA",
+      "preserved": {
+        "original_name_en": "KHANDALA",
+        "original_name_mr": "खंडाळा",
+        "stop_type": "bus_stand",
+        "target_district": "Chhatrapati Sambhajinagar",
+        "raw_district_name": "CHHATRAPATI SAMBHAJINAGAR",
+        "state": "Maharashtra",
+        "district_class": "maharashtra_district",
+        "matched_osm_key": "way/1068993941",
+        "matched_osm_name": "Khandala",
+        "matched_osm_class": "bus_station",
+        "latitude": 17.2364102,
+        "longitude": 73.2691932,
+        "confidence": "verified",
+        "status": "success",
+        "entries": {
+          "status": "success",
+          "latitude": 17.2364102,
+          "longitude": 73.2691932,
+          "confidence": "verified",
+          "coordinate_source": "SRC_OSM_OSM_PBF_LOCAL",
+          "coordinate_accuracy": "bus_station",
+          "coordinate_verification_status": "verified",
+          "osm_id": "way/1068993941",
+          "provider": "osm_pbf_local",
+          "provider_ids": {
+            "way/1068993941": 1068993941
+          },
+          "attempts": 0,
+          "last_attempt": "2026-12-02T12:29:16.390761+00:00",
+          "next_retry_at": null,
+          "evidence": {
+            "osm_class": "bus_station",
+            "name_overlap": 1.0,
+            "osm_name": "Khandala",
+            "operator": null,
+            "exact_name": true,
+            "osm_distinctive": [
+              "KHANDALA"
+            ],
+            "stop_distinctive": [
+              "KHANDALA"
+            ]
+          },
+          "notes": null
+        },
+        "pre_correction": {
+          "confidence": "unresolved",
+          "status": "no_match",
+          "matched_osm_key": null,
+          "latitude": null,
+          "longitude": null
+        }
+      },
+      "geographic_inconsistency": {
+        "evidence": "coordinate_inconsistent_with_target_district",
+        "hq_plausibility": {
+          "own_hq": [
+            19.8762,
+            75.3433
+          ],
+          "own_hq_km": 366.0,
+          "nearest_other_hq_district": "Ratnagiri",
+          "nearest_other_hq_km": 27.1,
+          "implausible": true
+        },
+        "matched_object_nearest_hq": {
+          "district": "Ratnagiri",
+          "km": 27.1
+        },
+        "matched_locality": "Khandala",
+        "nearby_named_features": [
+          {
+            "name": "Khandala",
+            "distance_km": 0.01,
+            "class": "platform",
+            "osm_key": "node/9774529929"
+          },
+          {
+            "name": "Sutarwadi",
+            "distance_km": 1.79,
+            "class": "",
+            "osm_key": "node/9789443423"
+          },
+          {
+            "name": "Jaivinayak Mandir",
+            "distance_km": 3.8,
+            "class": "platform",
+            "osm_key": "way/1068989325"
+          }
+        ]
+      },
+      "investigation": {
+        "source_district_for_stop": "Chhatrapati Sambhajinagar",
+        "same_name_candidates_in_target_district": [],
+        "nearby_bus_facilities_at_matched_coord": [
+          {
+            "osm_key": "node/9774529929",
+            "name": "Khandala",
+            "distance_km": 0.01,
+            "class": "platform"
+          },
+          {
+            "osm_key": "node/9789443423",
+            "name": "Sutarwadi",
+            "distance_km": 1.79,
+            "class": ""
+          },
+          {
+            "osm_key": "way/1068989325",
+            "name": "Jaivinayak Mandir",
+            "distance_km": 3.8,
+            "class": "platform"
+          }
+        ],
+        "genuine_in_district_bus_candidates": [],
+        "candidate_strength": "none",
+        "intended_location_found_in_local_extract": false
+      },
+      "reclassification": {
+        "status": "no_match",
+        "confidence": "unresolved",
+        "reason": "wrong-district object quarantined; no same-named bus facility found inside the target district in the local extract -> intended location not established offline"
+      }
+    },
+    {
+      "stop_id": "STOP_NP_42504_NATEPUTE",
+      "preserved": {
+        "original_name_en": "NATEPUTE",
+        "original_name_mr": "नातेपुते",
+        "stop_type": "bus_stand",
+        "target_district": "Solapur",
+        "raw_district_name": "SOLAPUR",
+        "state": "Maharashtra",
+        "district_class": "maharashtra_district",
+        "matched_osm_key": "way/823760104",
+        "matched_osm_name": "Natepute ST Stand",
+        "matched_osm_class": "bus_station",
+        "latitude": 17.9021326,
+        "longitude": 74.7522451,
+        "confidence": "verified",
+        "status": "success",
+        "entries": {
+          "status": "success",
+          "latitude": 17.9021326,
+          "longitude": 74.7522451,
+          "confidence": "verified",
+          "coordinate_source": "SRC_OSM_OSM_PBF_LOCAL",
+          "coordinate_accuracy": "bus_station",
+          "coordinate_verification_status": "verified",
+          "osm_id": "way/823760104",
+          "provider": "osm_pbf_local",
+          "provider_ids": {
+            "way/823760104": 823760104
+          },
+          "attempts": 0,
+          "last_attempt": "2026-12-02T12:29:16.486363+00:00",
+          "next_retry_at": null,
+          "evidence": {
+            "osm_class": "bus_station",
+            "name_overlap": 1.0,
+            "osm_name": "Natepute ST Stand",
+            "operator": "MSRTC",
+            "exact_name": true,
+            "osm_distinctive": [
+              "NATEPUTE"
+            ],
+            "stop_distinctive": [
+              "NATEPUTE"
+            ]
+          },
+          "notes": null
+        },
+        "pre_correction": {
+          "confidence": "unresolved",
+          "status": "no_match",
+          "matched_osm_key": null,
+          "latitude": null,
+          "longitude": null
+        }
+      },
+      "geographic_inconsistency": {
+        "evidence": "coordinate_inconsistent_with_target_district",
+        "hq_plausibility": {
+          "own_hq": [
+            17.6599,
+            75.9064
+          ],
+          "own_hq_km": 125.1,
+          "nearest_other_hq_district": "Satara",
+          "nearest_other_hq_km": 81.5,
+          "implausible": true
+        },
+        "matched_object_nearest_hq": {
+          "district": "Satara",
+          "km": 81.5
+        },
+        "matched_locality": null,
+        "nearby_named_features": []
+      },
+      "investigation": {
+        "source_district_for_stop": "Solapur",
+        "same_name_candidates_in_target_district": [],
+        "nearby_bus_facilities_at_matched_coord": [],
+        "genuine_in_district_bus_candidates": [],
+        "candidate_strength": "none",
+        "intended_location_found_in_local_extract": false
+      },
+      "reclassification": {
+        "status": "no_match",
+        "confidence": "unresolved",
+        "reason": "wrong-district object quarantined; no same-named bus facility found inside the target district in the local extract -> intended location not established offline"
+      }
+    },
+    {
+      "stop_id": "STOP_NP_43806_KHARDI",
+      "preserved": {
+        "original_name_en": "KHARDI",
+        "original_name_mr": "खर्डी",
+        "stop_type": "bus_stand",
+        "target_district": "Solapur",
+        "raw_district_name": "SOLAPUR",
+        "state": "Maharashtra",
+        "district_class": "maharashtra_district",
+        "matched_osm_key": "way/388843845",
+        "matched_osm_name": "Khardi Bus Stop",
+        "matched_osm_class": "bus_station",
+        "latitude": 19.5857554,
+        "longitude": 73.3882873,
+        "confidence": "verified",
+        "status": "success",
+        "entries": {
+          "status": "success",
+          "latitude": 19.5857554,
+          "longitude": 73.3882873,
+          "confidence": "verified",
+          "coordinate_source": "SRC_OSM_OSM_PBF_LOCAL",
+          "coordinate_accuracy": "bus_station",
+          "coordinate_verification_status": "verified",
+          "osm_id": "way/388843845",
+          "provider": "osm_pbf_local",
+          "provider_ids": {
+            "way/388843845": 388843845
+          },
+          "attempts": 0,
+          "last_attempt": "2026-12-02T12:29:16.519216+00:00",
+          "next_retry_at": null,
+          "evidence": {
+            "osm_class": "bus_station",
+            "name_overlap": 1.0,
+            "osm_name": "Khardi Bus Stop",
+            "operator": null,
+            "exact_name": true,
+            "osm_distinctive": [
+              "KHARDI"
+            ],
+            "stop_distinctive": [
+              "KHARDI"
+            ]
+          },
+          "notes": null
+        },
+        "pre_correction": {
+          "confidence": "unresolved",
+          "status": "no_match",
+          "matched_osm_key": null,
+          "latitude": null,
+          "longitude": null
+        }
+      },
+      "geographic_inconsistency": {
+        "evidence": "nearby_names_other_district/coordinate_inconsistent_with_target_district",
+        "hq_plausibility": {
+          "own_hq": [
+            17.6599,
+            75.9064
+          ],
+          "own_hq_km": 341.0,
+          "nearest_other_hq_district": "Thane",
+          "nearest_other_hq_km": 59.3,
+          "implausible": true
+        },
+        "matched_object_nearest_hq": {
+          "district": "Thane",
+          "km": 59.3
+        },
+        "matched_locality": "Mumbai-Agra Road",
+        "nearby_named_features": [
+          {
+            "name": "Mumbai-Agra Road",
+            "distance_km": 0.02,
+            "class": "platform",
+            "osm_key": "way/309809014"
+          },
+          {
+            "name": "Bas Stop",
+            "distance_km": 0.08,
+            "class": "bus_station",
+            "osm_key": "way/388843846"
+          },
+          {
+            "name": "Khardi to Vaitarna Dam Stand",
+            "distance_km": 0.44,
+            "class": "",
+            "osm_key": "node/3965350038"
+          }
+        ]
+      },
+      "investigation": {
+        "source_district_for_stop": "Solapur",
+        "same_name_candidates_in_target_district": [],
+        "nearby_bus_facilities_at_matched_coord": [
+          {
+            "osm_key": "way/309809014",
+            "name": "Mumbai-Agra Road",
+            "distance_km": 0.02,
+            "class": "platform"
+          },
+          {
+            "osm_key": "way/388843846",
+            "name": "Bas Stop",
+            "distance_km": 0.08,
+            "class": "bus_station"
+          },
+          {
+            "osm_key": "node/3965350038",
+            "name": "Khardi to Vaitarna Dam Stand",
+            "distance_km": 0.44,
+            "class": ""
+          }
+        ],
+        "genuine_in_district_bus_candidates": [],
+        "candidate_strength": "none",
+        "intended_location_found_in_local_extract": false
+      },
+      "reclassification": {
+        "status": "no_match",
+        "confidence": "unresolved",
+        "reason": "wrong-district object quarantined; no same-named bus facility found inside the target district in the local extract -> intended location not established offline"
+      }
+    },
+    {
+      "stop_id": "STOP_NP_45725_SELU",
+      "preserved": {
+        "original_name_en": "SELU",
+        "original_name_mr": "सेलु",
+        "stop_type": "bus_stand",
+        "target_district": "Wardha",
+        "raw_district_name": "WARDHA",
+        "state": "Maharashtra",
+        "district_class": "maharashtra_district",
+        "matched_osm_key": "way/1162006902",
+        "matched_osm_name": "Selu Bus Stand",
+        "matched_osm_class": "bus_station",
+        "latitude": 19.4514852,
+        "longitude": 76.4325887,
+        "confidence": "verified",
+        "status": "success",
+        "entries": {
+          "status": "success",
+          "latitude": 19.4514852,
+          "longitude": 76.4325887,
+          "confidence": "verified",
+          "coordinate_source": "SRC_OSM_OSM_PBF_LOCAL",
+          "coordinate_accuracy": "bus_station",
+          "coordinate_verification_status": "verified",
+          "osm_id": "way/1162006902",
+          "provider": "osm_pbf_local",
+          "provider_ids": {
+            "way/1162006902": 1162006902
+          },
+          "attempts": 0,
+          "last_attempt": "2026-12-02T12:29:16.596177+00:00",
+          "next_retry_at": null,
+          "evidence": {
+            "osm_class": "bus_station",
+            "name_overlap": 1.0,
+            "osm_name": "Selu Bus Stand",
+            "operator": "MSRTC",
+            "exact_name": true,
+            "osm_distinctive": [
+              "SELU"
+            ],
+            "stop_distinctive": [
+              "SELU"
+            ]
+          },
+          "notes": null
+        },
+        "pre_correction": {
+          "confidence": "verified",
+          "status": "success",
+          "matched_osm_key": "way/1162006902",
+          "latitude": 19.4514852,
+          "longitude": 76.4325887
+        }
+      },
+      "geographic_inconsistency": {
+        "evidence": "coordinate_inconsistent_with_target_district",
+        "hq_plausibility": {
+          "own_hq": [
+            20.7453,
+            78.6022
+          ],
+          "own_hq_km": 268.4,
+          "nearest_other_hq_district": "Parbhani",
+          "nearest_other_hq_km": 41.2,
+          "implausible": true
+        },
+        "matched_object_nearest_hq": {
+          "district": "Parbhani",
+          "km": 41.2
+        },
+        "matched_locality": null,
+        "nearby_named_features": []
+      },
+      "investigation": {
+        "source_district_for_stop": "Wardha",
+        "same_name_candidates_in_target_district": [],
+        "nearby_bus_facilities_at_matched_coord": [],
+        "genuine_in_district_bus_candidates": [],
+        "candidate_strength": "none",
+        "intended_location_found_in_local_extract": false
+      },
+      "reclassification": {
+        "status": "no_match",
+        "confidence": "unresolved",
+        "reason": "wrong-district object quarantined; no same-named bus facility found inside the target district in the local extract -> intended location not established offline"
+      }
+    },
+    {
+      "stop_id": "STOP_NP_47565_KHARDI",
+      "preserved": {
+        "original_name_en": "KHARDI",
+        "original_name_mr": "खर्डी",
+        "stop_type": "bus_stand",
+        "target_district": "Solapur",
+        "raw_district_name": "SOLAPUR",
+        "state": "Maharashtra",
+        "district_class": "maharashtra_district",
+        "matched_osm_key": "way/388843845",
+        "matched_osm_name": "Khardi Bus Stop",
+        "matched_osm_class": "bus_station",
+        "latitude": 19.5857554,
+        "longitude": 73.3882873,
+        "confidence": "verified",
+        "status": "success",
+        "entries": {
+          "status": "success",
+          "latitude": 19.5857554,
+          "longitude": 73.3882873,
+          "confidence": "verified",
+          "coordinate_source": "SRC_OSM_OSM_PBF_LOCAL",
+          "coordinate_accuracy": "bus_station",
+          "coordinate_verification_status": "verified",
+          "osm_id": "way/388843845",
+          "provider": "osm_pbf_local",
+          "provider_ids": {
+            "way/388843845": 388843845
+          },
+          "attempts": 0,
+          "last_attempt": "2026-12-02T12:29:16.630244+00:00",
+          "next_retry_at": null,
+          "evidence": {
+            "osm_class": "bus_station",
+            "name_overlap": 1.0,
+            "osm_name": "Khardi Bus Stop",
+            "operator": null,
+            "exact_name": true,
+            "osm_distinctive": [
+              "KHARDI"
+            ],
+            "stop_distinctive": [
+              "KHARDI"
+            ]
+          },
+          "notes": null
+        },
+        "pre_correction": {
+          "confidence": "unresolved",
+          "status": "no_match",
+          "matched_osm_key": null,
+          "latitude": null,
+          "longitude": null
+        }
+      },
+      "geographic_inconsistency": {
+        "evidence": "nearby_names_other_district/coordinate_inconsistent_with_target_district",
+        "hq_plausibility": {
+          "own_hq": [
+            17.6599,
+            75.9064
+          ],
+          "own_hq_km": 341.0,
+          "nearest_other_hq_district": "Thane",
+          "nearest_other_hq_km": 59.3,
+          "implausible": true
+        },
+        "matched_object_nearest_hq": {
+          "district": "Thane",
+          "km": 59.3
+        },
+        "matched_locality": "Mumbai-Agra Road",
+        "nearby_named_features": [
+          {
+            "name": "Mumbai-Agra Road",
+            "distance_km": 0.02,
+            "class": "platform",
+            "osm_key": "way/309809014"
+          },
+          {
+            "name": "Bas Stop",
+            "distance_km": 0.08,
+            "class": "bus_station",
+            "osm_key": "way/388843846"
+          },
+          {
+            "name": "Khardi to Vaitarna Dam Stand",
+            "distance_km": 0.44,
+            "class": "",
+            "osm_key": "node/3965350038"
+          }
+        ]
+      },
+      "investigation": {
+        "source_district_for_stop": "Solapur",
+        "same_name_candidates_in_target_district": [],
+        "nearby_bus_facilities_at_matched_coord": [
+          {
+            "osm_key": "way/309809014",
+            "name": "Mumbai-Agra Road",
+            "distance_km": 0.02,
+            "class": "platform"
+          },
+          {
+            "osm_key": "way/388843846",
+            "name": "Bas Stop",
+            "distance_km": 0.08,
+            "class": "bus_station"
+          },
+          {
+            "osm_key": "node/3965350038",
+            "name": "Khardi to Vaitarna Dam Stand",
+            "distance_km": 0.44,
+            "class": ""
+          }
+        ],
+        "genuine_in_district_bus_candidates": [],
+        "candidate_strength": "none",
+        "intended_location_found_in_local_extract": false
+      },
+      "reclassification": {
+        "status": "no_match",
+        "confidence": "unresolved",
+        "reason": "wrong-district object quarantined; no same-named bus facility found inside the target district in the local extract -> intended location not established offline"
+      }
+    },
+    {
+      "stop_id": "STOP_NP_55016_JAMB",
+      "preserved": {
+        "original_name_en": "JAMB.",
+        "original_name_mr": "जाम",
+        "stop_type": "bus_stand",
+        "target_district": "Buldhana",
+        "raw_district_name": "BULDHANA",
+        "state": "Maharashtra",
+        "district_class": "maharashtra_district",
+        "matched_osm_key": "node/2070578569",
+        "matched_osm_name": "Jamb",
+        "matched_osm_class": "bus_station",
+        "latitude": 20.6173696,
+        "longitude": 78.9314362,
+        "confidence": "verified",
+        "status": "success",
+        "entries": {
+          "status": "success",
+          "latitude": 20.6173696,
+          "longitude": 78.9314362,
+          "confidence": "verified",
+          "coordinate_source": "SRC_OSM_OSM_PBF_LOCAL",
+          "coordinate_accuracy": "bus_station",
+          "coordinate_verification_status": "verified",
+          "osm_id": "node/2070578569",
+          "provider": "osm_pbf_local",
+          "provider_ids": {
+            "node/2070578569": 2070578569
+          },
+          "attempts": 0,
+          "last_attempt": "2026-12-02T12:29:16.756530+00:00",
+          "next_retry_at": null,
+          "evidence": {
+            "osm_class": "bus_station",
+            "name_overlap": 1.0,
+            "osm_name": "Jamb",
+            "operator": null,
+            "exact_name": true,
+            "osm_distinctive": [
+              "JAMB"
+            ],
+            "stop_distinctive": [
+              "JAMB"
+            ]
+          },
+          "notes": null
+        },
+        "pre_correction": {
+          "confidence": "unresolved",
+          "status": "no_match",
+          "matched_osm_key": null,
+          "latitude": null,
+          "longitude": null
+        }
+      },
+      "geographic_inconsistency": {
+        "evidence": "coordinate_inconsistent_with_target_district",
+        "hq_plausibility": {
+          "own_hq": [
+            20.5292,
+            76.1846
+          ],
+          "own_hq_km": 286.1,
+          "nearest_other_hq_district": "Wardha",
+          "nearest_other_hq_km": 37.1,
+          "implausible": true
+        },
+        "matched_object_nearest_hq": {
+          "district": "Wardha",
+          "km": 37.1
+        },
+        "matched_locality": null,
+        "nearby_named_features": []
+      },
+      "investigation": {
+        "source_district_for_stop": "Buldhana",
+        "same_name_candidates_in_target_district": [],
+        "nearby_bus_facilities_at_matched_coord": [],
+        "genuine_in_district_bus_candidates": [],
+        "candidate_strength": "none",
+        "intended_location_found_in_local_extract": false
+      },
+      "reclassification": {
+        "status": "no_match",
+        "confidence": "unresolved",
+        "reason": "wrong-district object quarantined; no same-named bus facility found inside the target district in the local extract -> intended location not established offline"
+      }
+    },
+    {
+      "stop_id": "STOP_NP_8470_AMBOLI",
+      "preserved": {
+        "original_name_en": "AMBOLI",
+        "original_name_mr": "आंबोली",
+        "stop_type": "bus_stand",
+        "target_district": "Sindhudurg",
+        "raw_district_name": "SINDHUDURG",
+        "state": "Maharashtra",
+        "district_class": "maharashtra_district",
+        "matched_osm_key": "node/3026704800",
+        "matched_osm_name": "amboli",
+        "matched_osm_class": "bus_station",
+        "latitude": 20.0474781,
+        "longitude": 72.918705,
+        "confidence": "verified",
+        "status": "success",
+        "entries": {
+          "status": "success",
+          "latitude": 20.0474781,
+          "longitude": 72.918705,
+          "confidence": "verified",
+          "coordinate_source": "SRC_OSM_OSM_PBF_LOCAL",
+          "coordinate_accuracy": "bus_station",
+          "coordinate_verification_status": "verified",
+          "osm_id": "node/3026704800",
+          "provider": "osm_pbf_local",
+          "provider_ids": {
+            "node/3026704800": 3026704800
+          },
+          "attempts": 0,
+          "last_attempt": "2026-12-02T12:29:14.435318+00:00",
+          "next_retry_at": null,
+          "evidence": {
+            "osm_class": "bus_station",
+            "name_overlap": 1.0,
+            "osm_name": "amboli",
+            "operator": null,
+            "exact_name": true,
+            "osm_distinctive": [
+              "AMBOLI"
+            ],
+            "stop_distinctive": [
+              "AMBOLI"
+            ]
+          },
+          "notes": null
+        },
+        "pre_correction": {
+          "confidence": "unresolved",
+          "status": "no_match",
+          "matched_osm_key": null,
+          "latitude": null,
+          "longitude": null
+        }
+      },
+      "geographic_inconsistency": {
+        "evidence": "coordinate_inconsistent_with_target_district",
+        "hq_plausibility": {
+          "own_hq": [
+            16.1167,
+            73.65
+          ],
+          "own_hq_km": 443.9,
+          "nearest_other_hq_district": "Palghar",
+          "nearest_other_hq_km": 42.2,
+          "implausible": true
+        },
+        "matched_object_nearest_hq": {
+          "district": "Palghar",
+          "km": 42.2
+        },
+        "matched_locality": null,
+        "nearby_named_features": []
+      },
+      "investigation": {
+        "source_district_for_stop": "Sindhudurg",
+        "same_name_candidates_in_target_district": [],
+        "nearby_bus_facilities_at_matched_coord": [],
+        "genuine_in_district_bus_candidates": [],
+        "candidate_strength": "none",
+        "intended_location_found_in_local_extract": false
+      },
+      "reclassification": {
+        "status": "no_match",
+        "confidence": "unresolved",
+        "reason": "wrong-district object quarantined; no same-named bus facility found inside the target district in the local extract -> intended location not established offline"
+      }
+    },
+    {
+      "stop_id": "STOP_NP_87890_LONI",
+      "preserved": {
+        "original_name_en": "LONI",
+        "original_name_mr": "लोणी",
+        "stop_type": "bus_stand",
+        "target_district": "Yavatmal",
+        "raw_district_name": "YAVATMAL",
+        "state": "Maharashtra",
+        "district_class": "maharashtra_district",
+        "matched_osm_key": "node/3679865419",
+        "matched_osm_name": "Loni Bus Stand",
+        "matched_osm_class": "bus_station",
+        "latitude": 19.5777001,
+        "longitude": 74.4683028,
+        "confidence": "verified",
+        "status": "success",
+        "entries": {
+          "status": "success",
+          "latitude": 19.5777001,
+          "longitude": 74.4683028,
+          "confidence": "verified",
+          "coordinate_source": "SRC_OSM_OSM_PBF_LOCAL",
+          "coordinate_accuracy": "bus_station",
+          "coordinate_verification_status": "verified",
+          "osm_id": "node/3679865419",
+          "provider": "osm_pbf_local",
+          "provider_ids": {
+            "node/3679865419": 3679865419
+          },
+          "attempts": 0,
+          "last_attempt": "2026-12-02T12:29:17.900000+00:00",
+          "next_retry_at": null,
+          "evidence": {
+            "osm_class": "bus_station",
+            "name_overlap": 1.0,
+            "osm_name": "Loni Bus Stand",
+            "operator": null,
+            "exact_name": true,
+            "osm_distinctive": [
+              "LONI"
+            ],
+            "stop_distinctive": [
+              "LONI"
+            ]
+          },
+          "notes": null
+        },
+        "pre_correction": {
+          "confidence": "unresolved",
+          "status": "no_match",
+          "matched_osm_key": null,
+          "latitude": null,
+          "longitude": null
+        }
+      },
+      "geographic_inconsistency": {
+        "evidence": "coordinate_inconsistent_with_target_district",
+        "hq_plausibility": {
+          "own_hq": [
+            20.388,
+            78.1204
+          ],
+          "own_hq_km": 392.1,
+          "nearest_other_hq_district": "Ahilyanagar",
+          "nearest_other_hq_km": 61.2,
+          "implausible": true
+        },
+        "matched_object_nearest_hq": {
+          "district": "Ahilyanagar",
+          "km": 61.2
+        },
+        "matched_locality": "ITI Bus Stop",
+        "nearby_named_features": [
+          {
+            "name": "ITI Bus Stop",
+            "distance_km": 3.2,
+            "class": "",
+            "osm_key": "node/3680320386"
+          }
+        ]
+      },
+      "investigation": {
+        "source_district_for_stop": "Yavatmal",
+        "same_name_candidates_in_target_district": [],
+        "nearby_bus_facilities_at_matched_coord": [
+          {
+            "osm_key": "node/3680320386",
+            "name": "ITI Bus Stop",
+            "distance_km": 3.2,
+            "class": ""
+          }
+        ],
+        "genuine_in_district_bus_candidates": [],
+        "candidate_strength": "none",
+        "intended_location_found_in_local_extract": false
+      },
+      "reclassification": {
+        "status": "no_match",
+        "confidence": "unresolved",
+        "reason": "wrong-district object quarantined; no same-named bus facility found inside the target district in the local extract -> intended location not established offline"
+      }
+    },
+    {
+      "stop_id": "STOP_TALEGAON_BS",
+      "preserved": {
+        "original_name_en": "Talegaon",
+        "original_name_mr": "तळेगाव",
+        "stop_type": "bus_station",
+        "target_district": "Pune",
+        "raw_district_name": "Pune",
+        "state": "Maharashtra",
+        "district_class": "maharashtra_district",
+        "matched_osm_key": "node/1632586987",
+        "matched_osm_name": "Talegaon",
+        "matched_osm_class": "bus_station",
+        "latitude": 21.1057318,
+        "longitude": 78.2027981,
+        "confidence": "verified",
+        "status": "success",
+        "entries": {
+          "status": "success",
+          "latitude": 21.1057318,
+          "longitude": 78.2027981,
+          "confidence": "verified",
+          "coordinate_source": "SRC_OSM_OSM_PBF_LOCAL",
+          "coordinate_accuracy": "bus_station",
+          "coordinate_verification_status": "verified",
+          "osm_id": "node/1632586987",
+          "provider": "osm_pbf_local",
+          "provider_ids": {
+            "node/1632586987": 1632586987
+          },
+          "attempts": 0,
+          "last_attempt": "2026-12-02T12:29:12.968702+00:00",
+          "next_retry_at": null,
+          "evidence": {
+            "osm_class": "bus_station",
+            "name_overlap": 1.0,
+            "osm_name": "Talegaon",
+            "operator": null,
+            "exact_name": true,
+            "osm_distinctive": [
+              "TALEGAON"
+            ],
+            "stop_distinctive": [
+              "TALEGAON"
+            ]
+          },
+          "notes": null
+        },
+        "pre_correction": {
+          "confidence": "ambiguous",
+          "status": "manual_review",
+          "matched_osm_key": null,
+          "latitude": null,
+          "longitude": null
+        }
+      },
+      "geographic_inconsistency": {
+        "evidence": "coordinate_inconsistent_with_target_district",
+        "hq_plausibility": {
+          "own_hq": [
+            18.5204,
+            73.8567
+          ],
+          "own_hq_km": 537.9,
+          "nearest_other_hq_district": "Amravati",
+          "nearest_other_hq_km": 50.6,
+          "implausible": true
+        },
+        "matched_object_nearest_hq": {
+          "district": "Amravati",
+          "km": 50.6
+        },
+        "matched_locality": null,
+        "nearby_named_features": []
+      },
+      "investigation": {
+        "source_district_for_stop": "Pune",
+        "same_name_candidates_in_target_district": [
+          {
+            "osm_key": "node/5149282123",
+            "name": "Talegaon Phata S.T. Stand",
+            "dist_to_target_hq_km": 26.2,
+            "nearest_hq": "Pune",
+            "nearest_hq_km": 26.2,
+            "class": "bus_stop",
+            "is_bus": true,
+            "in_target_district": true
+          },
+          {
+            "osm_key": "node/5149351036",
+            "name": "Talegaon Phata S.T. Stand",
+            "dist_to_target_hq_km": 26.2,
+            "nearest_hq": "Pune",
+            "nearest_hq_km": 26.2,
+            "class": "bus_station",
+            "is_bus": true,
+            "in_target_district": true
+          },
+          {
+            "osm_key": "way/815070255",
+            "name": "Talegaon Dabhade ST Stand",
+            "dist_to_target_hq_km": 30.8,
+            "nearest_hq": "Pune",
+            "nearest_hq_km": 30.8,
+            "class": "bus_station",
+            "is_bus": true,
+            "in_target_district": true
+          }
+        ],
+        "nearby_bus_facilities_at_matched_coord": [],
+        "genuine_in_district_bus_candidates": [
+          {
+            "osm_key": "node/5149282123",
+            "name": "Talegaon Phata S.T. Stand",
+            "dist_to_target_hq_km": 26.2,
+            "nearest_hq": "Pune",
+            "nearest_hq_km": 26.2,
+            "class": "bus_stop",
+            "is_bus": true,
+            "in_target_district": true
+          },
+          {
+            "osm_key": "node/5149351036",
+            "name": "Talegaon Phata S.T. Stand",
+            "dist_to_target_hq_km": 26.2,
+            "nearest_hq": "Pune",
+            "nearest_hq_km": 26.2,
+            "class": "bus_station",
+            "is_bus": true,
+            "in_target_district": true
+          },
+          {
+            "osm_key": "way/815070255",
+            "name": "Talegaon Dabhade ST Stand",
+            "dist_to_target_hq_km": 30.8,
+            "nearest_hq": "Pune",
+            "nearest_hq_km": 30.8,
+            "class": "bus_station",
+            "is_bus": true,
+            "in_target_district": true
+          }
+        ],
+        "candidate_strength": "strong",
+        "intended_location_found_in_local_extract": true
+      },
+      "reclassification": {
+        "status": "manual_review",
+        "confidence": "ambiguous",
+        "reason": "wrong-district object quarantined; a same-named BUS facility exists inside the target district -> human must confirm the intended physical location before any re-verify"
+      }
+    }
+  ]
+}

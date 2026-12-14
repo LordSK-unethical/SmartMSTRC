@@ -1,0 +1,14 @@
+{
+  "from_id": "40264",
+  "to_id": "86352",
+  "from_key": "LATUR",
+  "to_key": "DHARASHIV",
+  "from_label": "लातूर LTR-LATUR-LATUR-LATUR",
+  "to_label": "धाराशिव DRSHV-DHARASHIV-DHARASHIV-DHARASHIV",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 0,
+  "services": [],
+  "route_details": {},
+  "no_services_message": true
+}

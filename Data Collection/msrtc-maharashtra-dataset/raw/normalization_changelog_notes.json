@@ -1,0 +1,18 @@
+[
+  "Enriched seed stop `STOP_GHODEGAON_BS` with official portal_stop_id `3747` (`घोडेगाव GDGN-GHODEGAON-AMBEGAON-PUNE`)",
+  "Enriched seed stop `STOP_DADAR_EAST_PORTAL_5335_BS` with official portal_stop_id `5335` (`दादर पूर्व DDRE-DADAR EAST-MUMBAI-MUMBAI`)",
+  "Enriched seed stop `STOP_KURLA_NEHRU_NAGAR_PORTAL_5427_BS` with official portal_stop_id `5427` (`कुर्ला नेहरु नगर KNN-KURLA NEHRU NAGAR-MUMBAI-MUMBAI`)",
+  "Enriched seed stop `STOP_PAREL_PORTAL_5528_BS` with official portal_stop_id `5488` (`परळ PRL-PAREL-MUMBAI-MUMBAI`)",
+  "Enriched seed stop `STOP_BHOR_BS` with official portal_stop_id `6513` (`भोर BHR-BHOR-BHOR-PUNE`)",
+  "Enriched seed stop `STOP_DAUND_BS` with official portal_stop_id `7318` (`दौंड DND-DAUND-DAUND-PUNE`)",
+  "Enriched seed stop `STOP_CHINCHWAD_HAVELI_BS` with official portal_stop_id `8761` (`चिंचवड CNWD-CHINCHWAD-HAVELI-PUNE`)",
+  "Enriched seed stop `STOP_WALCHANDNAGAR_BS` with official portal_stop_id `9575` (`वालचंदनगर WLCDNR-WALCHANDNAGAR-INDAPUR-PUNE`)",
+  "Enriched seed stop `STOP_OTUR_BS` with official portal_stop_id `10045` (`ओतुर OTR-OTUR-JUNNAR-PUNE`)",
+  "Enriched seed stop `STOP_TALEGAON_BS` with official portal_stop_id `30829` (`तळेगाव TGNPNE-TALEGAON-MAWAL-PUNE`)",
+  "Enriched seed stop `STOP_PAUD_BS` with official portal_stop_id `31571` (`पौड PAUD-PAUD-MULSHI-PUNE`)",
+  "Enriched seed stop `STOP_JEJURI_BS` with official portal_stop_id `31827` (`जेजुरी JJR-JEJURI-PURANDHAR-PUNE`)",
+  "Enriched seed stop `STOP_NIRA_BS` with official portal_stop_id `31927` (`निरा NIRA-NIRA-PURANDHAR-PUNE`)",
+  "Enriched seed stop `STOP_SASWAD_BS` with official portal_stop_id `32020` (`सासवड SSWD-SASWAD-PURANDHAR-PUNE`)",
+  "Enriched seed stop `STOP_BHIMASHANKAR_DARSHAN_PORTAL_93419_BS` with official portal_stop_id `93419` (`भिमाशंकर दर्शन BMSD-BHIMASHANKAR DARSHAN-AMBEGAON-PUNE`)",
+  "Upgraded seed route `RTE_DADAR_EAST_PUNE_RLY_STN` from partial (3 stops) to complete_verified (14 stops, 152.6 km) using official `npublic.msrtcors.com` routeDetail observation."
+]

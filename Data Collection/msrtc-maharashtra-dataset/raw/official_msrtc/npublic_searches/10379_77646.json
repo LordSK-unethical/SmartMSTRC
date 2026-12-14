@@ -1,0 +1,14 @@
+{
+  "from_id": "10379",
+  "to_id": "77646",
+  "from_key": "CHIPLUN",
+  "to_key": "KHED",
+  "from_label": "चिपळूण CPN-CHIPLUN-CHIPLUN-RATNAGIRI",
+  "to_label": "खेड KHD-KHED-KHED-RATNAGIRI",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 0,
+  "services": [],
+  "route_details": {},
+  "no_services_message": true
+}

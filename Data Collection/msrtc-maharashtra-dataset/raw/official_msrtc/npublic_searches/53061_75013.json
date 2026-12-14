@@ -1,0 +1,14 @@
+{
+  "from_id": "53061",
+  "to_id": "75013",
+  "from_key": "GONDIA",
+  "to_key": "RAIPUR",
+  "from_label": "गोंदीया GND-GONDIA-GONDIA-GONDIA",
+  "to_label": "रायपूर RPR-RAIPUR-CHATTISGARH-CHATTISGARH",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 0,
+  "services": [],
+  "route_details": {},
+  "no_services_message": true
+}

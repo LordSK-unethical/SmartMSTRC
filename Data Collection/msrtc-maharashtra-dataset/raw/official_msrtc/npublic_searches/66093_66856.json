@@ -1,0 +1,14 @@
+{
+  "from_id": "66093",
+  "to_id": "66856",
+  "from_key": "CHALISGAON",
+  "to_key": "JALGAON",
+  "from_label": "चाळीसगांव CHL-CHALISGAON-CHALISGAON-JALGAON",
+  "to_label": "जळगाव खान्देश JLG-JALGAON-JALGAON-JALGAON",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 0,
+  "services": [],
+  "route_details": {},
+  "no_services_message": true
+}

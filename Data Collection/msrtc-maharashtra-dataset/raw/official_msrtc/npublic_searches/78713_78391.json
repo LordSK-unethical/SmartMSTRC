@@ -1,0 +1,14 @@
+{
+  "from_id": "78713",
+  "to_id": "78391",
+  "from_key": "HINGOLI",
+  "to_key": "BASMAT",
+  "from_label": "हिंगोली HNGL-HINGOLI-HINGOLI-HINGOLI",
+  "to_label": "वसमत BSMT-BASMAT-BASMAT-HINGOLI",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 0,
+  "services": [],
+  "route_details": {},
+  "no_services_message": true
+}

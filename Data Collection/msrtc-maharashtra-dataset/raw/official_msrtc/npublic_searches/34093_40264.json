@@ -1,0 +1,181 @@
+{
+  "from_id": "34093",
+  "to_id": "40264",
+  "from_key": "SANGLI",
+  "to_key": "LATUR",
+  "from_label": "सांगली SGL-SANGLI-MIRAJ-SANGLI",
+  "to_label": "लातूर LTR-LATUR-LATUR-LATUR",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 10,
+  "services": [
+    {
+      "row_index": 0,
+      "btn_id": "datatable-avl-bus-services:0:j_idt210",
+      "service_no": "L6019/3 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_0_j_idt210\",{id:\"datatable-avl-bus-services:0:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 670.0,
+      "route_name": "SANGLI TO LATUR",
+      "starting_point": "SANGLI",
+      "ending_point": "LATUR",
+      "departure_time": "05:30",
+      "arrival_time": "13:30",
+      "duration_raw": "08:00"
+    },
+    {
+      "row_index": 1,
+      "btn_id": "datatable-avl-bus-services:1:j_idt210",
+      "service_no": "L5435/4 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_1_j_idt210\",{id:\"datatable-avl-bus-services:1:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 660.0,
+      "route_name": "KOLHAPUR TO NANDED VIA SOLAPUR",
+      "starting_point": "SANGLI",
+      "ending_point": "LATUR",
+      "departure_time": "06:32",
+      "arrival_time": "14:18",
+      "duration_raw": "07:45"
+    },
+    {
+      "row_index": 2,
+      "btn_id": "datatable-avl-bus-services:2:j_idt210",
+      "service_no": "L1008/3 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_2_j_idt210\",{id:\"datatable-avl-bus-services:2:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 660.0,
+      "route_name": "KOLHAPUR TO UDGIR VIA LATUR",
+      "starting_point": "SANGLI",
+      "ending_point": "LATUR",
+      "departure_time": "07:28",
+      "arrival_time": "14:56",
+      "duration_raw": "07:28"
+    },
+    {
+      "row_index": 3,
+      "btn_id": "datatable-avl-bus-services:3:j_idt210",
+      "service_no": "L1398/2 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_3_j_idt210\",{id:\"datatable-avl-bus-services:3:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 635.0,
+      "route_name": "KOLHAPUR TO NANDED",
+      "starting_point": "SANGLI",
+      "ending_point": "LATUR",
+      "departure_time": "08:10",
+      "arrival_time": "16:30",
+      "duration_raw": "08:20"
+    },
+    {
+      "row_index": 4,
+      "btn_id": "datatable-avl-bus-services:4:j_idt210",
+      "service_no": "L1081/2 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_4_j_idt210\",{id:\"datatable-avl-bus-services:4:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 660.0,
+      "route_name": "KOLHAPUR TO LATUR",
+      "starting_point": "SANGLI",
+      "ending_point": "LATUR",
+      "departure_time": "08:12",
+      "arrival_time": "15:45",
+      "duration_raw": "07:33"
+    },
+    {
+      "row_index": 5,
+      "btn_id": "datatable-avl-bus-services:5:j_idt210",
+      "service_no": "L6280/0 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_5_j_idt210\",{id:\"datatable-avl-bus-services:5:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 670.0,
+      "route_name": "SANGLI TO LATUR",
+      "starting_point": "SANGLI",
+      "ending_point": "LATUR",
+      "departure_time": "09:00",
+      "arrival_time": "16:29",
+      "duration_raw": "07:29"
+    },
+    {
+      "row_index": 6,
+      "btn_id": "datatable-avl-bus-services:6:j_idt210",
+      "service_no": "L1216/3 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_6_j_idt210\",{id:\"datatable-avl-bus-services:6:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 660.0,
+      "route_name": "KOLHAPUR TO NANDED VIA SOLAPUR",
+      "starting_point": "SANGLI",
+      "ending_point": "LATUR",
+      "departure_time": "20:00",
+      "arrival_time": "04:25",
+      "duration_raw": "08:25"
+    },
+    {
+      "row_index": 7,
+      "btn_id": "datatable-avl-bus-services:7:j_idt210",
+      "service_no": "L0944/0 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_7_j_idt210\",{id:\"datatable-avl-bus-services:7:j_idt210\"});});",
+      "bus_type": "SLEEPER SEATER ORDINARY",
+      "fare_inr": 890.0,
+      "route_name": "KOLHAPUR TO LATUR",
+      "starting_point": "SANGLI",
+      "ending_point": "LATUR",
+      "departure_time": "21:00",
+      "arrival_time": "04:45",
+      "duration_raw": "07:45"
+    },
+    {
+      "row_index": 8,
+      "btn_id": "datatable-avl-bus-services:8:j_idt210",
+      "service_no": "L1284/2 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_8_j_idt210\",{id:\"datatable-avl-bus-services:8:j_idt210\"});});",
+      "bus_type": "SLEEPER ORDINARY",
+      "fare_inr": 930.0,
+      "route_name": "KOLHAPUR TO NANDED",
+      "starting_point": "SANGLI",
+      "ending_point": "LATUR",
+      "departure_time": "21:40",
+      "arrival_time": "06:00",
+      "duration_raw": "08:20"
+    },
+    {
+      "row_index": 9,
+      "btn_id": "datatable-avl-bus-services:9:j_idt210",
+      "service_no": "L0942/2 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_9_j_idt210\",{id:\"datatable-avl-bus-services:9:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 660.0,
+      "route_name": "KOLHAPUR TO LATUR",
+      "starting_point": "SANGLI",
+      "ending_point": "LATUR",
+      "departure_time": "23:40",
+      "arrival_time": "07:15",
+      "duration_raw": "07:35"
+    }
+  ],
+  "route_details": {
+    "L6019/3 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_0_j_idt210\",{id:\"datatable-avl-bus-services:0:j_idt210\"});});": {
+      "route_name": "SANGLI TO LATUR",
+      "bus_type": "ORDINARY",
+      "starting_point": "SANGLI",
+      "ending_point": "LATUR",
+      "stops": []
+    },
+    "L5435/4 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_1_j_idt210\",{id:\"datatable-avl-bus-services:1:j_idt210\"});});": {
+      "route_name": "KOLHAPUR TO NANDED VIA SOLAPUR",
+      "bus_type": "ORDINARY",
+      "starting_point": "SANGLI",
+      "ending_point": "LATUR",
+      "stops": []
+    },
+    "L1008/3 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_2_j_idt210\",{id:\"datatable-avl-bus-services:2:j_idt210\"});});": {
+      "route_name": "KOLHAPUR TO UDGIR VIA LATUR",
+      "bus_type": "ORDINARY",
+      "starting_point": "SANGLI",
+      "ending_point": "LATUR",
+      "stops": []
+    },
+    "L1398/2 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_3_j_idt210\",{id:\"datatable-avl-bus-services:3:j_idt210\"});});": {
+      "route_name": "KOLHAPUR TO NANDED",
+      "bus_type": "ORDINARY",
+      "starting_point": "SANGLI",
+      "ending_point": "LATUR",
+      "stops": []
+    },
+    "L1081/2 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_4_j_idt210\",{id:\"datatable-avl-bus-services:4:j_idt210\"});});": {
+      "route_name": "KOLHAPUR TO LATUR",
+      "bus_type": "ORDINARY",
+      "starting_point": "SANGLI",
+      "ending_point": "LATUR",
+      "stops": []
+    }
+  },
+  "no_services_message": false
+}

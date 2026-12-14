@@ -1,0 +1,69 @@
+{
+  "from_id": "5443",
+  "to_id": "16599",
+  "from_key": "MUMBAI_CENTRAL",
+  "to_key": "RATNAGIRI",
+  "from_label": "मुंबई सेंट्रल MCT-MUMBAI CENTRAL-MUMBAI-MUMBAI",
+  "to_label": "रत्नागिरी RTN-RATNAGIRI-RATNAGIRI-RATNAGIRI",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 3,
+  "services": [
+    {
+      "row_index": 0,
+      "btn_id": "datatable-avl-bus-services:0:j_idt210",
+      "service_no": "L3377/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_0_j_idt210\",{id:\"datatable-avl-bus-services:0:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 705.0,
+      "route_name": "MUMBAI CENTRAL TO RATNAGIRI VIA KHED",
+      "starting_point": "MUMBAI CENTRAL",
+      "ending_point": "RATNAGIRI",
+      "departure_time": "04:30",
+      "arrival_time": "14:29",
+      "duration_raw": "09:59"
+    },
+    {
+      "row_index": 1,
+      "btn_id": "datatable-avl-bus-services:1:j_idt210",
+      "service_no": "L3258/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_1_j_idt210\",{id:\"datatable-avl-bus-services:1:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 690.0,
+      "route_name": "MUMBAI CENTRAL TO RATNAGIRI",
+      "starting_point": "MUMBAI CENTRAL",
+      "ending_point": "RATNAGIRI",
+      "departure_time": "07:30",
+      "arrival_time": "16:55",
+      "duration_raw": "09:25"
+    },
+    {
+      "row_index": 2,
+      "btn_id": "datatable-avl-bus-services:2:j_idt210",
+      "service_no": "L3262/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_2_j_idt210\",{id:\"datatable-avl-bus-services:2:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 690.0,
+      "route_name": "MUMBAI CENTRAL TO RATNAGIRI",
+      "starting_point": "MUMBAI CENTRAL",
+      "ending_point": "RATNAGIRI",
+      "departure_time": "21:45",
+      "arrival_time": "06:55",
+      "duration_raw": "09:10"
+    }
+  ],
+  "route_details": {
+    "L3377/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_0_j_idt210\",{id:\"datatable-avl-bus-services:0:j_idt210\"});});": {
+      "route_name": "MUMBAI CENTRAL TO RATNAGIRI VIA KHED",
+      "bus_type": "ORDINARY",
+      "starting_point": "MUMBAI CENTRAL",
+      "ending_point": "RATNAGIRI",
+      "stops": []
+    },
+    "L3258/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_1_j_idt210\",{id:\"datatable-avl-bus-services:1:j_idt210\"});});": {
+      "route_name": "MUMBAI CENTRAL TO RATNAGIRI",
+      "bus_type": "ORDINARY",
+      "starting_point": "MUMBAI CENTRAL",
+      "ending_point": "RATNAGIRI",
+      "stops": []
+    }
+  },
+  "no_services_message": false
+}

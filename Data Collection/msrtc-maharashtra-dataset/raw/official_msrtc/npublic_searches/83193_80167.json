@@ -1,0 +1,36 @@
+{
+  "from_id": "83193",
+  "to_id": "80167",
+  "from_key": "NANDED",
+  "to_key": "PARBHANI",
+  "from_label": "नांदेड NND-NANDED-NANDED-NANDED",
+  "to_label": "परभणी PBN-PARBHANI-PARBHANI-PARBHANI",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 1,
+  "services": [
+    {
+      "row_index": 0,
+      "btn_id": "datatable-avl-bus-services:0:j_idt210",
+      "service_no": "L136/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_0_j_idt210\",{id:\"datatable-avl-bus-services:0:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 170.0,
+      "route_name": "NIZAMABAD TO CHATRAPATI SAMBHAJI NAGAR",
+      "starting_point": "NANDED",
+      "ending_point": "PARBHANI",
+      "departure_time": "11:57",
+      "arrival_time": "14:03",
+      "duration_raw": "02:05"
+    }
+  ],
+  "route_details": {
+    "L136/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_0_j_idt210\",{id:\"datatable-avl-bus-services:0:j_idt210\"});});": {
+      "route_name": "NIZAMABAD TO CHATRAPATI SAMBHAJI NAGAR",
+      "bus_type": "ORDINARY",
+      "starting_point": "NANDED",
+      "ending_point": "PARBHANI",
+      "stops": []
+    }
+  },
+  "no_services_message": false
+}

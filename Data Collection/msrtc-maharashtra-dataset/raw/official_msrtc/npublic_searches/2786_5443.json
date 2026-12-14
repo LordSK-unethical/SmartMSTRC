@@ -1,0 +1,36 @@
+{
+  "from_id": "2786",
+  "to_id": "5443",
+  "from_key": "KANKAVALI",
+  "to_key": "MUMBAI_CENTRAL",
+  "from_label": "कणकवली KNK-KANKAVALI-KANKAVLI-SINDHUDURG",
+  "to_label": "मुंबई सेंट्रल MCT-MUMBAI CENTRAL-MUMBAI-MUMBAI",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 1,
+  "services": [
+    {
+      "row_index": 0,
+      "btn_id": "datatable-avl-bus-services:0:j_idt210",
+      "service_no": "L3437/3 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_0_j_idt210\",{id:\"datatable-avl-bus-services:0:j_idt210\"});});",
+      "bus_type": "SHIVSHAHI",
+      "fare_inr": 1175.0,
+      "route_name": "MALVAN TO MUMBAI CENTRAL",
+      "starting_point": "KANKAVALI",
+      "ending_point": "MUMBAI CENTRAL",
+      "departure_time": "09:15",
+      "arrival_time": "21:20",
+      "duration_raw": "12:05"
+    }
+  ],
+  "route_details": {
+    "L3437/3 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_0_j_idt210\",{id:\"datatable-avl-bus-services:0:j_idt210\"});});": {
+      "route_name": "MALVAN TO MUMBAI CENTRAL",
+      "bus_type": "SHIVSHAHI",
+      "starting_point": "KANKAVALI",
+      "ending_point": "MUMBAI CENTRAL",
+      "stops": []
+    }
+  },
+  "no_services_message": false
+}

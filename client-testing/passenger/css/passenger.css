@@ -1,0 +1,66 @@
+/* Smart MSRTC passenger client - page-specific tweaks on top of common.css. */
+
+.notice {
+  background: var(--primary-soft);
+  border: 1px solid #c4d3f7;
+  border-radius: var(--radius);
+  color: var(--primary-dark);
+  padding: 0.55rem 0.75rem;
+  font-size: 0.85rem;
+  margin-bottom: 1rem;
+}
+
+.app-footer {
+  padding: 1rem 0 2rem;
+}
+
+.settings {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.75rem 1rem;
+  font-size: 0.9rem;
+}
+
+.settings > summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.settings input {
+  max-width: 26rem;
+}
+
+/* Slightly warmer accent so the passenger client reads differently from the
+   operational conductor dashboard. */
+.app-header {
+  background: linear-gradient(90deg, #1f4fd8, #2f6bd8);
+}
+
+.leg-line {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.9rem;
+}
+
+.leg-line .dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--primary);
+  flex: 0 0 auto;
+}
+
+.leg-line .dash {
+  flex: 0 0 auto;
+  color: var(--muted);
+}
+
+.geometry-note {
+  font-size: 0.85rem;
+}
+
+.coord-status {
+  font-size: 0.78rem;
+}

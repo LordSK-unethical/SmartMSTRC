@@ -1,0 +1,14 @@
+{
+  "from_id": "8663",
+  "to_id": "5443",
+  "from_key": "SAWANTWADI",
+  "to_key": "MUMBAI_CENTRAL",
+  "from_label": "सावंतवाडी SWD-SAWANTWADI-SAWANTWADI-SINDHUDURG",
+  "to_label": "मुंबई सेंट्रल MCT-MUMBAI CENTRAL-MUMBAI-MUMBAI",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 0,
+  "services": [],
+  "route_details": {},
+  "no_services_message": true
+}

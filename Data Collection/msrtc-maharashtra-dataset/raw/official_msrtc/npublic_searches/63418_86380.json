@@ -1,0 +1,241 @@
+{
+  "from_id": "63418",
+  "to_id": "86380",
+  "from_key": "JALNA",
+  "to_key": "WASHIM",
+  "from_label": "जालना JLN-JALNA-JALNA-JALNA",
+  "to_label": "वाशिम WSM-WASHIM-WASHIM-WASHIM",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 13,
+  "services": [
+    {
+      "row_index": 0,
+      "btn_id": "datatable-avl-bus-services:0:j_idt210",
+      "service_no": "M10826/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_0_j_idt210\",{id:\"datatable-avl-bus-services:0:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 340.0,
+      "route_name": "CIDCO CHATRAPATI SAMBHAJI NAGAR TO WASHIM VIA LONAR",
+      "starting_point": "JALNA",
+      "ending_point": "WASHIM",
+      "departure_time": "05:55",
+      "arrival_time": "09:55",
+      "duration_raw": "04:00"
+    },
+    {
+      "row_index": 1,
+      "btn_id": "datatable-avl-bus-services:1:j_idt210",
+      "service_no": "L9240/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_1_j_idt210\",{id:\"datatable-avl-bus-services:1:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 350.0,
+      "route_name": "CIDCO CHATRAPATI SAMBHAJI NAGAR TO KARANJA VIA RISOD",
+      "starting_point": "JALNA",
+      "ending_point": "WASHIM",
+      "departure_time": "07:35",
+      "arrival_time": "12:10",
+      "duration_raw": "04:35"
+    },
+    {
+      "row_index": 2,
+      "btn_id": "datatable-avl-bus-services:2:j_idt210",
+      "service_no": "L4602/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_2_j_idt210\",{id:\"datatable-avl-bus-services:2:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 340.0,
+      "route_name": "CHATRAPATI SAMBHAJI NAGAR TO NAGPUR VIA YAVATMAL",
+      "starting_point": "JALNA",
+      "ending_point": "WASHIM",
+      "departure_time": "07:35",
+      "arrival_time": "12:10",
+      "duration_raw": "04:35"
+    },
+    {
+      "row_index": 3,
+      "btn_id": "datatable-avl-bus-services:3:j_idt210",
+      "service_no": "M10840/2 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_3_j_idt210\",{id:\"datatable-avl-bus-services:3:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 315.0,
+      "route_name": "CIDCO CHATRAPATI SAMBHAJI NAGAR TO WASHIM VIA NAVA",
+      "starting_point": "JALNA",
+      "ending_point": "WASHIM",
+      "departure_time": "08:46",
+      "arrival_time": "12:29",
+      "duration_raw": "03:43"
+    },
+    {
+      "row_index": 4,
+      "btn_id": "datatable-avl-bus-services:4:j_idt210",
+      "service_no": "L9290/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_4_j_idt210\",{id:\"datatable-avl-bus-services:4:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 305.0,
+      "route_name": "CIDCO CHATRAPATI SAMBHAJI NAGAR VIA NAVA TO KARANJA LAD",
+      "starting_point": "JALNA",
+      "ending_point": "WASHIM",
+      "departure_time": "10:20",
+      "arrival_time": "14:30",
+      "duration_raw": "04:10"
+    },
+    {
+      "row_index": 5,
+      "btn_id": "datatable-avl-bus-services:5:j_idt210",
+      "service_no": "L9326/2 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_5_j_idt210\",{id:\"datatable-avl-bus-services:5:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 315.0,
+      "route_name": "NASIK CBS TO WASHIM",
+      "starting_point": "JALNA",
+      "ending_point": "WASHIM",
+      "departure_time": "11:21",
+      "arrival_time": "15:30",
+      "duration_raw": "04:08"
+    },
+    {
+      "row_index": 6,
+      "btn_id": "datatable-avl-bus-services:6:j_idt210",
+      "service_no": "L9292/3 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_6_j_idt210\",{id:\"datatable-avl-bus-services:6:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 315.0,
+      "route_name": "NASIK CBS TO WASHIM",
+      "starting_point": "JALNA",
+      "ending_point": "WASHIM",
+      "departure_time": "12:00",
+      "arrival_time": "16:00",
+      "duration_raw": "04:00"
+    },
+    {
+      "row_index": 7,
+      "btn_id": "datatable-avl-bus-services:7:j_idt210",
+      "service_no": "L9222/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_7_j_idt210\",{id:\"datatable-avl-bus-services:7:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 350.0,
+      "route_name": "PIMPRI CHINCHWAD TO WASHIM",
+      "starting_point": "JALNA",
+      "ending_point": "WASHIM",
+      "departure_time": "12:25",
+      "arrival_time": "16:40",
+      "duration_raw": "04:14"
+    },
+    {
+      "row_index": 8,
+      "btn_id": "datatable-avl-bus-services:8:j_idt210",
+      "service_no": "L9246/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_8_j_idt210\",{id:\"datatable-avl-bus-services:8:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 350.0,
+      "route_name": "SHIRDI TO WASHIM",
+      "starting_point": "JALNA",
+      "ending_point": "WASHIM",
+      "departure_time": "13:30",
+      "arrival_time": "18:05",
+      "duration_raw": "04:35"
+    },
+    {
+      "row_index": 9,
+      "btn_id": "datatable-avl-bus-services:9:j_idt210",
+      "service_no": "M10836/2 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_9_j_idt210\",{id:\"datatable-avl-bus-services:9:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 315.0,
+      "route_name": "CIDCO CHATRAPATI SAMBHAJI NAGAR TO WASHIM VIA NAVA",
+      "starting_point": "JALNA",
+      "ending_point": "WASHIM",
+      "departure_time": "13:42",
+      "arrival_time": "17:30",
+      "duration_raw": "03:48"
+    },
+    {
+      "row_index": 10,
+      "btn_id": "datatable-avl-bus-services:10:j_idt210",
+      "service_no": "V034/3 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_10_j_idt210\",{id:\"datatable-avl-bus-services:10:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 340.0,
+      "route_name": "PIMPRI CHINCHWAD TO MANGRULPIR",
+      "starting_point": "JALNA",
+      "ending_point": "WASHIM",
+      "departure_time": "14:20",
+      "arrival_time": "18:48",
+      "duration_raw": "04:28"
+    },
+    {
+      "row_index": 11,
+      "btn_id": "datatable-avl-bus-services:11:j_idt210",
+      "service_no": "M10818/2 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_11_j_idt210\",{id:\"datatable-avl-bus-services:11:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 315.0,
+      "route_name": "CIDCO CHATRAPATI SAMBHAJI NAGAR TO WASHIM VIA NAVA",
+      "starting_point": "JALNA",
+      "ending_point": "WASHIM",
+      "departure_time": "18:20",
+      "arrival_time": "22:15",
+      "duration_raw": "03:54"
+    },
+    {
+      "row_index": 12,
+      "btn_id": "datatable-avl-bus-services:12:j_idt210",
+      "service_no": "M10997/2 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_12_j_idt210\",{id:\"datatable-avl-bus-services:12:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 315.0,
+      "route_name": "CIDCO CHATRAPATI SAMBHAJI NAGAR TO WASHIM VIA NAVA",
+      "starting_point": "JALNA",
+      "ending_point": "WASHIM",
+      "departure_time": "21:31",
+      "arrival_time": "01:15",
+      "duration_raw": "03:44"
+    }
+  ],
+  "route_details": {
+    "M10826/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_0_j_idt210\",{id:\"datatable-avl-bus-services:0:j_idt210\"});});": {
+      "route_name": "CIDCO CHATRAPATI SAMBHAJI NAGAR TO WASHIM VIA LONAR",
+      "bus_type": "ORDINARY",
+      "starting_point": "JALNA",
+      "ending_point": "WASHIM",
+      "stops": []
+    },
+    "L9240/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_1_j_idt210\",{id:\"datatable-avl-bus-services:1:j_idt210\"});});": {
+      "route_name": "CIDCO CHATRAPATI SAMBHAJI NAGAR TO KARANJA VIA RISOD",
+      "bus_type": "ORDINARY",
+      "starting_point": "JALNA",
+      "ending_point": "WASHIM",
+      "stops": []
+    },
+    "L4602/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_2_j_idt210\",{id:\"datatable-avl-bus-services:2:j_idt210\"});});": {
+      "route_name": "CHATRAPATI SAMBHAJI NAGAR TO NAGPUR VIA YAVATMAL",
+      "bus_type": "ORDINARY",
+      "starting_point": "JALNA",
+      "ending_point": "WASHIM",
+      "stops": []
+    },
+    "M10840/2 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_3_j_idt210\",{id:\"datatable-avl-bus-services:3:j_idt210\"});});": {
+      "route_name": "CIDCO CHATRAPATI SAMBHAJI NAGAR TO WASHIM VIA NAVA",
+      "bus_type": "ORDINARY",
+      "starting_point": "JALNA",
+      "ending_point": "WASHIM",
+      "stops": []
+    },
+    "L9290/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_4_j_idt210\",{id:\"datatable-avl-bus-services:4:j_idt210\"});});": {
+      "route_name": "CIDCO CHATRAPATI SAMBHAJI NAGAR VIA NAVA TO KARANJA LAD",
+      "bus_type": "ORDINARY",
+      "starting_point": "JALNA",
+      "ending_point": "WASHIM",
+      "stops": []
+    },
+    "L9326/2 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_5_j_idt210\",{id:\"datatable-avl-bus-services:5:j_idt210\"});});": {
+      "route_name": "NASIK CBS TO WASHIM",
+      "bus_type": "ORDINARY",
+      "starting_point": "JALNA",
+      "ending_point": "WASHIM",
+      "stops": []
+    },
+    "L9222/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_7_j_idt210\",{id:\"datatable-avl-bus-services:7:j_idt210\"});});": {
+      "route_name": "PIMPRI CHINCHWAD TO WASHIM",
+      "bus_type": "ORDINARY",
+      "starting_point": "JALNA",
+      "ending_point": "WASHIM",
+      "stops": []
+    },
+    "L9246/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_8_j_idt210\",{id:\"datatable-avl-bus-services:8:j_idt210\"});});": {
+      "route_name": "SHIRDI TO WASHIM",
+      "bus_type": "ORDINARY",
+      "starting_point": "JALNA",
+      "ending_point": "WASHIM",
+      "stops": []
+    }
+  },
+  "no_services_message": false
+}

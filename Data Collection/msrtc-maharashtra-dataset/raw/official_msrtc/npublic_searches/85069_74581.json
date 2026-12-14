@@ -1,0 +1,14 @@
+{
+  "from_id": "85069",
+  "to_id": "74581",
+  "from_key": "NAGPUR",
+  "to_key": "BHOPAL",
+  "from_label": "नागपुर NGPCBS-NAGPUR-NAGPUR-NAGPUR",
+  "to_label": "भोपाल BHPL-BHOPAL-MP-MP",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 0,
+  "services": [],
+  "route_details": {},
+  "no_services_message": true
+}

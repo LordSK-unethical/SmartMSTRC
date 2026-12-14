@@ -1,0 +1,98 @@
+/* Smart MSRTC conductor client - page-specific tweaks on top of common.css.
+ *
+ * A cooler, denser look than the passenger client so the operational
+ * dashboard reads differently, while reusing the shared design tokens.
+ */
+
+.notice {
+  background: #eef2f6;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  color: #33404f;
+  padding: 0.55rem 0.75rem;
+  font-size: 0.85rem;
+  margin-bottom: 1rem;
+}
+
+.app-footer {
+  padding: 1rem 0 2rem;
+}
+
+.settings {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.75rem 1rem;
+  font-size: 0.9rem;
+  margin-top: 1rem;
+}
+
+.settings > summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.settings input {
+  max-width: 26rem;
+}
+
+.settings ol {
+  margin: 0.4rem 0 0.4rem 1.1rem;
+  padding: 0;
+}
+
+/* Operational, lower-saturation header. */
+.app-header {
+  background: linear-gradient(90deg, #253244, #33465f);
+}
+
+.btn--ghost {
+  background: rgba(255, 255, 255, 0.14);
+  border-color: rgba(255, 255, 255, 0.35);
+  color: #fff;
+}
+
+.btn--ghost:hover {
+  background: rgba(255, 255, 255, 0.24);
+}
+
+/* Denser key/value grid for the dashboard. */
+.kv--tight {
+  grid-template-columns: minmax(8rem, 38%) 1fr;
+}
+
+/* Probe result rows. */
+.probe {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.6rem 0.75rem;
+  margin-bottom: 0.6rem;
+  background: var(--surface);
+}
+
+.probe__head {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.25rem;
+}
+
+.probe__label {
+  font-weight: 600;
+}
+
+.probe__detail {
+  font-size: 0.84rem;
+  color: var(--muted);
+  font-family: var(--mono);
+  word-break: break-word;
+}
+
+.probe__pass {
+  border-left: 4px solid var(--success);
+}
+
+.probe__fail {
+  border-left: 4px solid var(--warn);
+}

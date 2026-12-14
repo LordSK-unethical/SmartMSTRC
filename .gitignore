@@ -1,0 +1,18 @@
+.venv/
+venv/
+osm_work/pylibs/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.env
+!.env.example
+osm_work/*.osm.pbf
+Data Collection/*backup*/
+**/*.zip
+.screenshots/
+.tmp/
+passenger_app/.dart_tool/
+passenger_app/build/

@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Smart MSRTC · Passenger (test client)</title>
+  <link rel="stylesheet" href="../shared/css/common.css" />
+  <link rel="stylesheet" href="css/passenger.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="app-header__bar">
+      <div class="brand">
+        <span class="brand__name">Smart MSRTC</span>
+        <span class="brand__sub">Passenger client · API test build</span>
+      </div>
+      <div class="row" id="headerAuth">
+        <span class="badge" id="headerRole">Guest</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="notice" id="dataNotice">
+      Testing client. Data is served by the backend's in-memory mock provider and is
+      <strong>not</strong> verified real MSRTC information.
+    </div>
+
+    <nav class="nav" aria-label="Sections">
+      <button class="nav__btn" data-view="search" aria-current="true" type="button">Search</button>
+      <button class="nav__btn" data-view="routes" aria-current="false" type="button">Routes</button>
+      <button class="nav__btn" data-view="account" aria-current="false" type="button">Account</button>
+    </nav>
+
+    <!-- ============================ SEARCH ============================ -->
+    <section class="view is-active" id="view-search" aria-labelledby="searchHeading">
+      <div class="card">
+        <h1 id="searchHeading">Find a journey</h1>
+        <p class="muted small">
+          Results are routes where the boarding stop appears <em>before</em> the destination stop.
+          Reverse journeys are not inferred.
+        </p>
+        <form id="searchForm" novalidate>
+          <div class="grid grid--2">
+            <div class="field">
+              <label for="searchFrom">From (source)</label>
+              <input id="searchFrom" name="from" type="text" autocomplete="off"
+                     placeholder="e.g. Mumbai Central" required />
+            </div>
+            <div class="field">
+              <label for="searchTo">To (destination)</label>
+              <input id="searchTo" name="to" type="text" autocomplete="off"
+                     placeholder="e.g. Pune" required />
+            </div>
+          </div>
+          <div class="field" style="max-width: 12rem">
+            <label for="searchLimit">Max results</label>
+            <input id="searchLimit" name="limit" type="number" min="1" step="1" placeholder="server default" />
+            <div class="hint">Optional. Empty uses the server default.</div>
+          </div>
+          <div class="row">
+            <button class="btn btn--primary" id="searchBtn" type="submit">Search</button>
+            <button class="btn" id="searchReset" type="button">Reset</button>
+          </div>
+        </form>
+        <div id="searchMessage" role="status" aria-live="polite"></div>
+      </div>
+
+      <div class="card" id="searchResultsCard" hidden>
+        <div class="card__title">
+          <h2>Search results</h2>
+          <span class="card__subtitle" id="searchSummary"></span>
+        </div>
+        <div id="searchResults"></div>
+      </div>
+    </section>
+
+    <!-- ============================ ROUTES ============================ -->
+    <section class="view" id="view-routes" aria-labelledby="routesHeading">
+      <div class="card">
+        <h1 id="routesHeading">Browse routes</h1>
+        <form id="routesFilterForm" novalidate>
+          <div class="grid grid--2">
+            <div class="field">
+              <label for="routesSearch">Search</label>
+              <input id="routesSearch" type="text" autocomplete="off"
+                     placeholder="name, identifier, origin or destination" />
+            </div>
+            <div class="field">
+              <label for="routesDistrict">District</label>
+              <input id="routesDistrict" type="text" autocomplete="off" placeholder="e.g. Pune" />
+            </div>
+          </div>
+          <div class="row">
+            <button class="btn btn--primary" type="submit" id="routesFilterBtn">Filter</button>
+            <button class="btn" type="button" id="routesResetBtn">Reset</button>
+          </div>
+        </form>
+        <div id="routesMessage" role="status" aria-live="polite"></div>
+      </div>
+
+      <div class="card">
+        <div class="card__title">
+          <h2>All routes</h2>
+          <span class="card__subtitle" id="routesSummary"></span>
+        </div>
+        <div id="routesList"></div>
+        <div id="routesPager"></div>
+      </div>
+    </section>
+
+    <!-- ========================== ROUTE DETAIL ========================= -->
+    <section class="view" id="view-route" aria-labelledby="routeHeading">
+      <div class="row" style="margin-bottom: 0.75rem">
+        <button class="btn btn--sm" id="routeBack" type="button">← Back</button>
+        <span class="muted small" id="routeIdLabel"></span>
+      </div>
+      <div id="routeMessage" role="status" aria-live="polite"></div>
+      <div id="routeDetail"></div>
+    </section>
+
+    <!-- ============================ ACCOUNT =========================== -->
+    <section class="view" id="view-account" aria-labelledby="accountHeading">
+      <h1 id="accountHeading">Account</h1>
+
+      <div id="accountMessage" role="status" aria-live="polite"></div>
+
+      <!-- Logged out: register + login -->
+      <div class="grid grid--2" id="authForms">
+        <div class="card">
+          <h2>Log in</h2>
+          <form id="loginForm" novalidate>
+            <div class="field">
+              <label for="loginEmail">Email</label>
+              <input id="loginEmail" type="email" autocomplete="username" required />
+            </div>
+            <div class="field">
+              <label for="loginPassword">Password</label>
+              <input id="loginPassword" type="password" autocomplete="current-password" required />
+            </div>
+            <button class="btn btn--primary" id="loginBtn" type="submit">Log in</button>
+          </form>
+        </div>
+
+        <div class="card">
+          <h2>Create a passenger account</h2>
+          <form id="registerForm" novalidate>
+            <div class="field">
+              <label for="regEmail">Email</label>
+              <input id="regEmail" type="email" autocomplete="username" required />
+            </div>
+            <div class="field">
+              <label for="regPassword">Password</label>
+              <input id="regPassword" type="password" autocomplete="new-password" required />
+              <div class="hint" id="pwdPolicyHint">Minimum 8 characters (server policy).</div>
+            </div>
+            <div class="field">
+              <label for="regName">Full name (optional)</label>
+              <input id="regName" type="text" autocomplete="name" />
+            </div>
+            <div class="field">
+              <label for="regPhone">Phone (optional)</label>
+              <input id="regPhone" type="tel" autocomplete="tel" />
+            </div>
+            <button class="btn btn--primary" id="registerBtn" type="submit">Register</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Logged in: profile -->
+      <div id="profilePanel" hidden>
+        <div class="card">
+          <div class="card__title">
+            <h2>Your profile</h2>
+            <span class="badge" id="profileRole"></span>
+          </div>
+          <div id="profileBody"></div>
+          <hr class="divider" />
+          <form id="updateForm" novalidate>
+            <h3>Update profile</h3>
+            <div class="grid grid--2">
+              <div class="field">
+                <label for="updName">Full name</label>
+                <input id="updName" type="text" />
+              </div>
+              <div class="field">
+                <label for="updPhone">Phone</label>
+                <input id="updPhone" type="tel" />
+              </div>
+            </div>
+            <button class="btn btn--primary" id="updateBtn" type="submit">Save changes</button>
+          </form>
+          <hr class="divider" />
+          <form id="changePasswordForm" novalidate>
+            <h3>Change password</h3>
+            <div class="grid grid--2">
+              <div class="field">
+                <label for="curPassword">Current password</label>
+                <input id="curPassword" type="password" autocomplete="current-password" required />
+              </div>
+              <div class="field">
+                <label for="newPassword">New password</label>
+                <input id="newPassword" type="password" autocomplete="new-password" required />
+              </div>
+            </div>
+            <button class="btn btn--primary" id="changePwBtn" type="submit">Change password</button>
+          </form>
+          <hr class="divider" />
+          <button class="btn btn--danger" id="logoutBtn" type="button">Log out</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ SETTINGS ========================== -->
+    <details class="settings">
+      <summary>Backend connection</summary>
+      <div class="field" style="margin-top: 0.5rem">
+        <label for="apiBaseInput">API base URL</label>
+        <input id="apiBaseInput" type="url" />
+        <div class="hint">
+          Default <span class="mono">http://127.0.0.1:8000/api/v1</span>. Saved in this browser.
+          The backend must allow this page's origin via CORS.
+        </div>
+      </div>
+      <div class="row">
+        <button class="btn btn--sm" id="apiBaseSave" type="button">Save</button>
+        <button class="btn btn--sm" id="healthCheckBtn" type="button">Test connection</button>
+        <span id="healthResult" class="small"></span>
+      </div>
+    </details>
+  </main>
+
+  <footer class="app-footer">
+    <div class="container small muted">
+      Stage 4 API validation client · plain HTML/CSS/JS · not the final product UI
+    </div>
+  </footer>
+
+  <script src="../shared/js/config.js"></script>
+  <script src="../shared/js/helpers.js"></script>
+  <script src="../shared/js/api.js"></script>
+  <script src="../shared/js/auth.js"></script>
+  <script src="js/passenger.js"></script>
+</body>
+</html>

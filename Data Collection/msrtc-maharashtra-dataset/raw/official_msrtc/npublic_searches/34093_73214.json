@@ -1,0 +1,14 @@
+{
+  "from_id": "34093",
+  "to_id": "73214",
+  "from_key": "SANGLI",
+  "to_key": "BELGAUM",
+  "from_label": "सांगली SGL-SANGLI-MIRAJ-SANGLI",
+  "to_label": "बेळगांव BGM-BELGAUM-KAR-KAR",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 0,
+  "services": [],
+  "route_details": {},
+  "no_services_message": true
+}

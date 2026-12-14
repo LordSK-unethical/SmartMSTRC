@@ -1,0 +1,14 @@
+{
+  "from_id": "31298",
+  "to_id": "28184",
+  "from_key": "SATARA",
+  "to_key": "KARAD",
+  "from_label": "सातारा STR-SATARA-SATARA-SATARA",
+  "to_label": "कराड KRD-KARAD-KARAD-SATARA",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 0,
+  "services": [],
+  "route_details": {},
+  "no_services_message": true
+}

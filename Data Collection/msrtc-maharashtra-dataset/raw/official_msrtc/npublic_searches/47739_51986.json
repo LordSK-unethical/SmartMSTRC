@@ -1,0 +1,14 @@
+{
+  "from_id": "47739",
+  "to_id": "51986",
+  "from_key": "BEED",
+  "to_key": "MAJALGAON",
+  "from_label": "बीड BEED-BEED-BEED-BEED",
+  "to_label": "माजलगाव MJL-MAJALGAON-MAJALGAON-BEED",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 0,
+  "services": [],
+  "route_details": {},
+  "no_services_message": true
+}

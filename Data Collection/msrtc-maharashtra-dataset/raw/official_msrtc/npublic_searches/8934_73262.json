@@ -1,0 +1,14 @@
+{
+  "from_id": "8934",
+  "to_id": "73262",
+  "from_key": "SWARGATE",
+  "to_key": "BANGALORE",
+  "from_label": "स्वारगेट पुणे SWR-SWARGATE, PUNE-HAVELI-PUNE",
+  "to_label": "बंगलोर BNG-BANGALORE-KAR-KAR",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 0,
+  "services": [],
+  "route_details": {},
+  "no_services_message": true
+}

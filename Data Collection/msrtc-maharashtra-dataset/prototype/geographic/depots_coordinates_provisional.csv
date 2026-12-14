@@ -1,0 +1,44 @@
+depot_id,name_en,district,latitude,longitude,confidence,osm_id,matched_osm_name,depot_identity_confirmed
+DEPOT_PUNE_SHIVAJIN,Shivajinagar Depot,Pune,17.5255944,73.5228791,ambiguous,way/189924611,Shivajinagar Bus Stand,False
+DEPOT_PUNE_BARAMATI,Baramati Depot,Pune,18.1455199,74.5753858,verified,way/222604212,Baramati Bus Stand,False
+DEPOT_PUNE_NARAYANGAON,Narayangaon Depot,Pune,19.1175381,73.9736558,high_confidence_candidate,node/10568096958,Narayangaon ST Stand,False
+DEPOT_PUNE_TALEGAON,Talegaon Depot,Pune,21.1057318,78.2027981,ambiguous,node/1632586987,Talegaon,False
+DEPOT_PUNE_INDAPUR,Indapur Depot,Pune,18.1168378,75.0283745,verified,way/1452021203,Indapur MSRTC Bus Stand,False
+DEPOT_PUNE_SASWAD,Saswad Depot,Pune,18.3507592,74.0293744,verified,way/823069798,Saswad ST Stand,False
+DEPOT_PUNE_PIMPRI_CHINCHWAD,Pimpri - Chinchwad Depot,Pune,18.6154584,73.8160929,verified,way/242682734,Pimpri-Chinchwad Bus Stand,False
+DEPOT_PUNE_BARAMATI_MIDC,Baramati MIDC Depot,Pune,18.1455199,74.5753858,verified,way/222604212,Baramati Bus Stand,False
+DEPOT_PUNE_MANCHAR,Manchar Depot,Pune,19.0011086,73.9439936,verified,node/2383665107,Manchar ST Stand,False
+DEPOT_MUMBAI_MUMBAI,Mumbai,Mumbai City,18.9692835,72.8219813,verified,way/49685673,Mumbai Central Bus Station,False
+DEPOT_MUMBAI_KURLA_NEHRU_N,KURLA NEHRU NAGAR,Mumbai Suburban,19.0617135,72.8837422,high_confidence_candidate,node/3207677587,Nehru Nagar- Kurla,False
+DEPOT_MUMBAI_URAN,Uran,Mumbai City,18.8734115,72.9406189,verified,node/4585486002,Uran ST Depot,False
+DEPOT_PALGHAR_VASAI,Vasai,Palghar,19.3444852,72.8056872,verified,way/439559691,Vasai,False
+DEPOT_PALGHAR_NALASOPARA,Nalasopara,Palghar,19.4174461,72.8174224,verified,way/431447437,Nalasopara,False
+DEPOT_PALGHAR_PALGHAR,Palghar,Palghar,19.7041391,72.7696494,verified,node/13007875523,Palghar bus depot,False
+DEPOT_RAIGAD_ALIBAG,Alibag,Raigad,18.6475215,72.8749517,verified,way/1001495911,Alibag Bus Station,False
+DEPOT_RAIGAD_MANGAON,Mangaon,Raigad,18.2393124,73.2806577,verified,node/4306123992,Mangaon Bus Station,False
+DEPOT_RATNAGIRI_DAPOLI,Dapoli,Ratnagiri,17.7569323,73.1912643,verified,way/177239295,Dapoli ST,False
+DEPOT_RATNAGIRI_RATNAGIRI,Ratnagiri,Ratnagiri,16.9916038,73.2888392,verified,node/9794474590,Ratnagiri Bus Depot,False
+DEPOT_RATNAGIRI_KHED,Khed,Ratnagiri,17.7194825,73.3978942,verified,node/12828376622,Khed ST Bus Stand,False
+DEPOT_RATNAGIRI_LANJA,Lanja,Ratnagiri,16.8578581,73.5490632,high_confidence_candidate,node/12206719069,Lanja Bus stop,False
+DEPOT_RATNAGIRI_GUH,Guhagar,Ratnagiri,17.4829669,73.1915942,verified,way/257603884,Guhagar Bus Station,False
+DEPOT_SINDHUDURG_VENGURLA,Vengurla,Sindhudurg,15.8559496,73.632898,verified,way/1426431242,Vengurla Bus Stand,False
+DEPOT_THANE_BHIWANDI,Bhiwandi,Thane,19.3025713,73.0654142,verified,way/1079706850,Bhiwandi ST Stand,False
+DEPOT_THANE_KALYAN,Kalyan,Thane,19.2363883,73.1303624,verified,node/630755945,Kalyan Bus Stand,False
+DEPOT_THANE_MURBAD,Murbad,Thane,19.2579116,73.3898134,verified,way/638820832,Murbad,False
+DEPOT_THANE_WADA,Wada,Palghar,17.9387434,73.5915596,high_confidence_candidate,node/5522650826,Wada,False
+DEPOT_KOLHAPUR_KOLHAPUR,Kolhapur,Kolhapur,16.7033643,74.2432757,verified,way/433843059,Kolhapur Central Bus Stand,False
+DEPOT_KOLHAPUR_KAGAL,Kagal,Kolhapur,16.5791945,74.3129083,verified,way/917520141,Kagal Msrtc Bus Stand,False
+DEPOT_SOLAPUR_SOLAPUR,Solapur,Solapur,17.680918,75.8980505,verified,way/1079839425,solapur Bus Stand,False
+DEPOT_SOLAPUR_BARSHI,Barshi,Solapur,21.2746246,79.378502,high_confidence_candidate,node/10960952089,Bus stop Barshi,False
+DEPOT_SOLAPUR_AKKALKOT,Akkalkot,Solapur,17.5267624,76.2036502,verified,way/1079842608,Akkalkot Bus Stand,False
+DEPOT_SOLAPUR_MANGALWEDHA,Mangalwedha,Solapur,17.5157845,75.4460672,verified,node/10603315160,Mangalwedha  Bus Station,False
+DEPOT_SATARA_SATARA,Satara,Satara,17.6929038,74.0046041,verified,way/1216451966,Satara MSRTC Bus Stand,False
+DEPOT_SATARA_PHALTAN,Phaltan,Satara,17.9910343,74.4373863,verified,way/823768564,Phaltan ST Stand,False
+DEPOT_SATARA_WAI,Wai,Satara,17.9496746,73.8835861,verified,node/5994707290,Wai ST Stand,False
+DEPOT_SANGLI_SANGLI,Sangli,Sangli,16.8529577,74.5631058,verified,way/231692403,Sangli Bus Stand,False
+DEPOT_SANGLI_ISLAMPUR,Islampur,Sangli,17.0461828,74.2603191,verified,way/1202248195,Islampur Bus Station,False
+DEPOT_SANGLI_SHIRALA,Shirala,Sangli,16.9902884,74.142136,verified,node/4376876114,SHIRALA BUS STAND,False
+DEPOT_JALGAON_D7873D,Jalgaon - भुसावळ,Jalgaon,21.04572,75.7808079,high_confidence_candidate,node/2634136855,Bhusawal,False
+DEPOT_BEED_51A938,Beed - बीड,Beed,18.9705214,75.7666593,low_confidence_candidate,way/461521228,S.T Bus Divisional Workshop,False
+DEPOT_BEED_490B56,Beed - गेवराई,Beed,19.2681291,75.7462666,low_confidence_candidate,node/11835203563,गेवराई बस स्थानक,False
+DEPOT_JALNA_1E8195,Jalna - अंबड,Jalna,19.963124,73.7400055,low_confidence_candidate,node/13546459165,Ambad Jalkumbh,False

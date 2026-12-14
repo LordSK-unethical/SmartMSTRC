@@ -1,0 +1,69 @@
+{
+  "from_id": "8934",
+  "to_id": "86352",
+  "from_key": "SWARGATE",
+  "to_key": "DHARASHIV",
+  "from_label": "स्वारगेट पुणे SWR-SWARGATE, PUNE-HAVELI-PUNE",
+  "to_label": "धाराशिव DRSHV-DHARASHIV-DHARASHIV-DHARASHIV",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 3,
+  "services": [
+    {
+      "row_index": 0,
+      "btn_id": "datatable-avl-bus-services:0:j_idt210",
+      "service_no": "L1698/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_0_j_idt210\",{id:\"datatable-avl-bus-services:0:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 510.0,
+      "route_name": "SWARGATE, PUNE TO DHARASHIV VIA YAVAT",
+      "starting_point": "SWARGATE, PUNE",
+      "ending_point": "DHARASHIV",
+      "departure_time": "13:00",
+      "arrival_time": "19:29",
+      "duration_raw": "06:29"
+    },
+    {
+      "row_index": 1,
+      "btn_id": "datatable-avl-bus-services:1:j_idt210",
+      "service_no": "L1678/5 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_1_j_idt210\",{id:\"datatable-avl-bus-services:1:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 510.0,
+      "route_name": "SWARGATE, PUNE TO DHARASHIV VIA YAVAT",
+      "starting_point": "SWARGATE, PUNE",
+      "ending_point": "DHARASHIV",
+      "departure_time": "21:45",
+      "arrival_time": "04:20",
+      "duration_raw": "06:35"
+    },
+    {
+      "row_index": 2,
+      "btn_id": "datatable-avl-bus-services:2:j_idt210",
+      "service_no": "L1674/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_2_j_idt210\",{id:\"datatable-avl-bus-services:2:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 510.0,
+      "route_name": "NEW SHIVAJI NAGAR PUNE TO DHARASHIV VIA YAVAT",
+      "starting_point": "SWARGATE, PUNE",
+      "ending_point": "DHARASHIV",
+      "departure_time": "22:52",
+      "arrival_time": "05:30",
+      "duration_raw": "06:37"
+    }
+  ],
+  "route_details": {
+    "L1698/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_0_j_idt210\",{id:\"datatable-avl-bus-services:0:j_idt210\"});});": {
+      "route_name": "SWARGATE, PUNE TO DHARASHIV VIA YAVAT",
+      "bus_type": "ORDINARY",
+      "starting_point": "SWARGATE, PUNE",
+      "ending_point": "DHARASHIV",
+      "stops": []
+    },
+    "L1674/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_2_j_idt210\",{id:\"datatable-avl-bus-services:2:j_idt210\"});});": {
+      "route_name": "NEW SHIVAJI NAGAR PUNE TO DHARASHIV VIA YAVAT",
+      "bus_type": "ORDINARY",
+      "starting_point": "SWARGATE, PUNE",
+      "ending_point": "DHARASHIV",
+      "stops": []
+    }
+  },
+  "no_services_message": false
+}

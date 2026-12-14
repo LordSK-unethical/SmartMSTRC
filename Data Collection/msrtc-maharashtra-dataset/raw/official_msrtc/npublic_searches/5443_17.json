@@ -1,0 +1,49 @@
+{
+  "from_id": "5443",
+  "to_id": "17",
+  "from_key": "MUMBAI_CENTRAL",
+  "to_key": "ALIBAG",
+  "from_label": "मुंबई सेंट्रल MCT-MUMBAI CENTRAL-MUMBAI-MUMBAI",
+  "to_label": "अलिबाग ALB-ALIBAG-ALIBAG-RAIGAD",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 2,
+  "services": [
+    {
+      "row_index": 0,
+      "btn_id": "datatable-avl-bus-services:0:j_idt210",
+      "service_no": "S50005/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_0_j_idt210\",{id:\"datatable-avl-bus-services:0:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 215.0,
+      "route_name": "MUMBAI CENTRAL TO ALIBAG",
+      "starting_point": "MUMBAI CENTRAL",
+      "ending_point": "ALIBAG",
+      "departure_time": "09:30",
+      "arrival_time": "12:15",
+      "duration_raw": "02:45"
+    },
+    {
+      "row_index": 1,
+      "btn_id": "datatable-avl-bus-services:1:j_idt210",
+      "service_no": "S50032/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_1_j_idt210\",{id:\"datatable-avl-bus-services:1:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 215.0,
+      "route_name": "MUMBAI CENTRAL TO ALIBAG",
+      "starting_point": "MUMBAI CENTRAL",
+      "ending_point": "ALIBAG",
+      "departure_time": "11:00",
+      "arrival_time": "13:45",
+      "duration_raw": "02:45"
+    }
+  ],
+  "route_details": {
+    "S50005/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_0_j_idt210\",{id:\"datatable-avl-bus-services:0:j_idt210\"});});": {
+      "route_name": "MUMBAI CENTRAL TO ALIBAG",
+      "bus_type": "ORDINARY",
+      "starting_point": "MUMBAI CENTRAL",
+      "ending_point": "ALIBAG",
+      "stops": []
+    }
+  },
+  "no_services_message": false
+}

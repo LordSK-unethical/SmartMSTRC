@@ -1,0 +1,109 @@
+{
+  "from_id": "5427",
+  "to_id": "40264",
+  "from_key": "KURLA",
+  "to_key": "LATUR",
+  "from_label": "कुर्ला नेहरु नगर KNN-KURLA NEHRU NAGAR-MUMBAI-MUMBAI",
+  "to_label": "लातूर LTR-LATUR-LATUR-LATUR",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 5,
+  "services": [
+    {
+      "row_index": 0,
+      "btn_id": "datatable-avl-bus-services:0:j_idt210",
+      "service_no": "L2415/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_0_j_idt210\",{id:\"datatable-avl-bus-services:0:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 920.0,
+      "route_name": "PAREL TO AHMADPUR VIA BARSHI",
+      "starting_point": "KURLA NEHRU NAGAR",
+      "ending_point": "LATUR",
+      "departure_time": "05:24",
+      "arrival_time": "17:55",
+      "duration_raw": "12:31"
+    },
+    {
+      "row_index": 1,
+      "btn_id": "datatable-avl-bus-services:1:j_idt210",
+      "service_no": "L2431/3 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_1_j_idt210\",{id:\"datatable-avl-bus-services:1:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 1035.0,
+      "route_name": "PAREL TO LATUR VIA TULJAPUR",
+      "starting_point": "KURLA NEHRU NAGAR",
+      "ending_point": "LATUR",
+      "departure_time": "09:00",
+      "arrival_time": "20:30",
+      "duration_raw": "11:29"
+    },
+    {
+      "row_index": 2,
+      "btn_id": "datatable-avl-bus-services:2:j_idt210",
+      "service_no": "L10133/0 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_2_j_idt210\",{id:\"datatable-avl-bus-services:2:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 1035.0,
+      "route_name": "PAREL TO LATUR VIA TULJAPUR",
+      "starting_point": "KURLA NEHRU NAGAR",
+      "ending_point": "LATUR",
+      "departure_time": "15:15",
+      "arrival_time": "03:00",
+      "duration_raw": "11:44"
+    },
+    {
+      "row_index": 3,
+      "btn_id": "datatable-avl-bus-services:3:j_idt210",
+      "service_no": "L903/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_3_j_idt210\",{id:\"datatable-avl-bus-services:3:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 920.0,
+      "route_name": "MUMBAI CENTRAL TO UDGIR VIA LATUR",
+      "starting_point": "KURLA NEHRU NAGAR",
+      "ending_point": "LATUR",
+      "departure_time": "16:48",
+      "arrival_time": "04:23",
+      "duration_raw": "11:34"
+    },
+    {
+      "row_index": 4,
+      "btn_id": "datatable-avl-bus-services:4:j_idt210",
+      "service_no": "L1046/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_4_j_idt210\",{id:\"datatable-avl-bus-services:4:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 920.0,
+      "route_name": "MUMBAI CENTRAL TO LATUR VIA BARSHI",
+      "starting_point": "KURLA NEHRU NAGAR",
+      "ending_point": "LATUR",
+      "departure_time": "17:54",
+      "arrival_time": "05:30",
+      "duration_raw": "11:35"
+    }
+  ],
+  "route_details": {
+    "L2415/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_0_j_idt210\",{id:\"datatable-avl-bus-services:0:j_idt210\"});});": {
+      "route_name": "PAREL TO AHMADPUR VIA BARSHI",
+      "bus_type": "ORDINARY",
+      "starting_point": "KURLA NEHRU NAGAR",
+      "ending_point": "LATUR",
+      "stops": []
+    },
+    "L2431/3 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_1_j_idt210\",{id:\"datatable-avl-bus-services:1:j_idt210\"});});": {
+      "route_name": "PAREL TO LATUR VIA TULJAPUR",
+      "bus_type": "ORDINARY",
+      "starting_point": "KURLA NEHRU NAGAR",
+      "ending_point": "LATUR",
+      "stops": []
+    },
+    "L903/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_3_j_idt210\",{id:\"datatable-avl-bus-services:3:j_idt210\"});});": {
+      "route_name": "MUMBAI CENTRAL TO UDGIR VIA LATUR",
+      "bus_type": "ORDINARY",
+      "starting_point": "KURLA NEHRU NAGAR",
+      "ending_point": "LATUR",
+      "stops": []
+    },
+    "L1046/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_4_j_idt210\",{id:\"datatable-avl-bus-services:4:j_idt210\"});});": {
+      "route_name": "MUMBAI CENTRAL TO LATUR VIA BARSHI",
+      "bus_type": "ORDINARY",
+      "starting_point": "KURLA NEHRU NAGAR",
+      "ending_point": "LATUR",
+      "stops": []
+    }
+  },
+  "no_services_message": false
+}

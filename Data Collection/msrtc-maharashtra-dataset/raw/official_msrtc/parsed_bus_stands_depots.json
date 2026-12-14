@@ -1,0 +1,6293 @@
+[
+  {
+    "division": "Mumbai",
+    "kind": "bus_station",
+    "name": "Mumbai Central Agar",
+    "std": "022",
+    "phone": "23024074",
+    "mobile": "",
+    "source_table": 0
+  },
+  {
+    "division": "Mumbai",
+    "kind": "bus_station",
+    "name": "Paral",
+    "std": "022",
+    "phone": "24304620",
+    "mobile": "",
+    "source_table": 0
+  },
+  {
+    "division": "Mumbai",
+    "kind": "bus_station",
+    "name": "KURLA NEHRU NAGAR",
+    "std": "022",
+    "phone": "25222332",
+    "mobile": "",
+    "source_table": 0
+  },
+  {
+    "division": "Mumbai",
+    "kind": "bus_station",
+    "name": "Panvel",
+    "std": "022",
+    "phone": "27465147",
+    "mobile": "",
+    "source_table": 0
+  },
+  {
+    "division": "Mumbai",
+    "kind": "bus_station",
+    "name": "Uran",
+    "std": "022",
+    "phone": "27222333",
+    "mobile": "",
+    "source_table": 0
+  },
+  {
+    "division": "Mumbai",
+    "kind": "bus_station",
+    "name": "Dadar Asiad",
+    "std": "",
+    "phone": "8657009317",
+    "mobile": "",
+    "source_table": 0
+  },
+  {
+    "division": "Mumbai",
+    "kind": "bus_station",
+    "name": "Dadar - Senapati Bapat Road",
+    "std": "022",
+    "phone": "24302667",
+    "mobile": "",
+    "source_table": 0
+  },
+  {
+    "division": "Mumbai",
+    "kind": "bus_station",
+    "name": "sion",
+    "std": "022",
+    "phone": "24074157",
+    "mobile": "",
+    "source_table": 0
+  },
+  {
+    "division": "Mumbai",
+    "kind": "bus_station",
+    "name": "Maitri Park, Chembur",
+    "std": "",
+    "phone": "8657009318",
+    "mobile": "",
+    "source_table": 0
+  },
+  {
+    "division": "Mumbai",
+    "kind": "bus_station",
+    "name": "Vashi Sector 9",
+    "std": "022",
+    "phone": "27667473",
+    "mobile": "",
+    "source_table": 0
+  },
+  {
+    "division": "Mumbai",
+    "kind": "bus_station",
+    "name": "Vashi highway",
+    "std": "",
+    "phone": "8657009319",
+    "mobile": "",
+    "source_table": 0
+  },
+  {
+    "division": "Mumbai",
+    "kind": "bus_station",
+    "name": "Dadar BMCT",
+    "std": "022",
+    "phone": "24146445",
+    "mobile": "",
+    "source_table": 0
+  },
+  {
+    "division": "Mumbai",
+    "kind": "depot",
+    "name": "Mumbai",
+    "std": "022",
+    "phone": "23072371",
+    "mobile": "",
+    "source_table": 0
+  },
+  {
+    "division": "Mumbai",
+    "kind": "depot",
+    "name": "Paral",
+    "std": "",
+    "phone": "8657009313",
+    "mobile": "",
+    "source_table": 0
+  },
+  {
+    "division": "Mumbai",
+    "kind": "depot",
+    "name": "KURLA NEHRU NAGAR",
+    "std": "",
+    "phone": "8657009320",
+    "mobile": "",
+    "source_table": 0
+  },
+  {
+    "division": "Mumbai",
+    "kind": "depot",
+    "name": "Panvel",
+    "std": "",
+    "phone": "8657009314",
+    "mobile": "",
+    "source_table": 0
+  },
+  {
+    "division": "Mumbai",
+    "kind": "depot",
+    "name": "Uran",
+    "std": "",
+    "phone": "8657009315",
+    "mobile": "",
+    "source_table": 0
+  },
+  {
+    "division": "Palghar",
+    "kind": "depot",
+    "name": "Vasai",
+    "std": "0250",
+    "phone": "2324003",
+    "mobile": "",
+    "source_table": 1
+  },
+  {
+    "division": "Palghar",
+    "kind": "depot",
+    "name": "Arnala",
+    "std": "0250",
+    "phone": "2587226",
+    "mobile": "",
+    "source_table": 1
+  },
+  {
+    "division": "Palghar",
+    "kind": "depot",
+    "name": "Nalasopara",
+    "std": "0250",
+    "phone": "2403491",
+    "mobile": "",
+    "source_table": 1
+  },
+  {
+    "division": "Palghar",
+    "kind": "depot",
+    "name": "Safale",
+    "std": "02525",
+    "phone": "230171",
+    "mobile": "",
+    "source_table": 1
+  },
+  {
+    "division": "Palghar",
+    "kind": "depot",
+    "name": "Palghar",
+    "std": "02525",
+    "phone": "252096",
+    "mobile": "",
+    "source_table": 1
+  },
+  {
+    "division": "Palghar",
+    "kind": "depot",
+    "name": "bhoiser",
+    "std": "02525",
+    "phone": "266497",
+    "mobile": "",
+    "source_table": 1
+  },
+  {
+    "division": "Palghar",
+    "kind": "depot",
+    "name": "Dahanu",
+    "std": "02528",
+    "phone": "222296",
+    "mobile": "",
+    "source_table": 1
+  },
+  {
+    "division": "Palghar",
+    "kind": "depot",
+    "name": "Jawhar",
+    "std": "02520",
+    "phone": "222528",
+    "mobile": "",
+    "source_table": 1
+  },
+  {
+    "division": "Palghar",
+    "kind": "bus_station",
+    "name": "Palghar",
+    "std": "02525",
+    "phone": "252096",
+    "mobile": "",
+    "source_table": 1
+  },
+  {
+    "division": "Palghar",
+    "kind": "bus_station",
+    "name": "Safale",
+    "std": "02525",
+    "phone": "230133",
+    "mobile": "",
+    "source_table": 1
+  },
+  {
+    "division": "Palghar",
+    "kind": "bus_station",
+    "name": "Vasai",
+    "std": "0250",
+    "phone": "2322307",
+    "mobile": "",
+    "source_table": 1
+  },
+  {
+    "division": "Palghar",
+    "kind": "bus_station",
+    "name": "Dahanu",
+    "std": "02528",
+    "phone": "222590",
+    "mobile": "",
+    "source_table": 1
+  },
+  {
+    "division": "Palghar",
+    "kind": "bus_station",
+    "name": "Arnala",
+    "std": "0250",
+    "phone": "2587226",
+    "mobile": "",
+    "source_table": 1
+  },
+  {
+    "division": "Palghar",
+    "kind": "bus_station",
+    "name": "Jawhar",
+    "std": "02520",
+    "phone": "222501",
+    "mobile": "",
+    "source_table": 1
+  },
+  {
+    "division": "Palghar",
+    "kind": "bus_station",
+    "name": "bhoiser",
+    "std": "02525",
+    "phone": "266631",
+    "mobile": "",
+    "source_table": 1
+  },
+  {
+    "division": "Palghar",
+    "kind": "bus_station",
+    "name": "Nalasopara",
+    "std": "0250",
+    "phone": "2403491",
+    "mobile": "",
+    "source_table": 1
+  },
+  {
+    "division": "Palghar",
+    "kind": "bus_station",
+    "name": "Navghar (West), Vasai",
+    "std": "0250",
+    "phone": "2332306",
+    "mobile": "",
+    "source_table": 1
+  },
+  {
+    "division": "Palghar",
+    "kind": "bus_station",
+    "name": "Ganeshpuri",
+    "std": "02522",
+    "phone": "261540",
+    "mobile": "",
+    "source_table": 1
+  },
+  {
+    "division": "Palghar",
+    "kind": "bus_station",
+    "name": "Pushpanagar",
+    "std": "0250",
+    "phone": "2502433",
+    "mobile": "",
+    "source_table": 1
+  },
+  {
+    "division": "Palghar",
+    "kind": "bus_station",
+    "name": "Vajreshwari",
+    "std": "02522",
+    "phone": "261537",
+    "mobile": "",
+    "source_table": 1
+  },
+  {
+    "division": "Raigad",
+    "kind": "depot",
+    "name": "Mahad",
+    "std": "02145",
+    "phone": "222139",
+    "mobile": "",
+    "source_table": 2
+  },
+  {
+    "division": "Raigad",
+    "kind": "depot",
+    "name": "Alibag",
+    "std": "02141",
+    "phone": "222074",
+    "mobile": "",
+    "source_table": 2
+  },
+  {
+    "division": "Raigad",
+    "kind": "depot",
+    "name": "pen",
+    "std": "02143",
+    "phone": "252043",
+    "mobile": "",
+    "source_table": 2
+  },
+  {
+    "division": "Raigad",
+    "kind": "depot",
+    "name": "Srivardhan",
+    "std": "02147",
+    "phone": "222233",
+    "mobile": "",
+    "source_table": 2
+  },
+  {
+    "division": "Raigad",
+    "kind": "depot",
+    "name": "Karjat",
+    "std": "02148",
+    "phone": "222076",
+    "mobile": "",
+    "source_table": 2
+  },
+  {
+    "division": "Raigad",
+    "kind": "depot",
+    "name": "Roha",
+    "std": "02194",
+    "phone": "232447",
+    "mobile": "",
+    "source_table": 2
+  },
+  {
+    "division": "Raigad",
+    "kind": "depot",
+    "name": "Murud",
+    "std": "02144",
+    "phone": "274710",
+    "mobile": "",
+    "source_table": 2
+  },
+  {
+    "division": "Raigad",
+    "kind": "depot",
+    "name": "Mangaon",
+    "std": "02140",
+    "phone": "263533",
+    "mobile": "",
+    "source_table": 2
+  },
+  {
+    "division": "Raigad",
+    "kind": "bus_station",
+    "name": "Karjat",
+    "std": "2148",
+    "phone": "222085",
+    "mobile": "",
+    "source_table": 2
+  },
+  {
+    "division": "Raigad",
+    "kind": "bus_station",
+    "name": "Murud",
+    "std": "2144",
+    "phone": "274044",
+    "mobile": "",
+    "source_table": 2
+  },
+  {
+    "division": "Raigad",
+    "kind": "bus_station",
+    "name": "Roha",
+    "std": "2194",
+    "phone": "232217",
+    "mobile": "",
+    "source_table": 2
+  },
+  {
+    "division": "Raigad",
+    "kind": "bus_station",
+    "name": "Mangaon",
+    "std": "2140",
+    "phone": "263033",
+    "mobile": "",
+    "source_table": 2
+  },
+  {
+    "division": "Raigad",
+    "kind": "bus_station",
+    "name": "Mhasala",
+    "std": "2149",
+    "phone": "232280",
+    "mobile": "",
+    "source_table": 2
+  },
+  {
+    "division": "Raigad",
+    "kind": "bus_station",
+    "name": "Khopoli",
+    "std": "2192",
+    "phone": "263387",
+    "mobile": "",
+    "source_table": 2
+  },
+  {
+    "division": "Raigad",
+    "kind": "bus_station",
+    "name": "Nagothana",
+    "std": "2194",
+    "phone": "222023",
+    "mobile": "",
+    "source_table": 2
+  },
+  {
+    "division": "Raigad",
+    "kind": "bus_station",
+    "name": "Indapur",
+    "std": "2140",
+    "phone": "263033",
+    "mobile": "",
+    "source_table": 2
+  },
+  {
+    "division": "Raigad",
+    "kind": "bus_station",
+    "name": "Goregaon",
+    "std": "2140",
+    "phone": "250234",
+    "mobile": "",
+    "source_table": 2
+  },
+  {
+    "division": "Raigad",
+    "kind": "bus_station",
+    "name": "Tala",
+    "std": "2140",
+    "phone": "269041",
+    "mobile": "",
+    "source_table": 2
+  },
+  {
+    "division": "Raigad",
+    "kind": "bus_station",
+    "name": "Mahad",
+    "std": "2145",
+    "phone": "222102",
+    "mobile": "",
+    "source_table": 2
+  },
+  {
+    "division": "Raigad",
+    "kind": "bus_station",
+    "name": "Poladpur",
+    "std": "2191",
+    "phone": "240036",
+    "mobile": "",
+    "source_table": 2
+  },
+  {
+    "division": "Raigad",
+    "kind": "bus_station",
+    "name": "Alibag",
+    "std": "2141",
+    "phone": "222006",
+    "mobile": "",
+    "source_table": 2
+  },
+  {
+    "division": "Raigad",
+    "kind": "bus_station",
+    "name": "pen",
+    "std": "2143",
+    "phone": "252001",
+    "mobile": "",
+    "source_table": 2
+  },
+  {
+    "division": "Raigad",
+    "kind": "bus_station",
+    "name": "Pali",
+    "std": "2142",
+    "phone": "242233",
+    "mobile": "",
+    "source_table": 2
+  },
+  {
+    "division": "Raigad",
+    "kind": "bus_station",
+    "name": "Srivardhan",
+    "std": "2147",
+    "phone": "222241",
+    "mobile": "",
+    "source_table": 2
+  },
+  {
+    "division": "Raigad",
+    "kind": "bus_station",
+    "name": "Ramwadi, Pen",
+    "std": "2143",
+    "phone": "252214",
+    "mobile": "",
+    "source_table": 2
+  },
+  {
+    "division": "Raigad",
+    "kind": "bus_station",
+    "name": "Revdanda",
+    "std": "2141",
+    "phone": "222006",
+    "mobile": "",
+    "source_table": 2
+  },
+  {
+    "division": "Ratnagiri",
+    "kind": "depot",
+    "name": "Dapoli",
+    "std": "02358",
+    "phone": "282030",
+    "mobile": "",
+    "source_table": 3
+  },
+  {
+    "division": "Ratnagiri",
+    "kind": "depot",
+    "name": "Ratnagiri",
+    "std": "02352",
+    "phone": "222553",
+    "mobile": "",
+    "source_table": 3
+  },
+  {
+    "division": "Ratnagiri",
+    "kind": "depot",
+    "name": "Khed",
+    "std": "02356",
+    "phone": "263543",
+    "mobile": "",
+    "source_table": 3
+  },
+  {
+    "division": "Ratnagiri",
+    "kind": "depot",
+    "name": "Chiplun",
+    "std": "02355",
+    "phone": "252167",
+    "mobile": "",
+    "source_table": 3
+  },
+  {
+    "division": "Ratnagiri",
+    "kind": "depot",
+    "name": "Devrukh",
+    "std": "02354",
+    "phone": "260031",
+    "mobile": "",
+    "source_table": 3
+  },
+  {
+    "division": "Ratnagiri",
+    "kind": "depot",
+    "name": "Rajapur",
+    "std": "02353",
+    "phone": "222218",
+    "mobile": "",
+    "source_table": 3
+  },
+  {
+    "division": "Ratnagiri",
+    "kind": "depot",
+    "name": "Lanja",
+    "std": "02351",
+    "phone": "230171",
+    "mobile": "",
+    "source_table": 3
+  },
+  {
+    "division": "Ratnagiri",
+    "kind": "depot",
+    "name": "Mandangarh",
+    "std": "02350",
+    "phone": "225628",
+    "mobile": "",
+    "source_table": 3
+  },
+  {
+    "division": "Ratnagiri",
+    "kind": "depot",
+    "name": "Guhagar",
+    "std": "02359",
+    "phone": "240258",
+    "mobile": "",
+    "source_table": 3
+  },
+  {
+    "division": "Ratnagiri",
+    "kind": "bus_station",
+    "name": "Ratnagiri",
+    "std": "02352",
+    "phone": "222340",
+    "mobile": "",
+    "source_table": 3
+  },
+  {
+    "division": "Ratnagiri",
+    "kind": "bus_station",
+    "name": "Mandangarh",
+    "std": "02350",
+    "phone": "225226",
+    "mobile": "",
+    "source_table": 3
+  },
+  {
+    "division": "Ratnagiri",
+    "kind": "bus_station",
+    "name": "Dapoli",
+    "std": "02358",
+    "phone": "282003",
+    "mobile": "",
+    "source_table": 3
+  },
+  {
+    "division": "Ratnagiri",
+    "kind": "bus_station",
+    "name": "Khed",
+    "std": "02356",
+    "phone": "263026",
+    "mobile": "",
+    "source_table": 3
+  },
+  {
+    "division": "Ratnagiri",
+    "kind": "bus_station",
+    "name": "Chiplun",
+    "std": "02355",
+    "phone": "252003",
+    "mobile": "",
+    "source_table": 3
+  },
+  {
+    "division": "Ratnagiri",
+    "kind": "bus_station",
+    "name": "Guhagar",
+    "std": "02359",
+    "phone": "240226",
+    "mobile": "",
+    "source_table": 3
+  },
+  {
+    "division": "Ratnagiri",
+    "kind": "bus_station",
+    "name": "Lanja",
+    "std": "02351",
+    "phone": "230022",
+    "mobile": "",
+    "source_table": 3
+  },
+  {
+    "division": "Ratnagiri",
+    "kind": "bus_station",
+    "name": "Rajapur",
+    "std": "02353",
+    "phone": "222029",
+    "mobile": "",
+    "source_table": 3
+  },
+  {
+    "division": "Ratnagiri",
+    "kind": "bus_station",
+    "name": "Devrukh",
+    "std": "02354",
+    "phone": "260151",
+    "mobile": "",
+    "source_table": 3
+  },
+  {
+    "division": "Ratnagiri",
+    "kind": "bus_station",
+    "name": "Shivajinagar Chiplun",
+    "std": "02355",
+    "phone": "255331",
+    "mobile": "",
+    "source_table": 3
+  },
+  {
+    "division": "Ratnagiri",
+    "kind": "bus_station",
+    "name": "Rahatghad, Ratnagiri",
+    "std": "0235",
+    "phone": "227882",
+    "mobile": "",
+    "source_table": 3
+  },
+  {
+    "division": "Ratnagiri",
+    "kind": "bus_station",
+    "name": "Ratnagiri (Urban)",
+    "std": "02352",
+    "phone": "234430",
+    "mobile": "",
+    "source_table": 3
+  },
+  {
+    "division": "Ratnagiri",
+    "kind": "bus_station",
+    "name": "Sangameshwar",
+    "std": "02354",
+    "phone": "272031",
+    "mobile": "",
+    "source_table": 3
+  },
+  {
+    "division": "Ratnagiri",
+    "kind": "bus_station",
+    "name": "Sakhrapa",
+    "std": "02354",
+    "phone": "268231",
+    "mobile": "",
+    "source_table": 3
+  },
+  {
+    "division": "Ratnagiri",
+    "kind": "bus_station",
+    "name": "Ganapatipule",
+    "std": "02357",
+    "phone": "235241",
+    "mobile": "",
+    "source_table": 3
+  },
+  {
+    "division": "Ratnagiri",
+    "kind": "bus_station",
+    "name": "Makhjan",
+    "std": "02354",
+    "phone": "235259",
+    "mobile": "",
+    "source_table": 3
+  },
+  {
+    "division": "Ratnagiri",
+    "kind": "bus_station",
+    "name": "Pachal",
+    "std": "02353",
+    "phone": "223222",
+    "mobile": "",
+    "source_table": 3
+  },
+  {
+    "division": "Ratnagiri",
+    "kind": "bus_station",
+    "name": "Pavas",
+    "std": "02352",
+    "phone": "237242",
+    "mobile": "",
+    "source_table": 3
+  },
+  {
+    "division": "Ratnagiri",
+    "kind": "bus_station",
+    "name": "Pali",
+    "std": "02351",
+    "phone": "249222",
+    "mobile": "",
+    "source_table": 3
+  },
+  {
+    "division": "Sindhudurg",
+    "kind": "depot",
+    "name": "Savantwadi",
+    "std": "02363",
+    "phone": "272060",
+    "mobile": "",
+    "source_table": 4
+  },
+  {
+    "division": "Sindhudurg",
+    "kind": "depot",
+    "name": "Malvan",
+    "std": "02365",
+    "phone": "252228",
+    "mobile": "",
+    "source_table": 4
+  },
+  {
+    "division": "Sindhudurg",
+    "kind": "depot",
+    "name": "Kankavali",
+    "std": "02367",
+    "phone": "232043",
+    "mobile": "",
+    "source_table": 4
+  },
+  {
+    "division": "Sindhudurg",
+    "kind": "depot",
+    "name": "Devgarh",
+    "std": "02364",
+    "phone": "262203",
+    "mobile": "",
+    "source_table": 4
+  },
+  {
+    "division": "Sindhudurg",
+    "kind": "depot",
+    "name": "Vijaydurg",
+    "std": "02364",
+    "phone": "245235",
+    "mobile": "",
+    "source_table": 4
+  },
+  {
+    "division": "Sindhudurg",
+    "kind": "depot",
+    "name": "Kudal",
+    "std": "02362",
+    "phone": "222560",
+    "mobile": "",
+    "source_table": 4
+  },
+  {
+    "division": "Sindhudurg",
+    "kind": "depot",
+    "name": "Vengurla",
+    "std": "02366",
+    "phone": "262178",
+    "mobile": "",
+    "source_table": 4
+  },
+  {
+    "division": "Sindhudurg",
+    "kind": "bus_station",
+    "name": "Savantwadi",
+    "std": "02363",
+    "phone": "272060",
+    "mobile": "",
+    "source_table": 4
+  },
+  {
+    "division": "Sindhudurg",
+    "kind": "bus_station",
+    "name": "Malvan",
+    "std": "02365",
+    "phone": "252034",
+    "mobile": "",
+    "source_table": 4
+  },
+  {
+    "division": "Sindhudurg",
+    "kind": "bus_station",
+    "name": "Vijaydurg",
+    "std": "02364",
+    "phone": "245224",
+    "mobile": "",
+    "source_table": 4
+  },
+  {
+    "division": "Sindhudurg",
+    "kind": "bus_station",
+    "name": "Kankavali",
+    "std": "02367",
+    "phone": "232022",
+    "mobile": "",
+    "source_table": 4
+  },
+  {
+    "division": "Sindhudurg",
+    "kind": "bus_station",
+    "name": "Vengurla",
+    "std": "2366",
+    "phone": "262038",
+    "mobile": "",
+    "source_table": 4
+  },
+  {
+    "division": "Sindhudurg",
+    "kind": "bus_station",
+    "name": "Kudal",
+    "std": "02362",
+    "phone": "222422",
+    "mobile": "",
+    "source_table": 4
+  },
+  {
+    "division": "Sindhudurg",
+    "kind": "bus_station",
+    "name": "Devgarh",
+    "std": "02364",
+    "phone": "262228",
+    "mobile": "",
+    "source_table": 4
+  },
+  {
+    "division": "Sindhudurg",
+    "kind": "bus_station",
+    "name": "Shiroda",
+    "std": "02366",
+    "phone": "267236",
+    "mobile": "",
+    "source_table": 4
+  },
+  {
+    "division": "Sindhudurg",
+    "kind": "bus_station",
+    "name": "Kasala",
+    "std": "02362",
+    "phone": "234236",
+    "mobile": "",
+    "source_table": 4
+  },
+  {
+    "division": "Sindhudurg",
+    "kind": "bus_station",
+    "name": "Kharepatan",
+    "std": "02367",
+    "phone": "242237",
+    "mobile": "",
+    "source_table": 4
+  },
+  {
+    "division": "Sindhudurg",
+    "kind": "bus_station",
+    "name": "Vaibhavwadi",
+    "std": "02367",
+    "phone": "236226",
+    "mobile": "",
+    "source_table": 4
+  },
+  {
+    "division": "Sindhudurg",
+    "kind": "bus_station",
+    "name": "Fonda",
+    "std": "02367",
+    "phone": "245222",
+    "mobile": "",
+    "source_table": 4
+  },
+  {
+    "division": "Sindhudurg",
+    "kind": "bus_station",
+    "name": "Banda",
+    "std": "2363",
+    "phone": "270277",
+    "mobile": "",
+    "source_table": 4
+  },
+  {
+    "division": "Sindhudurg",
+    "kind": "bus_station",
+    "name": "Panji",
+    "std": "0832",
+    "phone": "2438253",
+    "mobile": "",
+    "source_table": 4
+  },
+  {
+    "division": "Sindhudurg",
+    "kind": "bus_station",
+    "name": "Talere",
+    "std": "02367",
+    "phone": "240222",
+    "mobile": "",
+    "source_table": 4
+  },
+  {
+    "division": "Sindhudurg",
+    "kind": "bus_station",
+    "name": "Dodamarg",
+    "std": "02363",
+    "phone": "256894",
+    "mobile": "",
+    "source_table": 4
+  },
+  {
+    "division": "Thane",
+    "kind": "bus_station",
+    "name": "Thane Central. Bus station",
+    "std": "22",
+    "phone": "25334884",
+    "mobile": "",
+    "source_table": 5
+  },
+  {
+    "division": "Thane",
+    "kind": "bus_station",
+    "name": "Vandana Cinema Thane",
+    "std": "22",
+    "phone": "25332504",
+    "mobile": "",
+    "source_table": 5
+  },
+  {
+    "division": "Thane",
+    "kind": "bus_station",
+    "name": "Thane Railway Station",
+    "std": "22",
+    "phone": "25332361",
+    "mobile": "",
+    "source_table": 5
+  },
+  {
+    "division": "Thane",
+    "kind": "bus_station",
+    "name": "Borivali Sukurwadi",
+    "std": "22",
+    "phone": "28931226",
+    "mobile": "",
+    "source_table": 5
+  },
+  {
+    "division": "Thane",
+    "kind": "bus_station",
+    "name": "Nancy Colony",
+    "std": "22",
+    "phone": "28972348",
+    "mobile": "",
+    "source_table": 5
+  },
+  {
+    "division": "Thane",
+    "kind": "bus_station",
+    "name": "Bhainder",
+    "std": "22",
+    "phone": "28192357",
+    "mobile": "",
+    "source_table": 5
+  },
+  {
+    "division": "Thane",
+    "kind": "bus_station",
+    "name": "Kalyan",
+    "std": "251",
+    "phone": "2315129",
+    "mobile": "",
+    "source_table": 5
+  },
+  {
+    "division": "Thane",
+    "kind": "bus_station",
+    "name": "Vithalwadi",
+    "std": "251",
+    "phone": "2360623",
+    "mobile": "",
+    "source_table": 5
+  },
+  {
+    "division": "Thane",
+    "kind": "bus_station",
+    "name": "Bhiwandi",
+    "std": "2522",
+    "phone": "254429",
+    "mobile": "",
+    "source_table": 5
+  },
+  {
+    "division": "Thane",
+    "kind": "bus_station",
+    "name": "Murbad",
+    "std": "2524",
+    "phone": "2222222",
+    "mobile": "",
+    "source_table": 5
+  },
+  {
+    "division": "Thane",
+    "kind": "bus_station",
+    "name": "wada",
+    "std": "2526",
+    "phone": "271428",
+    "mobile": "",
+    "source_table": 5
+  },
+  {
+    "division": "Thane",
+    "kind": "bus_station",
+    "name": "Shahapur",
+    "std": "2527",
+    "phone": "272070",
+    "mobile": "",
+    "source_table": 5
+  },
+  {
+    "division": "Thane",
+    "kind": "bus_station",
+    "name": "Dombivli",
+    "std": "251",
+    "phone": "2455311",
+    "mobile": "",
+    "source_table": 5
+  },
+  {
+    "division": "Thane",
+    "kind": "bus_station",
+    "name": "Dombivli Railway Sta.",
+    "std": "251",
+    "phone": "2447574",
+    "mobile": "",
+    "source_table": 5
+  },
+  {
+    "division": "Thane",
+    "kind": "bus_station",
+    "name": "Badlapur",
+    "std": "0251",
+    "phone": "2671532",
+    "mobile": "",
+    "source_table": 5
+  },
+  {
+    "division": "Thane",
+    "kind": "depot",
+    "name": "Thane 1",
+    "std": "022",
+    "phone": "25344163",
+    "mobile": "",
+    "source_table": 5
+  },
+  {
+    "division": "Thane",
+    "kind": "depot",
+    "name": "Thane 2",
+    "std": "022",
+    "phone": "25343402",
+    "mobile": "",
+    "source_table": 5
+  },
+  {
+    "division": "Thane",
+    "kind": "depot",
+    "name": "Bhiwandi",
+    "std": "02522",
+    "phone": "252791",
+    "mobile": "",
+    "source_table": 5
+  },
+  {
+    "division": "Thane",
+    "kind": "depot",
+    "name": "Kalyan",
+    "std": "0251",
+    "phone": "2314459",
+    "mobile": "",
+    "source_table": 5
+  },
+  {
+    "division": "Thane",
+    "kind": "depot",
+    "name": "Vithalwadi",
+    "std": "0251",
+    "phone": "2360644",
+    "mobile": "",
+    "source_table": 5
+  },
+  {
+    "division": "Thane",
+    "kind": "depot",
+    "name": "Shahapur",
+    "std": "02527",
+    "phone": "272028",
+    "mobile": "",
+    "source_table": 5
+  },
+  {
+    "division": "Thane",
+    "kind": "depot",
+    "name": "Murbad",
+    "std": "02524",
+    "phone": "222260",
+    "mobile": "",
+    "source_table": 5
+  },
+  {
+    "division": "Thane",
+    "kind": "depot",
+    "name": "Wada",
+    "std": "02526",
+    "phone": "271083",
+    "mobile": "",
+    "source_table": 5
+  },
+  {
+    "division": "Pune",
+    "kind": "bus_station",
+    "name": "Pune - Swargate",
+    "std": "020",
+    "phone": "24449980, 24441591, 24442860",
+    "mobile": "",
+    "source_table": 6
+  },
+  {
+    "division": "Pune",
+    "kind": "bus_station",
+    "name": "Junnar",
+    "std": "02132",
+    "phone": "222048",
+    "mobile": "",
+    "source_table": 6
+  },
+  {
+    "division": "Pune",
+    "kind": "bus_station",
+    "name": "shirur",
+    "std": "2138",
+    "phone": "222305",
+    "mobile": "",
+    "source_table": 6
+  },
+  {
+    "division": "Pune",
+    "kind": "bus_station",
+    "name": "Shivajinagar Pune",
+    "std": "020",
+    "phone": "25536970,",
+    "mobile": "",
+    "source_table": 6
+  },
+  {
+    "division": "Pune",
+    "kind": "bus_station",
+    "name": "Shivajinagar - Nashik Bus Stand",
+    "std": "020",
+    "phone": "25539455",
+    "mobile": "",
+    "source_table": 6
+  },
+  {
+    "division": "Pune",
+    "kind": "bus_station",
+    "name": "Pune Station",
+    "std": "020",
+    "phone": "26126218",
+    "mobile": "",
+    "source_table": 6
+  },
+  {
+    "division": "Pune",
+    "kind": "bus_station",
+    "name": "Pimpri Chinchwad",
+    "std": "020",
+    "phone": "27420300",
+    "mobile": "",
+    "source_table": 6
+  },
+  {
+    "division": "Pune",
+    "kind": "bus_station",
+    "name": "Rajgurunagar",
+    "std": "02135",
+    "phone": "222035",
+    "mobile": "",
+    "source_table": 6
+  },
+  {
+    "division": "Pune",
+    "kind": "bus_station",
+    "name": "Daund",
+    "std": "02117",
+    "phone": "262334",
+    "mobile": "",
+    "source_table": 6
+  },
+  {
+    "division": "Pune",
+    "kind": "bus_station",
+    "name": "Bhor",
+    "std": "02113",
+    "phone": "222535",
+    "mobile": "",
+    "source_table": 6
+  },
+  {
+    "division": "Pune",
+    "kind": "bus_station",
+    "name": "Baramati",
+    "std": "02112",
+    "phone": "222236",
+    "mobile": "",
+    "source_table": 6
+  },
+  {
+    "division": "Pune",
+    "kind": "bus_station",
+    "name": "Telegaon",
+    "std": "02114",
+    "phone": "222345",
+    "mobile": "",
+    "source_table": 6
+  },
+  {
+    "division": "Pune",
+    "kind": "bus_station",
+    "name": "Indapur",
+    "std": "02111",
+    "phone": "223125",
+    "mobile": "",
+    "source_table": 6
+  },
+  {
+    "division": "Pune",
+    "kind": "bus_station",
+    "name": "Narayangaon",
+    "std": "02132",
+    "phone": "242035",
+    "mobile": "",
+    "source_table": 6
+  },
+  {
+    "division": "Pune",
+    "kind": "bus_station",
+    "name": "Saswad",
+    "std": "02115",
+    "phone": "222335",
+    "mobile": "",
+    "source_table": 6
+  },
+  {
+    "division": "Pune",
+    "kind": "bus_station",
+    "name": "Pune Station - Shivneri",
+    "std": "020",
+    "phone": "26122591",
+    "mobile": "",
+    "source_table": 6
+  },
+  {
+    "division": "Pune",
+    "kind": "bus_station",
+    "name": "Walchandnagar",
+    "std": "02118",
+    "phone": "252258",
+    "mobile": "",
+    "source_table": 6
+  },
+  {
+    "division": "Pune",
+    "kind": "bus_station",
+    "name": "Nira",
+    "std": "02115",
+    "phone": "242404",
+    "mobile": "",
+    "source_table": 6
+  },
+  {
+    "division": "Pune",
+    "kind": "bus_station",
+    "name": "Alephata",
+    "std": "02132",
+    "phone": "263135",
+    "mobile": "",
+    "source_table": 6
+  },
+  {
+    "division": "Pune",
+    "kind": "bus_station",
+    "name": "Otur",
+    "std": "02132",
+    "phone": "264035",
+    "mobile": "",
+    "source_table": 6
+  },
+  {
+    "division": "Pune",
+    "kind": "bus_station",
+    "name": "Chakan",
+    "std": "02135",
+    "phone": "254688",
+    "mobile": "",
+    "source_table": 6
+  },
+  {
+    "division": "Pune",
+    "kind": "bus_station",
+    "name": "Ghodegaon",
+    "std": "02133",
+    "phone": "244135",
+    "mobile": "",
+    "source_table": 6
+  },
+  {
+    "division": "Pune",
+    "kind": "bus_station",
+    "name": "Manchar",
+    "std": "02133",
+    "phone": "223137",
+    "mobile": "",
+    "source_table": 6
+  },
+  {
+    "division": "Pune",
+    "kind": "bus_station",
+    "name": "Poud",
+    "std": "020",
+    "phone": "22943124",
+    "mobile": "",
+    "source_table": 6
+  },
+  {
+    "division": "Pune",
+    "kind": "bus_station",
+    "name": "Lonavala",
+    "std": "02114",
+    "phone": "273842",
+    "mobile": "",
+    "source_table": 6
+  },
+  {
+    "division": "Pune",
+    "kind": "bus_station",
+    "name": "Jejuri",
+    "std": "02115",
+    "phone": "253134",
+    "mobile": "",
+    "source_table": 6
+  },
+  {
+    "division": "Pune",
+    "kind": "bus_station",
+    "name": "Bhigwan",
+    "std": "02118",
+    "phone": "246013",
+    "mobile": "",
+    "source_table": 6
+  },
+  {
+    "division": "Pune",
+    "kind": "depot",
+    "name": "Swargate",
+    "std": "020",
+    "phone": "24442968",
+    "mobile": "",
+    "source_table": 6
+  },
+  {
+    "division": "Pune",
+    "kind": "depot",
+    "name": "Shivajinagar",
+    "std": "020",
+    "phone": "25827551",
+    "mobile": "",
+    "source_table": 6
+  },
+  {
+    "division": "Pune",
+    "kind": "depot",
+    "name": "Bhor",
+    "std": "02123",
+    "phone": "222607",
+    "mobile": "",
+    "source_table": 6
+  },
+  {
+    "division": "Pune",
+    "kind": "depot",
+    "name": "Baramati",
+    "std": "02112",
+    "phone": "222306",
+    "mobile": "",
+    "source_table": 6
+  },
+  {
+    "division": "Pune",
+    "kind": "depot",
+    "name": "Narayangaon",
+    "std": "02132",
+    "phone": "242084",
+    "mobile": "",
+    "source_table": 6
+  },
+  {
+    "division": "Pune",
+    "kind": "depot",
+    "name": "Shirur",
+    "std": "02138",
+    "phone": "222135",
+    "mobile": "",
+    "source_table": 6
+  },
+  {
+    "division": "Pune",
+    "kind": "depot",
+    "name": "Talegaon",
+    "std": "02114",
+    "phone": "222435",
+    "mobile": "",
+    "source_table": 6
+  },
+  {
+    "division": "Pune",
+    "kind": "depot",
+    "name": "Rajgurunagar",
+    "std": "02135",
+    "phone": "222044",
+    "mobile": "",
+    "source_table": 6
+  },
+  {
+    "division": "Pune",
+    "kind": "depot",
+    "name": "Indapur",
+    "std": "02111",
+    "phone": "233144",
+    "mobile": "",
+    "source_table": 6
+  },
+  {
+    "division": "Pune",
+    "kind": "depot",
+    "name": "Saswad",
+    "std": "02115",
+    "phone": "222415",
+    "mobile": "",
+    "source_table": 6
+  },
+  {
+    "division": "Pune",
+    "kind": "depot",
+    "name": "Daund",
+    "std": "02117",
+    "phone": "263334",
+    "mobile": "",
+    "source_table": 6
+  },
+  {
+    "division": "Pune",
+    "kind": "depot",
+    "name": "Pimpri - Chinchwad",
+    "std": "020",
+    "phone": "27420007",
+    "mobile": "",
+    "source_table": 6
+  },
+  {
+    "division": "Pune",
+    "kind": "depot",
+    "name": "Baramati MIDC",
+    "std": "02112",
+    "phone": "243055",
+    "mobile": "",
+    "source_table": 6
+  },
+  {
+    "division": "Pune",
+    "kind": "depot",
+    "name": "Manchar",
+    "std": "02133",
+    "phone": "223137",
+    "mobile": "",
+    "source_table": 6
+  },
+  {
+    "division": "Kolhapur",
+    "kind": "bus_station",
+    "name": "Kolhapur",
+    "std": "0231",
+    "phone": "2650620",
+    "mobile": "",
+    "source_table": 7
+  },
+  {
+    "division": "Kolhapur",
+    "kind": "bus_station",
+    "name": "Kolhapur-(Pune - Mumbai Station",
+    "std": "0231",
+    "phone": "2666674",
+    "mobile": "",
+    "source_table": 7
+  },
+  {
+    "division": "Kolhapur",
+    "kind": "bus_station",
+    "name": "Kolhapur Main Station",
+    "std": "0231",
+    "phone": "2652185",
+    "mobile": "",
+    "source_table": 7
+  },
+  {
+    "division": "Kolhapur",
+    "kind": "bus_station",
+    "name": "Sambajinagar",
+    "std": "0231",
+    "phone": "2621431",
+    "mobile": "",
+    "source_table": 7
+  },
+  {
+    "division": "Kolhapur",
+    "kind": "bus_station",
+    "name": "Rankala",
+    "std": "0231",
+    "phone": "2543330",
+    "mobile": "",
+    "source_table": 7
+  },
+  {
+    "division": "Kolhapur",
+    "kind": "bus_station",
+    "name": "Ichalkaranji",
+    "std": "0230",
+    "phone": "2432202",
+    "mobile": "",
+    "source_table": 7
+  },
+  {
+    "division": "Kolhapur",
+    "kind": "bus_station",
+    "name": "Gaganbawda",
+    "std": "02326",
+    "phone": "222011",
+    "mobile": "",
+    "source_table": 7
+  },
+  {
+    "division": "Kolhapur",
+    "kind": "bus_station",
+    "name": "Radhanagari",
+    "std": "02321",
+    "phone": "234024",
+    "mobile": "",
+    "source_table": 7
+  },
+  {
+    "division": "Kolhapur",
+    "kind": "bus_station",
+    "name": "Kagal",
+    "std": "02325",
+    "phone": "244064",
+    "mobile": "",
+    "source_table": 7
+  },
+  {
+    "division": "Kolhapur",
+    "kind": "bus_station",
+    "name": "Ajra",
+    "std": "02323",
+    "phone": "246140",
+    "mobile": "",
+    "source_table": 7
+  },
+  {
+    "division": "Kolhapur",
+    "kind": "bus_station",
+    "name": "Gadhingalj",
+    "std": "02327",
+    "phone": "222264",
+    "mobile": "",
+    "source_table": 7
+  },
+  {
+    "division": "Kolhapur",
+    "kind": "bus_station",
+    "name": "Gargoti",
+    "std": "02324",
+    "phone": "220022",
+    "mobile": "",
+    "source_table": 7
+  },
+  {
+    "division": "Kolhapur",
+    "kind": "bus_station",
+    "name": "Malkapur",
+    "std": "02329",
+    "phone": "224131",
+    "mobile": "",
+    "source_table": 7
+  },
+  {
+    "division": "Kolhapur",
+    "kind": "bus_station",
+    "name": "Chandgarh",
+    "std": "02320",
+    "phone": "224124",
+    "mobile": "",
+    "source_table": 7
+  },
+  {
+    "division": "Kolhapur",
+    "kind": "bus_station",
+    "name": "Kurundwad",
+    "std": "02322",
+    "phone": "244237",
+    "mobile": "",
+    "source_table": 7
+  },
+  {
+    "division": "Kolhapur",
+    "kind": "bus_station",
+    "name": "Nrisimhwadi",
+    "std": "02322",
+    "phone": "240103",
+    "mobile": "",
+    "source_table": 7
+  },
+  {
+    "division": "Kolhapur",
+    "kind": "bus_station",
+    "name": "Peth Vadgaon",
+    "std": "0230",
+    "phone": "2471054",
+    "mobile": "",
+    "source_table": 7
+  },
+  {
+    "division": "Kolhapur",
+    "kind": "depot",
+    "name": "Kolhapur",
+    "std": "023",
+    "phone": "2651447",
+    "mobile": "",
+    "source_table": 7
+  },
+  {
+    "division": "Kolhapur",
+    "kind": "depot",
+    "name": "Sambaji Nagar",
+    "std": "023",
+    "phone": "2651431",
+    "mobile": "",
+    "source_table": 7
+  },
+  {
+    "division": "Kolhapur",
+    "kind": "depot",
+    "name": "Ichalkaranji",
+    "std": "023",
+    "phone": "2432496",
+    "mobile": "",
+    "source_table": 7
+  },
+  {
+    "division": "Kolhapur",
+    "kind": "depot",
+    "name": "Gadhingalj",
+    "std": "02327",
+    "phone": "222306",
+    "mobile": "",
+    "source_table": 7
+  },
+  {
+    "division": "Kolhapur",
+    "kind": "depot",
+    "name": "Gargoti",
+    "std": "02324",
+    "phone": "220035",
+    "mobile": "",
+    "source_table": 7
+  },
+  {
+    "division": "Kolhapur",
+    "kind": "depot",
+    "name": "Malkapur",
+    "std": "02329",
+    "phone": "224153",
+    "mobile": "",
+    "source_table": 7
+  },
+  {
+    "division": "Kolhapur",
+    "kind": "depot",
+    "name": "Chandgarh",
+    "std": "02320",
+    "phone": "224132",
+    "mobile": "",
+    "source_table": 7
+  },
+  {
+    "division": "Kolhapur",
+    "kind": "depot",
+    "name": "Kurundwad",
+    "std": "02322",
+    "phone": "244203",
+    "mobile": "",
+    "source_table": 7
+  },
+  {
+    "division": "Kolhapur",
+    "kind": "depot",
+    "name": "Kagal",
+    "std": "02325",
+    "phone": "244076",
+    "mobile": "",
+    "source_table": 7
+  },
+  {
+    "division": "Kolhapur",
+    "kind": "depot",
+    "name": "Radhanagari",
+    "std": "02321",
+    "phone": "234038",
+    "mobile": "",
+    "source_table": 7
+  },
+  {
+    "division": "Kolhapur",
+    "kind": "depot",
+    "name": "Gaganbawda",
+    "std": "02326",
+    "phone": "222017",
+    "mobile": "",
+    "source_table": 7
+  },
+  {
+    "division": "Kolhapur",
+    "kind": "depot",
+    "name": "Ajra",
+    "std": "02323",
+    "phone": "246396",
+    "mobile": "",
+    "source_table": 7
+  },
+  {
+    "division": "Kolhapur",
+    "kind": "bus_station",
+    "name": "Recovery",
+    "std": "02328",
+    "phone": "235323",
+    "mobile": "",
+    "source_table": 7
+  },
+  {
+    "division": "Kolhapur",
+    "kind": "bus_station",
+    "name": "Jyotiba (Wadi Ratnagiri)",
+    "std": "02328",
+    "phone": "239024",
+    "mobile": "",
+    "source_table": 7
+  },
+  {
+    "division": "Kolhapur",
+    "kind": "bus_station",
+    "name": "Bangles",
+    "std": "0230",
+    "phone": "2483196",
+    "mobile": "",
+    "source_table": 7
+  },
+  {
+    "division": "Kolhapur",
+    "kind": "bus_station",
+    "name": "Bambwade",
+    "std": "02329",
+    "phone": "234433",
+    "mobile": "",
+    "source_table": 7
+  },
+  {
+    "division": "Kolhapur",
+    "kind": "bus_station",
+    "name": "Kodoli",
+    "std": "02328",
+    "phone": "224129",
+    "mobile": "",
+    "source_table": 7
+  },
+  {
+    "division": "Kolhapur",
+    "kind": "bus_station",
+    "name": "Murgood",
+    "std": "02325",
+    "phone": "264363",
+    "mobile": "",
+    "source_table": 7
+  },
+  {
+    "division": "Kolhapur",
+    "kind": "bus_station",
+    "name": "Elevation",
+    "std": "0230",
+    "phone": "2407119",
+    "mobile": "",
+    "source_table": 7
+  },
+  {
+    "division": "Kolhapur",
+    "kind": "bus_station",
+    "name": "Nrisimhwadi",
+    "std": "02322",
+    "phone": "240103",
+    "mobile": "",
+    "source_table": 7
+  },
+  {
+    "division": "Kolhapur",
+    "kind": "bus_station",
+    "name": "Jaisingpur",
+    "std": "02322",
+    "phone": "225311",
+    "mobile": "",
+    "source_table": 7
+  },
+  {
+    "division": "Solapur",
+    "kind": "bus_station",
+    "name": "Solapur",
+    "std": "0217",
+    "phone": "2733333",
+    "mobile": "",
+    "source_table": 8
+  },
+  {
+    "division": "Solapur",
+    "kind": "bus_station",
+    "name": "Karmala",
+    "std": "02182",
+    "phone": "220336",
+    "mobile": "",
+    "source_table": 8
+  },
+  {
+    "division": "Solapur",
+    "kind": "bus_station",
+    "name": "Reduce",
+    "std": "02183",
+    "phone": "234023",
+    "mobile": "",
+    "source_table": 8
+  },
+  {
+    "division": "Solapur",
+    "kind": "bus_station",
+    "name": "Barshi",
+    "std": "02184",
+    "phone": "222467",
+    "mobile": "",
+    "source_table": 8
+  },
+  {
+    "division": "Solapur",
+    "kind": "bus_station",
+    "name": "Mohol",
+    "std": "02189",
+    "phone": "232236",
+    "mobile": "",
+    "source_table": 8
+  },
+  {
+    "division": "Solapur",
+    "kind": "bus_station",
+    "name": "Pandharpur",
+    "std": "02186",
+    "phone": "223114",
+    "mobile": "",
+    "source_table": 8
+  },
+  {
+    "division": "Solapur",
+    "kind": "bus_station",
+    "name": "Malshiras",
+    "std": "02185",
+    "phone": "235034",
+    "mobile": "",
+    "source_table": 8
+  },
+  {
+    "division": "Solapur",
+    "kind": "bus_station",
+    "name": "Sangola",
+    "std": "02187",
+    "phone": "220120",
+    "mobile": "",
+    "source_table": 8
+  },
+  {
+    "division": "Solapur",
+    "kind": "bus_station",
+    "name": "Mangalwedha",
+    "std": "02188",
+    "phone": "220330",
+    "mobile": "",
+    "source_table": 8
+  },
+  {
+    "division": "Solapur",
+    "kind": "bus_station",
+    "name": "Kurduwadi",
+    "std": "02183",
+    "phone": "223268",
+    "mobile": "",
+    "source_table": 8
+  },
+  {
+    "division": "Solapur",
+    "kind": "bus_station",
+    "name": "Akkalkot",
+    "std": "02181",
+    "phone": "220232",
+    "mobile": "",
+    "source_table": 8
+  },
+  {
+    "division": "Solapur",
+    "kind": "bus_station",
+    "name": "Akluj",
+    "std": "02185",
+    "phone": "222230",
+    "mobile": "",
+    "source_table": 8
+  },
+  {
+    "division": "Solapur",
+    "kind": "bus_station",
+    "name": "Vairag",
+    "std": "02184",
+    "phone": "240434",
+    "mobile": "",
+    "source_table": 8
+  },
+  {
+    "division": "Solapur",
+    "kind": "bus_station",
+    "name": "Tembhurni",
+    "std": "02183",
+    "phone": "231236",
+    "mobile": "",
+    "source_table": 8
+  },
+  {
+    "division": "Solapur",
+    "kind": "bus_station",
+    "name": "Lemon",
+    "std": "02183",
+    "phone": "223224",
+    "mobile": "",
+    "source_table": 8
+  },
+  {
+    "division": "Solapur",
+    "kind": "bus_station",
+    "name": "Solapur Kumathenaka",
+    "std": "0217",
+    "phone": "2733346",
+    "mobile": "",
+    "source_table": 8
+  },
+  {
+    "division": "Solapur",
+    "kind": "bus_station",
+    "name": "Natepute",
+    "std": "02185",
+    "phone": "262420",
+    "mobile": "",
+    "source_table": 8
+  },
+  {
+    "division": "Solapur",
+    "kind": "bus_station",
+    "name": "Wagdari",
+    "std": "02181",
+    "phone": "260029",
+    "mobile": "",
+    "source_table": 8
+  },
+  {
+    "division": "Solapur",
+    "kind": "depot",
+    "name": "Solapur",
+    "std": "0217",
+    "phone": "2733343",
+    "mobile": "",
+    "source_table": 8
+  },
+  {
+    "division": "Solapur",
+    "kind": "depot",
+    "name": "Pandharpur",
+    "std": "02186",
+    "phone": "223178",
+    "mobile": "",
+    "source_table": 8
+  },
+  {
+    "division": "Solapur",
+    "kind": "depot",
+    "name": "Barshi",
+    "std": "02184",
+    "phone": "223167",
+    "mobile": "",
+    "source_table": 8
+  },
+  {
+    "division": "Solapur",
+    "kind": "depot",
+    "name": "Akkalkot",
+    "std": "02181",
+    "phone": "220216",
+    "mobile": "",
+    "source_table": 8
+  },
+  {
+    "division": "Solapur",
+    "kind": "depot",
+    "name": "Akluj",
+    "std": "02185",
+    "phone": "222230",
+    "mobile": "",
+    "source_table": 8
+  },
+  {
+    "division": "Solapur",
+    "kind": "depot",
+    "name": "Karmala",
+    "std": "02182",
+    "phone": "220588",
+    "mobile": "",
+    "source_table": 8
+  },
+  {
+    "division": "Solapur",
+    "kind": "depot",
+    "name": "Sangola",
+    "std": "02187",
+    "phone": "220111",
+    "mobile": "",
+    "source_table": 8
+  },
+  {
+    "division": "Solapur",
+    "kind": "depot",
+    "name": "Kurduwadi",
+    "std": "02183",
+    "phone": "223218",
+    "mobile": "",
+    "source_table": 8
+  },
+  {
+    "division": "Solapur",
+    "kind": "depot",
+    "name": "Mangalwedha",
+    "std": "02188",
+    "phone": "220328",
+    "mobile": "",
+    "source_table": 8
+  },
+  {
+    "division": "Satara",
+    "kind": "bus_station",
+    "name": "Satara",
+    "std": "02162",
+    "phone": "234567",
+    "mobile": "",
+    "source_table": 9
+  },
+  {
+    "division": "Satara",
+    "kind": "bus_station",
+    "name": "Satara",
+    "std": "02163",
+    "phone": "227234",
+    "mobile": "",
+    "source_table": 9
+  },
+  {
+    "division": "Satara",
+    "kind": "bus_station",
+    "name": "Satara Main Station'",
+    "std": "02162",
+    "phone": "230487",
+    "mobile": "",
+    "source_table": 9
+  },
+  {
+    "division": "Satara",
+    "kind": "bus_station",
+    "name": "Rajwada",
+    "std": "0162",
+    "phone": "281577",
+    "mobile": "",
+    "source_table": 9
+  },
+  {
+    "division": "Satara",
+    "kind": "bus_station",
+    "name": "Mahabaleshwar",
+    "std": "0168",
+    "phone": "260254",
+    "mobile": "",
+    "source_table": 9
+  },
+  {
+    "division": "Satara",
+    "kind": "bus_station",
+    "name": "Wai",
+    "std": "0167",
+    "phone": "220001",
+    "mobile": "",
+    "source_table": 9
+  },
+  {
+    "division": "Satara",
+    "kind": "bus_station",
+    "name": "Phaltan",
+    "std": "0166",
+    "phone": "222227",
+    "mobile": "",
+    "source_table": 9
+  },
+  {
+    "division": "Satara",
+    "kind": "bus_station",
+    "name": "Koregaon",
+    "std": "0163",
+    "phone": "220232",
+    "mobile": "",
+    "source_table": 9
+  },
+  {
+    "division": "Satara",
+    "kind": "bus_station",
+    "name": "Karad",
+    "std": "0164",
+    "phone": "222278",
+    "mobile": "",
+    "source_table": 9
+  },
+  {
+    "division": "Satara",
+    "kind": "bus_station",
+    "name": "Patan",
+    "std": "0372",
+    "phone": "283032",
+    "mobile": "",
+    "source_table": 9
+  },
+  {
+    "division": "Satara",
+    "kind": "bus_station",
+    "name": "Dahivadi",
+    "std": "02165",
+    "phone": "220235",
+    "mobile": "",
+    "source_table": 9
+  },
+  {
+    "division": "Satara",
+    "kind": "bus_station",
+    "name": "Medha",
+    "std": "0378",
+    "phone": "285260",
+    "mobile": "",
+    "source_table": 9
+  },
+  {
+    "division": "Satara",
+    "kind": "bus_station",
+    "name": "Pargaon Khandala",
+    "std": "0169",
+    "phone": "252135",
+    "mobile": "",
+    "source_table": 9
+  },
+  {
+    "division": "Satara",
+    "kind": "bus_station",
+    "name": "wadoo",
+    "std": "0161",
+    "phone": "231235",
+    "mobile": "",
+    "source_table": 9
+  },
+  {
+    "division": "Satara",
+    "kind": "bus_station",
+    "name": "Koregaon old",
+    "std": "0163",
+    "phone": "220721",
+    "mobile": "",
+    "source_table": 9
+  },
+  {
+    "division": "Satara",
+    "kind": "bus_station",
+    "name": "Lonand",
+    "std": "0169",
+    "phone": "225028",
+    "mobile": "",
+    "source_table": 9
+  },
+  {
+    "division": "Satara",
+    "kind": "bus_station",
+    "name": "umbraj",
+    "std": "0164",
+    "phone": "264030",
+    "mobile": "",
+    "source_table": 9
+  },
+  {
+    "division": "Satara",
+    "kind": "bus_station",
+    "name": "Satararoad",
+    "std": "0371",
+    "phone": "227234",
+    "mobile": "",
+    "source_table": 9
+  },
+  {
+    "division": "Satara",
+    "kind": "bus_station",
+    "name": "Rahimatpur",
+    "std": "02163",
+    "phone": "230232",
+    "mobile": "",
+    "source_table": 9
+  },
+  {
+    "division": "Satara",
+    "kind": "bus_station",
+    "name": "Tarley",
+    "std": "02372",
+    "phone": "266661",
+    "mobile": "",
+    "source_table": 9
+  },
+  {
+    "division": "Satara",
+    "kind": "bus_station",
+    "name": "Koynanagar",
+    "std": "02372",
+    "phone": "284423",
+    "mobile": "",
+    "source_table": 9
+  },
+  {
+    "division": "Satara",
+    "kind": "bus_station",
+    "name": "Wathar",
+    "std": "02371",
+    "phone": "252001",
+    "mobile": "",
+    "source_table": 9
+  },
+  {
+    "division": "Satara",
+    "kind": "bus_station",
+    "name": "Pachagani",
+    "std": "02168",
+    "phone": "240230",
+    "mobile": "",
+    "source_table": 9
+  },
+  {
+    "division": "Satara",
+    "kind": "bus_station",
+    "name": "Bhuinj",
+    "std": "02167",
+    "phone": "285235",
+    "mobile": "",
+    "source_table": 9
+  },
+  {
+    "division": "Satara",
+    "kind": "bus_station",
+    "name": "Dhebewadi",
+    "std": "02372",
+    "phone": "258258",
+    "mobile": "",
+    "source_table": 9
+  },
+  {
+    "division": "Satara",
+    "kind": "bus_station",
+    "name": "Mhaswad",
+    "std": "02165",
+    "phone": "270222",
+    "mobile": "",
+    "source_table": 9
+  },
+  {
+    "division": "Satara",
+    "kind": "bus_station",
+    "name": "Aundh",
+    "std": "02161",
+    "phone": "262287",
+    "mobile": "",
+    "source_table": 9
+  },
+  {
+    "division": "Satara",
+    "kind": "bus_station",
+    "name": "Maini",
+    "std": "02161",
+    "phone": "270235",
+    "mobile": "",
+    "source_table": 9
+  },
+  {
+    "division": "Satara",
+    "kind": "bus_station",
+    "name": "Pusesavali",
+    "std": "02161",
+    "phone": "248236",
+    "mobile": "",
+    "source_table": 9
+  },
+  {
+    "division": "Satara",
+    "kind": "bus_station",
+    "name": "Pusegaon",
+    "std": "02375",
+    "phone": "260257",
+    "mobile": "",
+    "source_table": 9
+  },
+  {
+    "division": "Satara",
+    "kind": "bus_station",
+    "name": "Kashil",
+    "std": "02162",
+    "phone": "260040",
+    "mobile": "",
+    "source_table": 9
+  },
+  {
+    "division": "Satara",
+    "kind": "bus_station",
+    "name": "Shirwal",
+    "std": "02169",
+    "phone": "244135",
+    "mobile": "",
+    "source_table": 9
+  },
+  {
+    "division": "Satara",
+    "kind": "bus_station",
+    "name": "Masoor",
+    "std": "02164",
+    "phone": "253100",
+    "mobile": "",
+    "source_table": 9
+  },
+  {
+    "division": "Satara",
+    "kind": "bus_station",
+    "name": "Shingnapur",
+    "std": "02165",
+    "phone": "285318",
+    "mobile": "",
+    "source_table": 9
+  },
+  {
+    "division": "Satara",
+    "kind": "bus_station",
+    "name": "Gwalior Lodge, Mahabaleshwar",
+    "std": "02168",
+    "phone": "260203",
+    "mobile": "",
+    "source_table": 9
+  },
+  {
+    "division": "Satara",
+    "kind": "depot",
+    "name": "Satara",
+    "std": "02162",
+    "phone": "230064",
+    "mobile": "",
+    "source_table": 9
+  },
+  {
+    "division": "Satara",
+    "kind": "depot",
+    "name": "Karad",
+    "std": "02164",
+    "phone": "222563",
+    "mobile": "",
+    "source_table": 9
+  },
+  {
+    "division": "Satara",
+    "kind": "depot",
+    "name": "Koregaon",
+    "std": "02163",
+    "phone": "220221",
+    "mobile": "",
+    "source_table": 9
+  },
+  {
+    "division": "Satara",
+    "kind": "depot",
+    "name": "Phaltan",
+    "std": "02166",
+    "phone": "222379",
+    "mobile": "",
+    "source_table": 9
+  },
+  {
+    "division": "Satara",
+    "kind": "depot",
+    "name": "Wai",
+    "std": "02167",
+    "phone": "220680",
+    "mobile": "",
+    "source_table": 9
+  },
+  {
+    "division": "Satara",
+    "kind": "depot",
+    "name": "Patan",
+    "std": "02372",
+    "phone": "283036",
+    "mobile": "",
+    "source_table": 9
+  },
+  {
+    "division": "Satara",
+    "kind": "depot",
+    "name": "Dahivadi",
+    "std": "02165",
+    "phone": "220248",
+    "mobile": "",
+    "source_table": 9
+  },
+  {
+    "division": "Satara",
+    "kind": "depot",
+    "name": "Mahabaleshwar",
+    "std": "02168",
+    "phone": "260485",
+    "mobile": "",
+    "source_table": 9
+  },
+  {
+    "division": "Satara",
+    "kind": "depot",
+    "name": "Medha",
+    "std": "02378",
+    "phone": "285259",
+    "mobile": "",
+    "source_table": 9
+  },
+  {
+    "division": "Satara",
+    "kind": "depot",
+    "name": "Pargaon Khandala",
+    "std": "02169",
+    "phone": "252245",
+    "mobile": "",
+    "source_table": 9
+  },
+  {
+    "division": "Satara",
+    "kind": "depot",
+    "name": "wadooj",
+    "std": "02161",
+    "phone": "231070",
+    "mobile": "",
+    "source_table": 9
+  },
+  {
+    "division": "Sangli",
+    "kind": "bus_station",
+    "name": "Sangli",
+    "std": "0233",
+    "phone": "2531127",
+    "mobile": "",
+    "source_table": 10
+  },
+  {
+    "division": "Sangli",
+    "kind": "bus_station",
+    "name": "Shirala",
+    "std": "02345",
+    "phone": "272139",
+    "mobile": "",
+    "source_table": 10
+  },
+  {
+    "division": "Sangli",
+    "kind": "bus_station",
+    "name": "Khanapur",
+    "std": "02347",
+    "phone": "257003",
+    "mobile": "",
+    "source_table": 10
+  },
+  {
+    "division": "Sangli",
+    "kind": "bus_station",
+    "name": "Atpadi",
+    "std": "02343",
+    "phone": "221622",
+    "mobile": "",
+    "source_table": 10
+  },
+  {
+    "division": "Sangli",
+    "kind": "bus_station",
+    "name": "Tasgaon",
+    "std": "02346",
+    "phone": "240636",
+    "mobile": "",
+    "source_table": 10
+  },
+  {
+    "division": "Sangli",
+    "kind": "bus_station",
+    "name": "Miraj",
+    "std": "0233",
+    "phone": "2222329",
+    "mobile": "",
+    "source_table": 10
+  },
+  {
+    "division": "Sangli",
+    "kind": "bus_station",
+    "name": "Miraj City Transport",
+    "std": "0233",
+    "phone": "2222371",
+    "mobile": "",
+    "source_table": 10
+  },
+  {
+    "division": "Sangli",
+    "kind": "bus_station",
+    "name": "Kavate mahakal",
+    "std": "02341",
+    "phone": "222044",
+    "mobile": "",
+    "source_table": 10
+  },
+  {
+    "division": "Sangli",
+    "kind": "bus_station",
+    "name": "Jat",
+    "std": "02344",
+    "phone": "246228",
+    "mobile": "",
+    "source_table": 10
+  },
+  {
+    "division": "Sangli",
+    "kind": "bus_station",
+    "name": "Vita",
+    "std": "02347",
+    "phone": "272064",
+    "mobile": "",
+    "source_table": 10
+  },
+  {
+    "division": "Sangli",
+    "kind": "bus_station",
+    "name": "Islampur",
+    "std": "02342",
+    "phone": "224028",
+    "mobile": "",
+    "source_table": 10
+  },
+  {
+    "division": "Sangli",
+    "kind": "bus_station",
+    "name": "Ashta",
+    "std": "02342",
+    "phone": "242034",
+    "mobile": "",
+    "source_table": 10
+  },
+  {
+    "division": "Sangli",
+    "kind": "bus_station",
+    "name": "Kasegaon",
+    "std": "02342",
+    "phone": "239770",
+    "mobile": "",
+    "source_table": 10
+  },
+  {
+    "division": "Sangli",
+    "kind": "bus_station",
+    "name": "Pslus",
+    "std": "02346",
+    "phone": "228055",
+    "mobile": "",
+    "source_table": 10
+  },
+  {
+    "division": "Sangli",
+    "kind": "bus_station",
+    "name": "Kudal",
+    "std": "02346",
+    "phone": "271166",
+    "mobile": "",
+    "source_table": 10
+  },
+  {
+    "division": "Sangli",
+    "kind": "bus_station",
+    "name": "Kadegaon",
+    "std": "02347",
+    "phone": "243111",
+    "mobile": "",
+    "source_table": 10
+  },
+  {
+    "division": "Sangli",
+    "kind": "bus_station",
+    "name": "Khanapur",
+    "std": "02347",
+    "phone": "257007",
+    "mobile": "",
+    "source_table": 10
+  },
+  {
+    "division": "Sangli",
+    "kind": "depot",
+    "name": "Sangli",
+    "std": "0233",
+    "phone": "2530649",
+    "mobile": "",
+    "source_table": 10
+  },
+  {
+    "division": "Sangli",
+    "kind": "depot",
+    "name": "Miraj",
+    "std": "0233",
+    "phone": "2222329",
+    "mobile": "",
+    "source_table": 10
+  },
+  {
+    "division": "Sangli",
+    "kind": "depot",
+    "name": "Islampur",
+    "std": "02342",
+    "phone": "224110",
+    "mobile": "",
+    "source_table": 10
+  },
+  {
+    "division": "Sangli",
+    "kind": "depot",
+    "name": "Vita",
+    "std": "02347",
+    "phone": "272022",
+    "mobile": "",
+    "source_table": 10
+  },
+  {
+    "division": "Sangli",
+    "kind": "depot",
+    "name": "Tasgaon",
+    "std": "02346",
+    "phone": "250671",
+    "mobile": "",
+    "source_table": 10
+  },
+  {
+    "division": "Sangli",
+    "kind": "depot",
+    "name": "Atpadi",
+    "std": "02343",
+    "phone": "221830",
+    "mobile": "",
+    "source_table": 10
+  },
+  {
+    "division": "Sangli",
+    "kind": "depot",
+    "name": "Jat",
+    "std": "02344",
+    "phone": "246249",
+    "mobile": "",
+    "source_table": 10
+  },
+  {
+    "division": "Sangli",
+    "kind": "depot",
+    "name": "Kavate Mahakal",
+    "std": "02341",
+    "phone": "222055",
+    "mobile": "",
+    "source_table": 10
+  },
+  {
+    "division": "Sangli",
+    "kind": "depot",
+    "name": "Shirala",
+    "std": "02345",
+    "phone": "272218",
+    "mobile": "",
+    "source_table": 10
+  },
+  {
+    "division": "Sangli",
+    "kind": "depot",
+    "name": "Palus",
+    "std": "02346",
+    "phone": "228055",
+    "mobile": "",
+    "source_table": 10
+  },
+  {
+    "division": "Ahilyanagar",
+    "kind": "bus_station",
+    "name": "अहमदपूर माळीवाडा",
+    "std": "0241",
+    "phone": "2416612",
+    "mobile": "",
+    "source_table": 11
+  },
+  {
+    "division": "Ahilyanagar",
+    "kind": "bus_station",
+    "name": "अहिल्यानगर तारकपूर",
+    "std": "0241",
+    "phone": "2416611",
+    "mobile": "",
+    "source_table": 11
+  },
+  {
+    "division": "Ahilyanagar",
+    "kind": "bus_station",
+    "name": "अहिल्यानगर - ३",
+    "std": "0241",
+    "phone": "2416613",
+    "mobile": "",
+    "source_table": 11
+  },
+  {
+    "division": "Ahilyanagar",
+    "kind": "bus_station",
+    "name": "अकोले",
+    "std": "02424",
+    "phone": "221224",
+    "mobile": "",
+    "source_table": 11
+  },
+  {
+    "division": "Ahilyanagar",
+    "kind": "bus_station",
+    "name": "संगमनेर",
+    "std": "02425",
+    "phone": "223304",
+    "mobile": "",
+    "source_table": 11
+  },
+  {
+    "division": "Ahilyanagar",
+    "kind": "bus_station",
+    "name": "कोपरगाव",
+    "std": "02423",
+    "phone": "222258",
+    "mobile": "",
+    "source_table": 11
+  },
+  {
+    "division": "Ahilyanagar",
+    "kind": "bus_station",
+    "name": "राहाता",
+    "std": "02423",
+    "phone": "242228",
+    "mobile": "",
+    "source_table": 11
+  },
+  {
+    "division": "Ahilyanagar",
+    "kind": "bus_station",
+    "name": "राजूर",
+    "std": "02424",
+    "phone": "251045",
+    "mobile": "",
+    "source_table": 11
+  },
+  {
+    "division": "Ahilyanagar",
+    "kind": "bus_station",
+    "name": "कोल्हार",
+    "std": "02422",
+    "phone": "252635",
+    "mobile": "",
+    "source_table": 11
+  },
+  {
+    "division": "Ahilyanagar",
+    "kind": "bus_station",
+    "name": "श्रीरामपूर",
+    "std": "02422",
+    "phone": "222238",
+    "mobile": "",
+    "source_table": 11
+  },
+  {
+    "division": "Ahilyanagar",
+    "kind": "bus_station",
+    "name": "नेवासा",
+    "std": "02427",
+    "phone": "241230",
+    "mobile": "",
+    "source_table": 11
+  },
+  {
+    "division": "Ahilyanagar",
+    "kind": "bus_station",
+    "name": "शेवगाव",
+    "std": "02429",
+    "phone": "221206",
+    "mobile": "",
+    "source_table": 11
+  },
+  {
+    "division": "Ahilyanagar",
+    "kind": "bus_station",
+    "name": "पाथर्डी",
+    "std": "02428",
+    "phone": "222331",
+    "mobile": "",
+    "source_table": 11
+  },
+  {
+    "division": "Ahilyanagar",
+    "kind": "bus_station",
+    "name": "बाभळेश्वर",
+    "std": "02422",
+    "phone": "252233",
+    "mobile": "",
+    "source_table": 11
+  },
+  {
+    "division": "Ahilyanagar",
+    "kind": "bus_station",
+    "name": "शिर्डी",
+    "std": "02423",
+    "phone": "255222",
+    "mobile": "",
+    "source_table": 11
+  },
+  {
+    "division": "Ahilyanagar",
+    "kind": "bus_station",
+    "name": "राहुरी",
+    "std": "02426",
+    "phone": "232431",
+    "mobile": "",
+    "source_table": 11
+  },
+  {
+    "division": "Ahilyanagar",
+    "kind": "bus_station",
+    "name": "लोणी",
+    "std": "02422",
+    "phone": "273445",
+    "mobile": "",
+    "source_table": 11
+  },
+  {
+    "division": "Ahilyanagar",
+    "kind": "bus_station",
+    "name": "पारनेर",
+    "std": "02488",
+    "phone": "221522",
+    "mobile": "",
+    "source_table": 11
+  },
+  {
+    "division": "Ahilyanagar",
+    "kind": "bus_station",
+    "name": "श्रीगोंदा",
+    "std": "02487",
+    "phone": "222334",
+    "mobile": "",
+    "source_table": 11
+  },
+  {
+    "division": "Ahilyanagar",
+    "kind": "bus_station",
+    "name": "कर्जत",
+    "std": "02489",
+    "phone": "222322",
+    "mobile": "",
+    "source_table": 11
+  },
+  {
+    "division": "Ahilyanagar",
+    "kind": "bus_station",
+    "name": "बेलापूर",
+    "std": "02422",
+    "phone": "23412",
+    "mobile": "",
+    "source_table": 11
+  },
+  {
+    "division": "Ahilyanagar",
+    "kind": "bus_station",
+    "name": "खर्डा",
+    "std": "02421",
+    "phone": "240246",
+    "mobile": "",
+    "source_table": 11
+  },
+  {
+    "division": "Ahilyanagar",
+    "kind": "bus_station",
+    "name": "जामखेड",
+    "std": "02421",
+    "phone": "221022",
+    "mobile": "",
+    "source_table": 11
+  },
+  {
+    "division": "Ahilyanagar",
+    "kind": "bus_station",
+    "name": "सुपा",
+    "std": "02488",
+    "phone": "243249",
+    "mobile": "",
+    "source_table": 11
+  },
+  {
+    "division": "Ahilyanagar",
+    "kind": "bus_station",
+    "name": "वाभोरी",
+    "std": "02426",
+    "phone": "272568",
+    "mobile": "",
+    "source_table": 11
+  },
+  {
+    "division": "Ahilyanagar",
+    "kind": "bus_station",
+    "name": "मिरजगाव",
+    "std": "02489",
+    "phone": "263256",
+    "mobile": "",
+    "source_table": 11
+  },
+  {
+    "division": "Ahilyanagar",
+    "kind": "depot",
+    "name": "तारकपूर",
+    "std": "0241",
+    "phone": "2416610",
+    "mobile": "",
+    "source_table": 11
+  },
+  {
+    "division": "Ahilyanagar",
+    "kind": "depot",
+    "name": "कोपरगाव",
+    "std": "02423",
+    "phone": "223243",
+    "mobile": "",
+    "source_table": 11
+  },
+  {
+    "division": "Ahilyanagar",
+    "kind": "depot",
+    "name": "श्रीरामपूर",
+    "std": "02422",
+    "phone": "222442",
+    "mobile": "",
+    "source_table": 11
+  },
+  {
+    "division": "Ahilyanagar",
+    "kind": "depot",
+    "name": "संगमनेर",
+    "std": "02425",
+    "phone": "225296",
+    "mobile": "",
+    "source_table": 11
+  },
+  {
+    "division": "Ahilyanagar",
+    "kind": "depot",
+    "name": "शेवगाव",
+    "std": "02429",
+    "phone": "221222",
+    "mobile": "",
+    "source_table": 11
+  },
+  {
+    "division": "Ahilyanagar",
+    "kind": "depot",
+    "name": "जामखेड",
+    "std": "02421",
+    "phone": "221049",
+    "mobile": "",
+    "source_table": 11
+  },
+  {
+    "division": "Ahilyanagar",
+    "kind": "depot",
+    "name": "श्रीगोंदा",
+    "std": "02487",
+    "phone": "222352",
+    "mobile": "",
+    "source_table": 11
+  },
+  {
+    "division": "Ahilyanagar",
+    "kind": "depot",
+    "name": "पारनेर",
+    "std": "02488",
+    "phone": "221534",
+    "mobile": "",
+    "source_table": 11
+  },
+  {
+    "division": "Ahilyanagar",
+    "kind": "depot",
+    "name": "नेवासा",
+    "std": "02427",
+    "phone": "241260",
+    "mobile": "",
+    "source_table": 11
+  },
+  {
+    "division": "Ahilyanagar",
+    "kind": "depot",
+    "name": "पाथर्डी",
+    "std": "02428",
+    "phone": "222312",
+    "mobile": "",
+    "source_table": 11
+  },
+  {
+    "division": "Ahilyanagar",
+    "kind": "depot",
+    "name": "अकोले",
+    "std": "02424",
+    "phone": "221226",
+    "mobile": "",
+    "source_table": 11
+  },
+  {
+    "division": "Dhule",
+    "kind": "bus_station",
+    "name": "धुळे",
+    "std": "02562",
+    "phone": "235375",
+    "mobile": "",
+    "source_table": 12
+  },
+  {
+    "division": "Dhule",
+    "kind": "bus_station",
+    "name": "शिरपूर",
+    "std": "02563",
+    "phone": "255017",
+    "mobile": "",
+    "source_table": 12
+  },
+  {
+    "division": "Dhule",
+    "kind": "bus_station",
+    "name": "अक्कलकुवा",
+    "std": "02567",
+    "phone": "252254",
+    "mobile": "",
+    "source_table": 12
+  },
+  {
+    "division": "Dhule",
+    "kind": "bus_station",
+    "name": "साक्री",
+    "std": "02568",
+    "phone": "242202",
+    "mobile": "",
+    "source_table": 12
+  },
+  {
+    "division": "Dhule",
+    "kind": "bus_station",
+    "name": "शहादा",
+    "std": "02565",
+    "phone": "223222",
+    "mobile": "",
+    "source_table": 12
+  },
+  {
+    "division": "Dhule",
+    "kind": "bus_station",
+    "name": "नंदुरबार",
+    "std": "02564",
+    "phone": "222255",
+    "mobile": "",
+    "source_table": 12
+  },
+  {
+    "division": "Dhule",
+    "kind": "bus_station",
+    "name": "शिंदखेडा",
+    "std": "02566",
+    "phone": "222255",
+    "mobile": "",
+    "source_table": 12
+  },
+  {
+    "division": "Dhule",
+    "kind": "bus_station",
+    "name": "नावापुर",
+    "std": "02569",
+    "phone": "250058",
+    "mobile": "",
+    "source_table": 12
+  },
+  {
+    "division": "Dhule",
+    "kind": "bus_station",
+    "name": "दोंडाइचा",
+    "std": "02566",
+    "phone": "244503",
+    "mobile": "",
+    "source_table": 12
+  },
+  {
+    "division": "Dhule",
+    "kind": "bus_station",
+    "name": "पिंपळनेर",
+    "std": "02561",
+    "phone": "223040",
+    "mobile": "",
+    "source_table": 12
+  },
+  {
+    "division": "Dhule",
+    "kind": "bus_station",
+    "name": "तळोजा",
+    "std": "02567",
+    "phone": "232236",
+    "mobile": "",
+    "source_table": 12
+  },
+  {
+    "division": "Dhule",
+    "kind": "depot",
+    "name": "धुळे",
+    "std": "02562",
+    "phone": "235317",
+    "mobile": "",
+    "source_table": 12
+  },
+  {
+    "division": "Dhule",
+    "kind": "depot",
+    "name": "नंदुरबार",
+    "std": "02564",
+    "phone": "222495",
+    "mobile": "",
+    "source_table": 12
+  },
+  {
+    "division": "Dhule",
+    "kind": "depot",
+    "name": "शिरपूर",
+    "std": "02563",
+    "phone": "255068",
+    "mobile": "",
+    "source_table": 12
+  },
+  {
+    "division": "Dhule",
+    "kind": "depot",
+    "name": "शहादा",
+    "std": "02565",
+    "phone": "223731",
+    "mobile": "",
+    "source_table": 12
+  },
+  {
+    "division": "Dhule",
+    "kind": "depot",
+    "name": "साक्री",
+    "std": "02568",
+    "phone": "242303",
+    "mobile": "",
+    "source_table": 12
+  },
+  {
+    "division": "Dhule",
+    "kind": "depot",
+    "name": "शिंदखेडा",
+    "std": "02566",
+    "phone": "222218",
+    "mobile": "",
+    "source_table": 12
+  },
+  {
+    "division": "Dhule",
+    "kind": "depot",
+    "name": "अक्कलकुवा",
+    "std": "02567",
+    "phone": "252245",
+    "mobile": "",
+    "source_table": 12
+  },
+  {
+    "division": "Dhule",
+    "kind": "depot",
+    "name": "नवापुर",
+    "std": "02569",
+    "phone": "250129",
+    "mobile": "",
+    "source_table": 12
+  },
+  {
+    "division": "Dhule",
+    "kind": "depot",
+    "name": "दोंडाइचा",
+    "std": "02566",
+    "phone": "244095",
+    "mobile": "",
+    "source_table": 12
+  },
+  {
+    "division": "Jalgaon",
+    "kind": "bus_station",
+    "name": "जळगाव",
+    "std": "0257",
+    "phone": "2229774",
+    "mobile": "",
+    "source_table": 13
+  },
+  {
+    "division": "Jalgaon",
+    "kind": "bus_station",
+    "name": "चोपडा",
+    "std": "02586",
+    "phone": "222027",
+    "mobile": "",
+    "source_table": 13
+  },
+  {
+    "division": "Jalgaon",
+    "kind": "bus_station",
+    "name": "यावल",
+    "std": "02585",
+    "phone": "261227",
+    "mobile": "",
+    "source_table": 13
+  },
+  {
+    "division": "Jalgaon",
+    "kind": "bus_station",
+    "name": "रावेर",
+    "std": "02584",
+    "phone": "250242",
+    "mobile": "",
+    "source_table": 13
+  },
+  {
+    "division": "Jalgaon",
+    "kind": "bus_station",
+    "name": "मुक्ताईनगर",
+    "std": "02583",
+    "phone": "222225",
+    "mobile": "",
+    "source_table": 13
+  },
+  {
+    "division": "Jalgaon",
+    "kind": "bus_station",
+    "name": "भुसावळ",
+    "std": "02582",
+    "phone": "222589",
+    "mobile": "",
+    "source_table": 13
+  },
+  {
+    "division": "Jalgaon",
+    "kind": "bus_station",
+    "name": "अमळनेर",
+    "std": "02587",
+    "phone": "222019",
+    "mobile": "",
+    "source_table": 13
+  },
+  {
+    "division": "Jalgaon",
+    "kind": "bus_station",
+    "name": "चाळीसगाव",
+    "std": "02589",
+    "phone": "222032",
+    "mobile": "",
+    "source_table": 13
+  },
+  {
+    "division": "Jalgaon",
+    "kind": "bus_station",
+    "name": "पाचोरा",
+    "std": "02596",
+    "phone": "248061",
+    "mobile": "",
+    "source_table": 13
+  },
+  {
+    "division": "Jalgaon",
+    "kind": "bus_station",
+    "name": "जामनेर",
+    "std": "02580",
+    "phone": "230026",
+    "mobile": "",
+    "source_table": 13
+  },
+  {
+    "division": "Jalgaon",
+    "kind": "depot",
+    "name": "जळगाव",
+    "std": "0257",
+    "phone": "2229675",
+    "mobile": "",
+    "source_table": 13
+  },
+  {
+    "division": "Jalgaon",
+    "kind": "depot",
+    "name": "यावल",
+    "std": "02585",
+    "phone": "261217",
+    "mobile": "",
+    "source_table": 13
+  },
+  {
+    "division": "Jalgaon",
+    "kind": "depot",
+    "name": "चोपडा",
+    "std": "02586",
+    "phone": "220148",
+    "mobile": "",
+    "source_table": 13
+  },
+  {
+    "division": "Jalgaon",
+    "kind": "depot",
+    "name": "अमळनेर",
+    "std": "02587",
+    "phone": "222198",
+    "mobile": "",
+    "source_table": 13
+  },
+  {
+    "division": "Jalgaon",
+    "kind": "depot",
+    "name": "रावेर",
+    "std": "02584",
+    "phone": "250329",
+    "mobile": "",
+    "source_table": 13
+  },
+  {
+    "division": "Jalgaon",
+    "kind": "depot",
+    "name": "मुक्ताईनगर",
+    "std": "02583",
+    "phone": "234246",
+    "mobile": "",
+    "source_table": 13
+  },
+  {
+    "division": "Jalgaon",
+    "kind": "depot",
+    "name": "जामनेर",
+    "std": "02580",
+    "phone": "230024",
+    "mobile": "",
+    "source_table": 13
+  },
+  {
+    "division": "Jalgaon",
+    "kind": "depot",
+    "name": "भुसावळ",
+    "std": "02582",
+    "phone": "247494",
+    "mobile": "",
+    "source_table": 13
+  },
+  {
+    "division": "Jalgaon",
+    "kind": "depot",
+    "name": "पाचोरा",
+    "std": "02596",
+    "phone": "247342",
+    "mobile": "",
+    "source_table": 13
+  },
+  {
+    "division": "Jalgaon",
+    "kind": "depot",
+    "name": "चाळीसगाव",
+    "std": "02589",
+    "phone": "223508",
+    "mobile": "",
+    "source_table": 13
+  },
+  {
+    "division": "Jalgaon",
+    "kind": "depot",
+    "name": "एरंडोल",
+    "std": "02588",
+    "phone": "245645",
+    "mobile": "",
+    "source_table": 13
+  },
+  {
+    "division": "Jalgaon",
+    "kind": "bus_station",
+    "name": "पहूर",
+    "std": "02580",
+    "phone": "242714",
+    "mobile": "",
+    "source_table": 13
+  },
+  {
+    "division": "Jalgaon",
+    "kind": "bus_station",
+    "name": "भडगाव",
+    "std": "02596",
+    "phone": "221228",
+    "mobile": "",
+    "source_table": 13
+  },
+  {
+    "division": "Jalgaon",
+    "kind": "bus_station",
+    "name": "पारोळा",
+    "std": "02597",
+    "phone": "222224",
+    "mobile": "",
+    "source_table": 13
+  },
+  {
+    "division": "Jalgaon",
+    "kind": "bus_station",
+    "name": "सावदा",
+    "std": "02584",
+    "phone": "222066",
+    "mobile": "",
+    "source_table": 13
+  },
+  {
+    "division": "Jalgaon",
+    "kind": "bus_station",
+    "name": "फत्तेपूर",
+    "std": "02577",
+    "phone": "262252",
+    "mobile": "",
+    "source_table": 13
+  },
+  {
+    "division": "Jalgaon",
+    "kind": "bus_station",
+    "name": "बोदवड",
+    "std": "02582",
+    "phone": "275212",
+    "mobile": "",
+    "source_table": 13
+  },
+  {
+    "division": "Jalgaon",
+    "kind": "bus_station",
+    "name": "बुऱ्हानपूर",
+    "std": "02573",
+    "phone": "251322",
+    "mobile": "",
+    "source_table": 13
+  },
+  {
+    "division": "Jalgaon",
+    "kind": "bus_station",
+    "name": "फैझपूर",
+    "std": "02585",
+    "phone": "245230",
+    "mobile": "",
+    "source_table": 13
+  },
+  {
+    "division": "Jalgaon",
+    "kind": "bus_station",
+    "name": "धरणगाव",
+    "std": "02588",
+    "phone": "251355",
+    "mobile": "",
+    "source_table": 13
+  },
+  {
+    "division": "Nashik",
+    "kind": "bus_station",
+    "name": "नाशिक मध्य. बस स्थानक",
+    "std": "0253",
+    "phone": "2309308",
+    "mobile": "",
+    "source_table": 14
+  },
+  {
+    "division": "Nashik",
+    "kind": "bus_station",
+    "name": "नाशिक महामार्ग ( आरक्षण कक्ष)",
+    "std": "0253",
+    "phone": "2309309",
+    "mobile": "",
+    "source_table": 14
+  },
+  {
+    "division": "Nashik",
+    "kind": "bus_station",
+    "name": "पंचवटी",
+    "std": "0253",
+    "phone": "2629655",
+    "mobile": "",
+    "source_table": 14
+  },
+  {
+    "division": "Nashik",
+    "kind": "bus_station",
+    "name": "नाशिक - जुने मध्य. बस स्था.",
+    "std": "0253",
+    "phone": "2309310",
+    "mobile": "",
+    "source_table": 14
+  },
+  {
+    "division": "Nashik",
+    "kind": "bus_station",
+    "name": "कळवण",
+    "std": "02592",
+    "phone": "221057",
+    "mobile": "",
+    "source_table": 14
+  },
+  {
+    "division": "Nashik",
+    "kind": "bus_station",
+    "name": "मालेगाव",
+    "std": "02554",
+    "phone": "234040",
+    "mobile": "",
+    "source_table": 14
+  },
+  {
+    "division": "Nashik",
+    "kind": "bus_station",
+    "name": "नांदगाव",
+    "std": "02552",
+    "phone": "242247",
+    "mobile": "",
+    "source_table": 14
+  },
+  {
+    "division": "Nashik",
+    "kind": "bus_station",
+    "name": "त्र्यंबकेश्वर",
+    "std": "02594",
+    "phone": "233126",
+    "mobile": "",
+    "source_table": 14
+  },
+  {
+    "division": "Nashik",
+    "kind": "bus_station",
+    "name": "नाशिकरोड",
+    "std": "0253",
+    "phone": "2465304",
+    "mobile": "",
+    "source_table": 14
+  },
+  {
+    "division": "Nashik",
+    "kind": "bus_station",
+    "name": "इगतपुरी",
+    "std": "02553",
+    "phone": "224405",
+    "mobile": "",
+    "source_table": 14
+  },
+  {
+    "division": "Nashik",
+    "kind": "bus_station",
+    "name": "सिन्नर",
+    "std": "02551",
+    "phone": "220047",
+    "mobile": "",
+    "source_table": 14
+  },
+  {
+    "division": "Nashik",
+    "kind": "bus_station",
+    "name": "पिंपळगाव बसवंत",
+    "std": "02550",
+    "phone": "251204",
+    "mobile": "",
+    "source_table": 14
+  },
+  {
+    "division": "Nashik",
+    "kind": "bus_station",
+    "name": "निफाड",
+    "std": "02550",
+    "phone": "241002",
+    "mobile": "",
+    "source_table": 14
+  },
+  {
+    "division": "Nashik",
+    "kind": "bus_station",
+    "name": "येवला",
+    "std": "02559",
+    "phone": "265020",
+    "mobile": "",
+    "source_table": 14
+  },
+  {
+    "division": "Nashik",
+    "kind": "bus_station",
+    "name": "मनमाड",
+    "std": "02591",
+    "phone": "222239",
+    "mobile": "",
+    "source_table": 14
+  },
+  {
+    "division": "Nashik",
+    "kind": "bus_station",
+    "name": "लासलगाव",
+    "std": "02550",
+    "phone": "226608",
+    "mobile": "",
+    "source_table": 14
+  },
+  {
+    "division": "Nashik",
+    "kind": "bus_station",
+    "name": "सटाणा",
+    "std": "02555",
+    "phone": "223004",
+    "mobile": "",
+    "source_table": 14
+  },
+  {
+    "division": "Nashik",
+    "kind": "bus_station",
+    "name": "पेठ",
+    "std": "02558",
+    "phone": "256676",
+    "mobile": "",
+    "source_table": 14
+  },
+  {
+    "division": "Nashik",
+    "kind": "bus_station",
+    "name": "भगूर",
+    "std": "0253",
+    "phone": "2491755",
+    "mobile": "",
+    "source_table": 14
+  },
+  {
+    "division": "Nashik",
+    "kind": "bus_station",
+    "name": "दिंडोरी",
+    "std": "02557",
+    "phone": "221075",
+    "mobile": "",
+    "source_table": 14
+  },
+  {
+    "division": "Nashik",
+    "kind": "bus_station",
+    "name": "निमाणी",
+    "std": "0253",
+    "phone": "2629695",
+    "mobile": "",
+    "source_table": 14
+  },
+  {
+    "division": "Nashik",
+    "kind": "bus_station",
+    "name": "देवळाली केम्प",
+    "std": "0253",
+    "phone": "2491282",
+    "mobile": "",
+    "source_table": 14
+  },
+  {
+    "division": "Nashik",
+    "kind": "bus_station",
+    "name": "मालेगाव जुने",
+    "std": "02554",
+    "phone": "235630",
+    "mobile": "",
+    "source_table": 14
+  },
+  {
+    "division": "Nashik",
+    "kind": "bus_station",
+    "name": "चांदवड",
+    "std": "02556",
+    "phone": "252232",
+    "mobile": "",
+    "source_table": 14
+  },
+  {
+    "division": "Nashik",
+    "kind": "bus_station",
+    "name": "घोटी",
+    "std": "02553",
+    "phone": "220513",
+    "mobile": "",
+    "source_table": 14
+  },
+  {
+    "division": "Nashik",
+    "kind": "bus_station",
+    "name": "वणी",
+    "std": "02592",
+    "phone": "220160",
+    "mobile": "",
+    "source_table": 14
+  },
+  {
+    "division": "Nashik",
+    "kind": "bus_station",
+    "name": "देवळा",
+    "std": "02592",
+    "phone": "228238",
+    "mobile": "",
+    "source_table": 14
+  },
+  {
+    "division": "Nashik",
+    "kind": "bus_station",
+    "name": "Nampur",
+    "std": "02555",
+    "phone": "234244",
+    "mobile": "",
+    "source_table": 14
+  },
+  {
+    "division": "Nashik",
+    "kind": "bus_station",
+    "name": "इगतपुरी चेकपोस्ट",
+    "std": "02553",
+    "phone": "244005",
+    "mobile": "",
+    "source_table": 14
+  },
+  {
+    "division": "Nashik",
+    "kind": "bus_station",
+    "name": "नांदुरी",
+    "std": "02592",
+    "phone": "253240",
+    "mobile": "",
+    "source_table": 14
+  },
+  {
+    "division": "Nashik",
+    "kind": "bus_station",
+    "name": "सप्तशृंगी",
+    "std": "02592",
+    "phone": "253227",
+    "mobile": "",
+    "source_table": 14
+  },
+  {
+    "division": "Nashik",
+    "kind": "bus_station",
+    "name": "मेळा बस स्थानक",
+    "std": "0253",
+    "phone": "2315392",
+    "mobile": "",
+    "source_table": 14
+  },
+  {
+    "division": "Nashik",
+    "kind": "depot",
+    "name": "नाशिक",
+    "std": "0253",
+    "phone": "2309306",
+    "mobile": "",
+    "source_table": 14
+  },
+  {
+    "division": "Nashik",
+    "kind": "depot",
+    "name": "मालेगाव आगार",
+    "std": "02554",
+    "phone": "234088",
+    "mobile": "",
+    "source_table": 14
+  },
+  {
+    "division": "Nashik",
+    "kind": "depot",
+    "name": "वाहन तपासणी कक्ष",
+    "std": "0253",
+    "phone": "2309307",
+    "mobile": "",
+    "source_table": 14
+  },
+  {
+    "division": "Nashik",
+    "kind": "depot",
+    "name": "सटाणा",
+    "std": "02555",
+    "phone": "223124",
+    "mobile": "",
+    "source_table": 14
+  },
+  {
+    "division": "Nashik",
+    "kind": "depot",
+    "name": "सिन्नर",
+    "std": "02551",
+    "phone": "220195",
+    "mobile": "",
+    "source_table": 14
+  },
+  {
+    "division": "Nashik",
+    "kind": "depot",
+    "name": "मनमाड",
+    "std": "02591",
+    "phone": "222358",
+    "mobile": "",
+    "source_table": 14
+  },
+  {
+    "division": "Nashik",
+    "kind": "depot",
+    "name": "कळवण",
+    "std": "02592",
+    "phone": "221012",
+    "mobile": "",
+    "source_table": 14
+  },
+  {
+    "division": "Nashik",
+    "kind": "depot",
+    "name": "नांदगाव",
+    "std": "02552",
+    "phone": "242446",
+    "mobile": "",
+    "source_table": 14
+  },
+  {
+    "division": "Nashik",
+    "kind": "depot",
+    "name": "इगतपुरी",
+    "std": "02553",
+    "phone": "244066",
+    "mobile": "",
+    "source_table": 14
+  },
+  {
+    "division": "Nashik",
+    "kind": "depot",
+    "name": "लासलगाव",
+    "std": "02550",
+    "phone": "266155",
+    "mobile": "",
+    "source_table": 14
+  },
+  {
+    "division": "Nashik",
+    "kind": "depot",
+    "name": "पेठ",
+    "std": "02558",
+    "phone": "225538",
+    "mobile": "",
+    "source_table": 14
+  },
+  {
+    "division": "Nashik",
+    "kind": "depot",
+    "name": "पिंपळगाव",
+    "std": "0250",
+    "phone": "250024",
+    "mobile": "",
+    "source_table": 14
+  },
+  {
+    "division": "Nashik",
+    "kind": "depot",
+    "name": "येवला",
+    "std": "02550",
+    "phone": "265259",
+    "mobile": "",
+    "source_table": 14
+  },
+  {
+    "division": "Nashik",
+    "kind": "depot",
+    "name": "नाशिक २ - पंचवटी",
+    "std": "02550",
+    "phone": "2629755",
+    "mobile": "",
+    "source_table": 14
+  },
+  {
+    "division": "Chhatrapati Sambhajinagar",
+    "kind": "depot",
+    "name": "छत्रपती संभाजीनगर - १",
+    "std": "0240",
+    "phone": "2242148",
+    "mobile": "",
+    "source_table": 15
+  },
+  {
+    "division": "Chhatrapati Sambhajinagar",
+    "kind": "depot",
+    "name": "छत्रपती संभाजीनगर सिडको",
+    "std": "0240",
+    "phone": "2240149",
+    "mobile": "",
+    "source_table": 15
+  },
+  {
+    "division": "Chhatrapati Sambhajinagar",
+    "kind": "depot",
+    "name": "छत्रपती संभाजीनगर - २",
+    "std": "0240",
+    "phone": "2242163",
+    "mobile": "",
+    "source_table": 15
+  },
+  {
+    "division": "Chhatrapati Sambhajinagar",
+    "kind": "depot",
+    "name": "वैजापूर",
+    "std": "02436",
+    "phone": "222010",
+    "mobile": "",
+    "source_table": 15
+  },
+  {
+    "division": "Chhatrapati Sambhajinagar",
+    "kind": "depot",
+    "name": "कन्नड",
+    "std": "02435",
+    "phone": "221018",
+    "mobile": "",
+    "source_table": 15
+  },
+  {
+    "division": "Chhatrapati Sambhajinagar",
+    "kind": "depot",
+    "name": "पैठण",
+    "std": "02431",
+    "phone": "223068",
+    "mobile": "",
+    "source_table": 15
+  },
+  {
+    "division": "Chhatrapati Sambhajinagar",
+    "kind": "depot",
+    "name": "सिल्लोड",
+    "std": "02430",
+    "phone": "222066",
+    "mobile": "",
+    "source_table": 15
+  },
+  {
+    "division": "Chhatrapati Sambhajinagar",
+    "kind": "depot",
+    "name": "गंगापूर",
+    "std": "02433",
+    "phone": "221380",
+    "mobile": "",
+    "source_table": 15
+  },
+  {
+    "division": "Chhatrapati Sambhajinagar",
+    "kind": "depot",
+    "name": "सोयगाव",
+    "std": "02438",
+    "phone": "234422",
+    "mobile": "",
+    "source_table": 15
+  },
+  {
+    "division": "Chhatrapati Sambhajinagar",
+    "kind": "bus_station",
+    "name": "छत्रपती संभाजीनगर सी.बी.एस.",
+    "std": "0240",
+    "phone": "2240184",
+    "mobile": "",
+    "source_table": 15
+  },
+  {
+    "division": "Chhatrapati Sambhajinagar",
+    "kind": "bus_station",
+    "name": "कन्नड",
+    "std": "02435",
+    "phone": "229035",
+    "mobile": "",
+    "source_table": 15
+  },
+  {
+    "division": "Chhatrapati Sambhajinagar",
+    "kind": "bus_station",
+    "name": "सोयगाव",
+    "std": "02438",
+    "phone": "234422",
+    "mobile": "",
+    "source_table": 15
+  },
+  {
+    "division": "Chhatrapati Sambhajinagar",
+    "kind": "bus_station",
+    "name": "सिल्लोड",
+    "std": "02430",
+    "phone": "222021",
+    "mobile": "",
+    "source_table": 15
+  },
+  {
+    "division": "Chhatrapati Sambhajinagar",
+    "kind": "bus_station",
+    "name": "फुलंब्री",
+    "std": "0240",
+    "phone": "2633327",
+    "mobile": "",
+    "source_table": 15
+  },
+  {
+    "division": "Chhatrapati Sambhajinagar",
+    "kind": "bus_station",
+    "name": "छत्रपती संभाजीनगर सिडको",
+    "std": "0240",
+    "phone": "2240149",
+    "mobile": "",
+    "source_table": 15
+  },
+  {
+    "division": "Chhatrapati Sambhajinagar",
+    "kind": "bus_station",
+    "name": "वैजापूर",
+    "std": "02436",
+    "phone": "222037",
+    "mobile": "",
+    "source_table": 15
+  },
+  {
+    "division": "Chhatrapati Sambhajinagar",
+    "kind": "bus_station",
+    "name": "गंगापूर",
+    "std": "02433",
+    "phone": "221337",
+    "mobile": "",
+    "source_table": 15
+  },
+  {
+    "division": "Chhatrapati Sambhajinagar",
+    "kind": "bus_station",
+    "name": "पैठण",
+    "std": "02431",
+    "phone": "223047",
+    "mobile": "",
+    "source_table": 15
+  },
+  {
+    "division": "Chhatrapati Sambhajinagar",
+    "kind": "bus_station",
+    "name": "पाचोड",
+    "std": "0240",
+    "phone": "221339",
+    "mobile": "",
+    "source_table": 15
+  },
+  {
+    "division": "Dharashiv",
+    "kind": "depot",
+    "name": "धाराशिव",
+    "std": "02472",
+    "phone": "223389",
+    "mobile": "",
+    "source_table": 16
+  },
+  {
+    "division": "Dharashiv",
+    "kind": "depot",
+    "name": "उमरगा",
+    "std": "02475",
+    "phone": "242053",
+    "mobile": "",
+    "source_table": 16
+  },
+  {
+    "division": "Dharashiv",
+    "kind": "depot",
+    "name": "भूम",
+    "std": "02478",
+    "phone": "272034",
+    "mobile": "",
+    "source_table": 16
+  },
+  {
+    "division": "Dharashiv",
+    "kind": "depot",
+    "name": "कळंब",
+    "std": "02473",
+    "phone": "262206",
+    "mobile": "",
+    "source_table": 16
+  },
+  {
+    "division": "Dharashiv",
+    "kind": "depot",
+    "name": "तुळजापूर",
+    "std": "02471",
+    "phone": "242045",
+    "mobile": "",
+    "source_table": 16
+  },
+  {
+    "division": "Dharashiv",
+    "kind": "depot",
+    "name": "परंडा",
+    "std": "02477",
+    "phone": "232762",
+    "mobile": "",
+    "source_table": 16
+  },
+  {
+    "division": "Dharashiv",
+    "kind": "bus_station",
+    "name": "धाराशिव",
+    "std": "2472",
+    "phone": "223398",
+    "mobile": "",
+    "source_table": 16
+  },
+  {
+    "division": "Dharashiv",
+    "kind": "bus_station",
+    "name": "परंडा",
+    "std": "2477",
+    "phone": "232037",
+    "mobile": "",
+    "source_table": 16
+  },
+  {
+    "division": "Dharashiv",
+    "kind": "bus_station",
+    "name": "भूम",
+    "std": "2478",
+    "phone": "272036",
+    "mobile": "",
+    "source_table": 16
+  },
+  {
+    "division": "Dharashiv",
+    "kind": "bus_station",
+    "name": "कळंब",
+    "std": "2473",
+    "phone": "262126",
+    "mobile": "",
+    "source_table": 16
+  },
+  {
+    "division": "Dharashiv",
+    "kind": "bus_station",
+    "name": "तुळजापूर",
+    "std": "2471",
+    "phone": "242041",
+    "mobile": "",
+    "source_table": 16
+  },
+  {
+    "division": "Dharashiv",
+    "kind": "bus_station",
+    "name": "उमरगा",
+    "std": "2475",
+    "phone": "252030",
+    "mobile": "",
+    "source_table": 16
+  },
+  {
+    "division": "Dharashiv",
+    "kind": "bus_station",
+    "name": "येडशी",
+    "std": "2472",
+    "phone": "237530",
+    "mobile": "",
+    "source_table": 16
+  },
+  {
+    "division": "Dharashiv",
+    "kind": "bus_station",
+    "name": "मुरूम",
+    "std": "2475",
+    "phone": "282744",
+    "mobile": "",
+    "source_table": 16
+  },
+  {
+    "division": "Dharashiv",
+    "kind": "bus_station",
+    "name": "येरमाळा",
+    "std": "2473",
+    "phone": "266039",
+    "mobile": "",
+    "source_table": 16
+  },
+  {
+    "division": "Dharashiv",
+    "kind": "bus_station",
+    "name": "वाशी",
+    "std": "2478",
+    "phone": "276038",
+    "mobile": "",
+    "source_table": 16
+  },
+  {
+    "division": "Dharashiv",
+    "kind": "bus_station",
+    "name": "नळदुर्ग",
+    "std": "2471",
+    "phone": "246031",
+    "mobile": "",
+    "source_table": 16
+  },
+  {
+    "division": "Beed",
+    "kind": "depot",
+    "name": "बीड",
+    "std": "02442",
+    "phone": "222316",
+    "mobile": "",
+    "source_table": 17
+  },
+  {
+    "division": "Beed",
+    "kind": "depot",
+    "name": "परळी",
+    "std": "02446",
+    "phone": "222014",
+    "mobile": "",
+    "source_table": 17
+  },
+  {
+    "division": "Beed",
+    "kind": "depot",
+    "name": "धारूर",
+    "std": "02445",
+    "phone": "274136",
+    "mobile": "",
+    "source_table": 17
+  },
+  {
+    "division": "Beed",
+    "kind": "depot",
+    "name": "माजलगाव",
+    "std": "02443",
+    "phone": "234077",
+    "mobile": "",
+    "source_table": 17
+  },
+  {
+    "division": "Beed",
+    "kind": "depot",
+    "name": "गेवराई",
+    "std": "02447",
+    "phone": "262072",
+    "mobile": "",
+    "source_table": 17
+  },
+  {
+    "division": "Beed",
+    "kind": "depot",
+    "name": "पाटोदा",
+    "std": "02444",
+    "phone": "242504",
+    "mobile": "",
+    "source_table": 17
+  },
+  {
+    "division": "Beed",
+    "kind": "depot",
+    "name": "आष्टी",
+    "std": "02441",
+    "phone": "232553",
+    "mobile": "",
+    "source_table": 17
+  },
+  {
+    "division": "Beed",
+    "kind": "depot",
+    "name": "अंबेजोगाई",
+    "std": "02446",
+    "phone": "247436",
+    "mobile": "",
+    "source_table": 17
+  },
+  {
+    "division": "Beed",
+    "kind": "bus_station",
+    "name": "बीड",
+    "std": "02442",
+    "phone": "222328",
+    "mobile": "",
+    "source_table": 17
+  },
+  {
+    "division": "Beed",
+    "kind": "bus_station",
+    "name": "आष्टी",
+    "std": "02441",
+    "phone": "232522",
+    "mobile": "",
+    "source_table": 17
+  },
+  {
+    "division": "Beed",
+    "kind": "bus_station",
+    "name": "पाटोदा",
+    "std": "02444",
+    "phone": "242527",
+    "mobile": "",
+    "source_table": 17
+  },
+  {
+    "division": "Beed",
+    "kind": "bus_station",
+    "name": "गेवराई",
+    "std": "02447",
+    "phone": "262038",
+    "mobile": "",
+    "source_table": 17
+  },
+  {
+    "division": "Beed",
+    "kind": "bus_station",
+    "name": "माजलगाव",
+    "std": "02443",
+    "phone": "234040",
+    "mobile": "",
+    "source_table": 17
+  },
+  {
+    "division": "Beed",
+    "kind": "bus_station",
+    "name": "धारूर",
+    "std": "02445",
+    "phone": "244133",
+    "mobile": "",
+    "source_table": 17
+  },
+  {
+    "division": "Beed",
+    "kind": "bus_station",
+    "name": "परळी",
+    "std": "02446",
+    "phone": "222068",
+    "mobile": "",
+    "source_table": 17
+  },
+  {
+    "division": "Beed",
+    "kind": "bus_station",
+    "name": "अंबेजोगाई",
+    "std": "02446",
+    "phone": "247036",
+    "mobile": "",
+    "source_table": 17
+  },
+  {
+    "division": "Beed",
+    "kind": "bus_station",
+    "name": "केज",
+    "std": "02445",
+    "phone": "252229",
+    "mobile": "",
+    "source_table": 17
+  },
+  {
+    "division": "Beed",
+    "kind": "bus_station",
+    "name": "कडा",
+    "std": "02441",
+    "phone": "239046",
+    "mobile": "",
+    "source_table": 17
+  },
+  {
+    "division": "Beed",
+    "kind": "bus_station",
+    "name": "नेकनूर",
+    "std": "02442",
+    "phone": "250539",
+    "mobile": "",
+    "source_table": 17
+  },
+  {
+    "division": "Beed",
+    "kind": "bus_station",
+    "name": "चौसाळा",
+    "std": "02442",
+    "phone": "252628",
+    "mobile": "",
+    "source_table": 17
+  },
+  {
+    "division": "Beed",
+    "kind": "bus_station",
+    "name": "मांजरसुबा",
+    "std": "02442",
+    "phone": "253521",
+    "mobile": "",
+    "source_table": 17
+  },
+  {
+    "division": "Beed",
+    "kind": "bus_station",
+    "name": "शिरूर(कासार)",
+    "std": "02444",
+    "phone": "259450",
+    "mobile": "",
+    "source_table": 17
+  },
+  {
+    "division": "Beed",
+    "kind": "bus_station",
+    "name": "तेलगाव",
+    "std": "02443",
+    "phone": "241550",
+    "mobile": "",
+    "source_table": 17
+  },
+  {
+    "division": "Parbhani",
+    "kind": "depot",
+    "name": "परभणी",
+    "std": "02452",
+    "phone": "223337",
+    "mobile": "",
+    "source_table": 18
+  },
+  {
+    "division": "Parbhani",
+    "kind": "depot",
+    "name": "जिंतूर",
+    "std": "02457",
+    "phone": "237036",
+    "mobile": "",
+    "source_table": 18
+  },
+  {
+    "division": "Parbhani",
+    "kind": "depot",
+    "name": "कळमनुरी",
+    "std": "02455",
+    "phone": "230049",
+    "mobile": "",
+    "source_table": 18
+  },
+  {
+    "division": "Parbhani",
+    "kind": "depot",
+    "name": "हिंगोली",
+    "std": "02456",
+    "phone": "221784",
+    "mobile": "",
+    "source_table": 18
+  },
+  {
+    "division": "Parbhani",
+    "kind": "depot",
+    "name": "गंगाखेड",
+    "std": "02453",
+    "phone": "222322",
+    "mobile": "",
+    "source_table": 18
+  },
+  {
+    "division": "Parbhani",
+    "kind": "depot",
+    "name": "पाथरी",
+    "std": "02451",
+    "phone": "255346",
+    "mobile": "",
+    "source_table": 18
+  },
+  {
+    "division": "Parbhani",
+    "kind": "depot",
+    "name": "बासमत",
+    "std": "02454",
+    "phone": "220159",
+    "mobile": "",
+    "source_table": 18
+  },
+  {
+    "division": "Parbhani",
+    "kind": "bus_station",
+    "name": "परभणी",
+    "std": "2452",
+    "phone": "223696",
+    "mobile": "",
+    "source_table": 18
+  },
+  {
+    "division": "Parbhani",
+    "kind": "bus_station",
+    "name": "सेलू",
+    "std": "2451",
+    "phone": "222074",
+    "mobile": "",
+    "source_table": 18
+  },
+  {
+    "division": "Parbhani",
+    "kind": "bus_station",
+    "name": "जिंतूर",
+    "std": "2457",
+    "phone": "237061",
+    "mobile": "",
+    "source_table": 18
+  },
+  {
+    "division": "Parbhani",
+    "kind": "bus_station",
+    "name": "मानवत",
+    "std": "2451",
+    "phone": "240543",
+    "mobile": "",
+    "source_table": 18
+  },
+  {
+    "division": "Parbhani",
+    "kind": "bus_station",
+    "name": "पाथरी",
+    "std": "2451",
+    "phone": "255331",
+    "mobile": "",
+    "source_table": 18
+  },
+  {
+    "division": "Parbhani",
+    "kind": "bus_station",
+    "name": "गंगाखेड",
+    "std": "2453",
+    "phone": "222021",
+    "mobile": "",
+    "source_table": 18
+  },
+  {
+    "division": "Parbhani",
+    "kind": "bus_station",
+    "name": "हिंगोली",
+    "std": "2456",
+    "phone": "221884",
+    "mobile": "",
+    "source_table": 18
+  },
+  {
+    "division": "Parbhani",
+    "kind": "bus_station",
+    "name": "औंढा नागनाथ",
+    "std": "2456",
+    "phone": "260036",
+    "mobile": "",
+    "source_table": 18
+  },
+  {
+    "division": "Parbhani",
+    "kind": "bus_station",
+    "name": "सेलू",
+    "std": "2451",
+    "phone": "222074",
+    "mobile": "",
+    "source_table": 18
+  },
+  {
+    "division": "Parbhani",
+    "kind": "bus_station",
+    "name": "मानवत",
+    "std": "2451",
+    "phone": "244143",
+    "mobile": "",
+    "source_table": 18
+  },
+  {
+    "division": "Parbhani",
+    "kind": "bus_station",
+    "name": "सोनपेठ",
+    "std": "2453",
+    "phone": "240021",
+    "mobile": "",
+    "source_table": 18
+  },
+  {
+    "division": "Nanded",
+    "kind": "depot",
+    "name": "नांदेड",
+    "std": "02462",
+    "phone": "234626",
+    "mobile": "",
+    "source_table": 19
+  },
+  {
+    "division": "Nanded",
+    "kind": "depot",
+    "name": "भोकर",
+    "std": "02467",
+    "phone": "295295",
+    "mobile": "",
+    "source_table": 19
+  },
+  {
+    "division": "Nanded",
+    "kind": "depot",
+    "name": "किनवट",
+    "std": "02469",
+    "phone": "222035",
+    "mobile": "",
+    "source_table": 19
+  },
+  {
+    "division": "Nanded",
+    "kind": "depot",
+    "name": "मुखेड",
+    "std": "02461",
+    "phone": "202537",
+    "mobile": "",
+    "source_table": 19
+  },
+  {
+    "division": "Nanded",
+    "kind": "depot",
+    "name": "देगलूर",
+    "std": "02463",
+    "phone": "295070",
+    "mobile": "",
+    "source_table": 19
+  },
+  {
+    "division": "Nanded",
+    "kind": "depot",
+    "name": "कंधार",
+    "std": "02466",
+    "phone": "223455",
+    "mobile": "",
+    "source_table": 19
+  },
+  {
+    "division": "Nanded",
+    "kind": "depot",
+    "name": "हदगाव",
+    "std": "02468",
+    "phone": "222435",
+    "mobile": "",
+    "source_table": 19
+  },
+  {
+    "division": "Nanded",
+    "kind": "depot",
+    "name": "बिलोली",
+    "std": "02465",
+    "phone": "223316",
+    "mobile": "",
+    "source_table": 19
+  },
+  {
+    "division": "Nanded",
+    "kind": "depot",
+    "name": "माहूर",
+    "std": "02460",
+    "phone": "264348",
+    "mobile": "",
+    "source_table": 19
+  },
+  {
+    "division": "Jalna",
+    "kind": "depot",
+    "name": "जालना",
+    "std": "2482",
+    "phone": "230497",
+    "mobile": "",
+    "source_table": 20
+  },
+  {
+    "division": "Jalna",
+    "kind": "depot",
+    "name": "जाफराबाद",
+    "std": "2485",
+    "phone": "222270",
+    "mobile": "",
+    "source_table": 20
+  },
+  {
+    "division": "Jalna",
+    "kind": "depot",
+    "name": "अंबड",
+    "std": "2483",
+    "phone": "275065",
+    "mobile": "",
+    "source_table": 20
+  },
+  {
+    "division": "Jalna",
+    "kind": "depot",
+    "name": "परतूर",
+    "std": "2484",
+    "phone": "221102",
+    "mobile": "",
+    "source_table": 20
+  },
+  {
+    "division": "Jalna",
+    "kind": "bus_station",
+    "name": "जालना",
+    "std": "2482",
+    "phone": "230301",
+    "mobile": "",
+    "source_table": 20
+  },
+  {
+    "division": "Jalna",
+    "kind": "bus_station",
+    "name": "जाफराबाद",
+    "std": "2485",
+    "phone": "222270",
+    "mobile": "",
+    "source_table": 20
+  },
+  {
+    "division": "Jalna",
+    "kind": "bus_station",
+    "name": "अंबड",
+    "std": "2483",
+    "phone": "220034",
+    "mobile": "",
+    "source_table": 20
+  },
+  {
+    "division": "Jalna",
+    "kind": "bus_station",
+    "name": "परतूर",
+    "std": "2484",
+    "phone": "221070",
+    "mobile": "",
+    "source_table": 20
+  },
+  {
+    "division": "Jalna",
+    "kind": "bus_station",
+    "name": "शहागड",
+    "std": "2483",
+    "phone": "230028",
+    "mobile": "",
+    "source_table": 20
+  },
+  {
+    "division": "Jalna",
+    "kind": "bus_station",
+    "name": "मंठा",
+    "std": "2484",
+    "phone": "270031",
+    "mobile": "",
+    "source_table": 20
+  },
+  {
+    "division": "Jalna",
+    "kind": "bus_station",
+    "name": "भोकरदन",
+    "std": "2485",
+    "phone": "233208",
+    "mobile": "",
+    "source_table": 20
+  },
+  {
+    "division": "Jalna",
+    "kind": "bus_station",
+    "name": "राजूर",
+    "std": "2485",
+    "phone": "252422",
+    "mobile": "",
+    "source_table": 20
+  },
+  {
+    "division": "Latur",
+    "kind": "depot",
+    "name": "लातूर",
+    "std": "02382",
+    "phone": "243626",
+    "mobile": "",
+    "source_table": 21
+  },
+  {
+    "division": "Latur",
+    "kind": "depot",
+    "name": "उदगीर",
+    "std": "02385",
+    "phone": "246156",
+    "mobile": "",
+    "source_table": 21
+  },
+  {
+    "division": "Latur",
+    "kind": "depot",
+    "name": "निलंगा",
+    "std": "02384",
+    "phone": "242013",
+    "mobile": "",
+    "source_table": 21
+  },
+  {
+    "division": "Latur",
+    "kind": "depot",
+    "name": "अहमदपूर",
+    "std": "02381",
+    "phone": "262228",
+    "mobile": "",
+    "source_table": 21
+  },
+  {
+    "division": "Latur",
+    "kind": "depot",
+    "name": "औसा",
+    "std": "02383",
+    "phone": "222049",
+    "mobile": "",
+    "source_table": 21
+  },
+  {
+    "division": "Latur",
+    "kind": "bus_station",
+    "name": "लातूर रेल्वे स्टेशन बस स्थानक",
+    "std": "2382",
+    "phone": "242480",
+    "mobile": "",
+    "source_table": 21
+  },
+  {
+    "division": "Latur",
+    "kind": "bus_station",
+    "name": "लातूर ग्रामीण",
+    "std": "2382",
+    "phone": "244015",
+    "mobile": "",
+    "source_table": 21
+  },
+  {
+    "division": "Latur",
+    "kind": "bus_station",
+    "name": "लातूर २",
+    "std": "2383",
+    "phone": "222037",
+    "mobile": "",
+    "source_table": 21
+  },
+  {
+    "division": "Latur",
+    "kind": "bus_station",
+    "name": "चाकूर",
+    "std": "2381",
+    "phone": "252116",
+    "mobile": "",
+    "source_table": 21
+  },
+  {
+    "division": "Latur",
+    "kind": "bus_station",
+    "name": "देवणी",
+    "std": "2385",
+    "phone": "269142",
+    "mobile": "",
+    "source_table": 21
+  },
+  {
+    "division": "Latur",
+    "kind": "bus_station",
+    "name": "लामजना",
+    "std": "2383",
+    "phone": "227626",
+    "mobile": "",
+    "source_table": 21
+  },
+  {
+    "division": "Latur",
+    "kind": "bus_station",
+    "name": "शिरूर",
+    "std": "2381",
+    "phone": "220049",
+    "mobile": "",
+    "source_table": 21
+  },
+  {
+    "division": "Latur",
+    "kind": "bus_station",
+    "name": "मुरूड",
+    "std": "2382",
+    "phone": "270025",
+    "mobile": "",
+    "source_table": 21
+  },
+  {
+    "division": "Amravati",
+    "kind": "bus_station",
+    "name": "अमरावती",
+    "std": "0721",
+    "phone": "2663272",
+    "mobile": "",
+    "source_table": 22
+  },
+  {
+    "division": "Amravati",
+    "kind": "bus_station",
+    "name": "चांदूर बाजार",
+    "std": "07227",
+    "phone": "243582",
+    "mobile": "",
+    "source_table": 22
+  },
+  {
+    "division": "Amravati",
+    "kind": "bus_station",
+    "name": "मोर्शी",
+    "std": "07228",
+    "phone": "222366",
+    "mobile": "",
+    "source_table": 22
+  },
+  {
+    "division": "Amravati",
+    "kind": "bus_station",
+    "name": "वरुड",
+    "std": "07229",
+    "phone": "232057",
+    "mobile": "",
+    "source_table": 22
+  },
+  {
+    "division": "Amravati",
+    "kind": "bus_station",
+    "name": "अमरावती - बडनेरा",
+    "std": "0721",
+    "phone": "2681295",
+    "mobile": "",
+    "source_table": 22
+  },
+  {
+    "division": "Amravati",
+    "kind": "bus_station",
+    "name": "दर्यापूर",
+    "std": "07224",
+    "phone": "234266",
+    "mobile": "",
+    "source_table": 22
+  },
+  {
+    "division": "Amravati",
+    "kind": "bus_station",
+    "name": "चांदूर रेल्वे",
+    "std": "07222",
+    "phone": "254060",
+    "mobile": "",
+    "source_table": 22
+  },
+  {
+    "division": "Amravati",
+    "kind": "bus_station",
+    "name": "परतवाडा",
+    "std": "07224",
+    "phone": "220177",
+    "mobile": "",
+    "source_table": 22
+  },
+  {
+    "division": "Amravati",
+    "kind": "bus_station",
+    "name": "धारणी",
+    "std": "07226",
+    "phone": "224123",
+    "mobile": "",
+    "source_table": 22
+  },
+  {
+    "division": "Amravati",
+    "kind": "bus_station",
+    "name": "अंजनगाव सुर्जी",
+    "std": "07224",
+    "phone": "242070",
+    "mobile": "",
+    "source_table": 22
+  },
+  {
+    "division": "Amravati",
+    "kind": "bus_station",
+    "name": "तिवसा",
+    "std": "07225",
+    "phone": "202024",
+    "mobile": "",
+    "source_table": 22
+  },
+  {
+    "division": "Amravati",
+    "kind": "bus_station",
+    "name": "धामणगाव रेल्वे",
+    "std": "07222",
+    "phone": "237040",
+    "mobile": "",
+    "source_table": 22
+  },
+  {
+    "division": "Amravati",
+    "kind": "depot",
+    "name": "अमरावती",
+    "std": "0721",
+    "phone": "2662273",
+    "mobile": "",
+    "source_table": 22
+  },
+  {
+    "division": "Amravati",
+    "kind": "depot",
+    "name": "चांदूर बाजार",
+    "std": "07227",
+    "phone": "243582",
+    "mobile": "",
+    "source_table": 22
+  },
+  {
+    "division": "Amravati",
+    "kind": "depot",
+    "name": "मोर्शी",
+    "std": "07228",
+    "phone": "222366",
+    "mobile": "",
+    "source_table": 22
+  },
+  {
+    "division": "Amravati",
+    "kind": "depot",
+    "name": "वरुड",
+    "std": "07229",
+    "phone": "232310",
+    "mobile": "",
+    "source_table": 22
+  },
+  {
+    "division": "Amravati",
+    "kind": "depot",
+    "name": "अमरावती - बडनेरा",
+    "std": "0721",
+    "phone": "2681295",
+    "mobile": "",
+    "source_table": 22
+  },
+  {
+    "division": "Amravati",
+    "kind": "depot",
+    "name": "दर्यापूर",
+    "std": "07224",
+    "phone": "234266",
+    "mobile": "",
+    "source_table": 22
+  },
+  {
+    "division": "Amravati",
+    "kind": "depot",
+    "name": "चांदूर रेल्वे",
+    "std": "07222",
+    "phone": "254060",
+    "mobile": "",
+    "source_table": 22
+  },
+  {
+    "division": "Amravati",
+    "kind": "depot",
+    "name": "परतवाडा",
+    "std": "07223",
+    "phone": "220177",
+    "mobile": "",
+    "source_table": 22
+  },
+  {
+    "division": "Yavatmal",
+    "kind": "depot",
+    "name": "यवतमाळ",
+    "std": "0722",
+    "phone": "245143",
+    "mobile": "",
+    "source_table": 23
+  },
+  {
+    "division": "Yavatmal",
+    "kind": "depot",
+    "name": "पुसद",
+    "std": "07233",
+    "phone": "246072",
+    "mobile": "",
+    "source_table": 23
+  },
+  {
+    "division": "Yavatmal",
+    "kind": "depot",
+    "name": "वणी",
+    "std": "07239",
+    "phone": "225161",
+    "mobile": "",
+    "source_table": 23
+  },
+  {
+    "division": "Yavatmal",
+    "kind": "depot",
+    "name": "उमरखेड",
+    "std": "07231",
+    "phone": "237153",
+    "mobile": "",
+    "source_table": 23
+  },
+  {
+    "division": "Yavatmal",
+    "kind": "depot",
+    "name": "दारव्हा",
+    "std": "07238",
+    "phone": "254271",
+    "mobile": "",
+    "source_table": 23
+  },
+  {
+    "division": "Yavatmal",
+    "kind": "depot",
+    "name": "पांढरकवडा",
+    "std": "07235",
+    "phone": "227514",
+    "mobile": "",
+    "source_table": 23
+  },
+  {
+    "division": "Yavatmal",
+    "kind": "depot",
+    "name": "नेर",
+    "std": "07238",
+    "phone": "267767",
+    "mobile": "",
+    "source_table": 23
+  },
+  {
+    "division": "Yavatmal",
+    "kind": "depot",
+    "name": "दिग्रस",
+    "std": "07234",
+    "phone": "222788",
+    "mobile": "",
+    "source_table": 23
+  },
+  {
+    "division": "Yavatmal",
+    "kind": "depot",
+    "name": "राळेगाव",
+    "std": "07202",
+    "phone": "282400",
+    "mobile": "",
+    "source_table": 23
+  },
+  {
+    "division": "Yavatmal",
+    "kind": "bus_station",
+    "name": "यवतमाळ",
+    "std": "7232",
+    "phone": "244787",
+    "mobile": "",
+    "source_table": 23
+  },
+  {
+    "division": "Yavatmal",
+    "kind": "bus_station",
+    "name": "नेर",
+    "std": "7238",
+    "phone": "267739",
+    "mobile": "",
+    "source_table": 23
+  },
+  {
+    "division": "Yavatmal",
+    "kind": "bus_station",
+    "name": "दारव्हा",
+    "std": "7238",
+    "phone": "254266",
+    "mobile": "",
+    "source_table": 23
+  },
+  {
+    "division": "Yavatmal",
+    "kind": "bus_station",
+    "name": "दिग्रस",
+    "std": "7234",
+    "phone": "222068",
+    "mobile": "",
+    "source_table": 23
+  },
+  {
+    "division": "Yavatmal",
+    "kind": "bus_station",
+    "name": "पुसद",
+    "std": "7233",
+    "phone": "246012",
+    "mobile": "",
+    "source_table": 23
+  },
+  {
+    "division": "Yavatmal",
+    "kind": "bus_station",
+    "name": "उमरखेड",
+    "std": "7231",
+    "phone": "225275",
+    "mobile": "",
+    "source_table": 23
+  },
+  {
+    "division": "Yavatmal",
+    "kind": "bus_station",
+    "name": "राळेगाव",
+    "std": "7202",
+    "phone": "225241",
+    "mobile": "",
+    "source_table": 23
+  },
+  {
+    "division": "Yavatmal",
+    "kind": "bus_station",
+    "name": "वणी",
+    "std": "7239",
+    "phone": "225275",
+    "mobile": "",
+    "source_table": 23
+  },
+  {
+    "division": "Yavatmal",
+    "kind": "bus_station",
+    "name": "कळंब",
+    "std": "7201",
+    "phone": "226139",
+    "mobile": "",
+    "source_table": 23
+  },
+  {
+    "division": "Yavatmal",
+    "kind": "bus_station",
+    "name": "बाबुळगाव",
+    "std": "7203",
+    "phone": "225540",
+    "mobile": "",
+    "source_table": 23
+  },
+  {
+    "division": "Yavatmal",
+    "kind": "bus_station",
+    "name": "आर्णी",
+    "std": "7234",
+    "phone": "266523",
+    "mobile": "",
+    "source_table": 23
+  },
+  {
+    "division": "Yavatmal",
+    "kind": "bus_station",
+    "name": "घाटंजी",
+    "std": "7230",
+    "phone": "227286",
+    "mobile": "",
+    "source_table": 23
+  },
+  {
+    "division": "Yavatmal",
+    "kind": "bus_station",
+    "name": "पांढरकवडा",
+    "std": "7235",
+    "phone": "227470",
+    "mobile": "",
+    "source_table": 23
+  },
+  {
+    "division": "Akola",
+    "kind": "bus_station",
+    "name": "अकोला १",
+    "std": "0724",
+    "phone": "2435202",
+    "mobile": "",
+    "source_table": 24
+  },
+  {
+    "division": "Akola",
+    "kind": "bus_station",
+    "name": "अकोला २",
+    "std": "0724",
+    "phone": "2433117",
+    "mobile": "",
+    "source_table": 24
+  },
+  {
+    "division": "Akola",
+    "kind": "bus_station",
+    "name": "तेल्हारा",
+    "std": "07258",
+    "phone": "231246",
+    "mobile": "",
+    "source_table": 24
+  },
+  {
+    "division": "Akola",
+    "kind": "bus_station",
+    "name": "आकोट",
+    "std": "07258",
+    "phone": "222610",
+    "mobile": "",
+    "source_table": 24
+  },
+  {
+    "division": "Akola",
+    "kind": "bus_station",
+    "name": "मुर्तीजापूर",
+    "std": "07256",
+    "phone": "243412",
+    "mobile": "",
+    "source_table": 24
+  },
+  {
+    "division": "Akola",
+    "kind": "bus_station",
+    "name": "कारंजा",
+    "std": "07256",
+    "phone": "222024",
+    "mobile": "",
+    "source_table": 24
+  },
+  {
+    "division": "Akola",
+    "kind": "bus_station",
+    "name": "मंगळूरपीर",
+    "std": "07253",
+    "phone": "230344",
+    "mobile": "",
+    "source_table": 24
+  },
+  {
+    "division": "Akola",
+    "kind": "bus_station",
+    "name": "वाशिम",
+    "std": "07252",
+    "phone": "232090",
+    "mobile": "",
+    "source_table": 24
+  },
+  {
+    "division": "Akola",
+    "kind": "bus_station",
+    "name": "रिसोद",
+    "std": "07251",
+    "phone": "222336",
+    "mobile": "",
+    "source_table": 24
+  },
+  {
+    "division": "Akola",
+    "kind": "depot",
+    "name": "अकोला १",
+    "std": "0724",
+    "phone": "2435182",
+    "mobile": "",
+    "source_table": 24
+  },
+  {
+    "division": "Akola",
+    "kind": "depot",
+    "name": "अकोला २",
+    "std": "0724",
+    "phone": "2435810",
+    "mobile": "",
+    "source_table": 24
+  },
+  {
+    "division": "Akola",
+    "kind": "depot",
+    "name": "आकोट",
+    "std": "07258",
+    "phone": "222645",
+    "mobile": "",
+    "source_table": 24
+  },
+  {
+    "division": "Akola",
+    "kind": "depot",
+    "name": "कारंजा",
+    "std": "07248",
+    "phone": "222014",
+    "mobile": "",
+    "source_table": 24
+  },
+  {
+    "division": "Akola",
+    "kind": "depot",
+    "name": "वाशिम",
+    "std": "07255",
+    "phone": "232078",
+    "mobile": "",
+    "source_table": 24
+  },
+  {
+    "division": "Akola",
+    "kind": "depot",
+    "name": "मंगळूरपीर",
+    "std": "07247",
+    "phone": "230366",
+    "mobile": "",
+    "source_table": 24
+  },
+  {
+    "division": "Akola",
+    "kind": "depot",
+    "name": "रिसोद",
+    "std": "07251",
+    "phone": "222304",
+    "mobile": "",
+    "source_table": 24
+  },
+  {
+    "division": "Akola",
+    "kind": "depot",
+    "name": "तेल्हारा",
+    "std": "07258",
+    "phone": "231276",
+    "mobile": "",
+    "source_table": 24
+  },
+  {
+    "division": "Akola",
+    "kind": "depot",
+    "name": "मुर्तीजापूर",
+    "std": "07256",
+    "phone": "245862",
+    "mobile": "",
+    "source_table": 24
+  },
+  {
+    "division": "Buldhana",
+    "kind": "depot",
+    "name": "बुलढाणा",
+    "std": "",
+    "phone": "07262-242392",
+    "mobile": "7798073703",
+    "source_table": 25
+  },
+  {
+    "division": "Buldhana",
+    "kind": "unknown",
+    "name": "",
+    "std": "",
+    "phone": "चिखली",
+    "mobile": "",
+    "source_table": 25
+  },
+  {
+    "division": "Buldhana",
+    "kind": "unknown",
+    "name": "",
+    "std": "",
+    "phone": "मल्लकापूर",
+    "mobile": "",
+    "source_table": 25
+  },
+  {
+    "division": "Buldhana",
+    "kind": "unknown",
+    "name": "",
+    "std": "",
+    "phone": "मेहकर",
+    "mobile": "",
+    "source_table": 25
+  },
+  {
+    "division": "Buldhana",
+    "kind": "unknown",
+    "name": "",
+    "std": "",
+    "phone": "खामगांव",
+    "mobile": "",
+    "source_table": 25
+  },
+  {
+    "division": "Buldhana",
+    "kind": "unknown",
+    "name": "",
+    "std": "",
+    "phone": "जळगाव-जामोद",
+    "mobile": "",
+    "source_table": 25
+  },
+  {
+    "division": "Buldhana",
+    "kind": "unknown",
+    "name": "",
+    "std": "",
+    "phone": "शेगांव",
+    "mobile": "",
+    "source_table": 25
+  },
+  {
+    "division": "Nagpur",
+    "kind": "depot",
+    "name": "नागपूर -१",
+    "std": "712",
+    "phone": "2729033",
+    "mobile": "",
+    "source_table": 26
+  },
+  {
+    "division": "Nagpur",
+    "kind": "depot",
+    "name": "नागपूर - २",
+    "std": "712",
+    "phone": "2726221",
+    "mobile": "",
+    "source_table": 26
+  },
+  {
+    "division": "Nagpur",
+    "kind": "depot",
+    "name": "शहर बस वाहतूक १",
+    "std": "712",
+    "phone": "2726102",
+    "mobile": "",
+    "source_table": 26
+  },
+  {
+    "division": "Nagpur",
+    "kind": "depot",
+    "name": "शहर बस वाहतूक २",
+    "std": "712",
+    "phone": "2764574",
+    "mobile": "",
+    "source_table": 26
+  },
+  {
+    "division": "Nagpur",
+    "kind": "depot",
+    "name": "सावनेर",
+    "std": "7113",
+    "phone": "232850",
+    "mobile": "",
+    "source_table": 26
+  },
+  {
+    "division": "Nagpur",
+    "kind": "depot",
+    "name": "रामटेक",
+    "std": "7114",
+    "phone": "255155",
+    "mobile": "",
+    "source_table": 26
+  },
+  {
+    "division": "Nagpur",
+    "kind": "depot",
+    "name": "उमरेड",
+    "std": "7116",
+    "phone": "242063",
+    "mobile": "",
+    "source_table": 26
+  },
+  {
+    "division": "Nagpur",
+    "kind": "depot",
+    "name": "काटोल",
+    "std": "7112",
+    "phone": "222034",
+    "mobile": "",
+    "source_table": 26
+  },
+  {
+    "division": "Nagpur",
+    "kind": "bus_station",
+    "name": "नागपूर १",
+    "std": "0712",
+    "phone": "2726211",
+    "mobile": "",
+    "source_table": 26
+  },
+  {
+    "division": "Nagpur",
+    "kind": "bus_station",
+    "name": "नागपूर २",
+    "std": "0712",
+    "phone": "2726201",
+    "mobile": "",
+    "source_table": 26
+  },
+  {
+    "division": "Nagpur",
+    "kind": "bus_station",
+    "name": "काटोल",
+    "std": "07112",
+    "phone": "222049",
+    "mobile": "",
+    "source_table": 26
+  },
+  {
+    "division": "Nagpur",
+    "kind": "bus_station",
+    "name": "रामटेक",
+    "std": "07114",
+    "phone": "255122",
+    "mobile": "",
+    "source_table": 26
+  },
+  {
+    "division": "Nagpur",
+    "kind": "bus_station",
+    "name": "उमरेड",
+    "std": "0716",
+    "phone": "242028",
+    "mobile": "",
+    "source_table": 26
+  },
+  {
+    "division": "Nagpur",
+    "kind": "bus_station",
+    "name": "सावनेर",
+    "std": "07113",
+    "phone": "232244",
+    "mobile": "",
+    "source_table": 26
+  },
+  {
+    "division": "Nagpur",
+    "kind": "bus_station",
+    "name": "नागपूर - मोरभवन",
+    "std": "0712",
+    "phone": "2522334",
+    "mobile": "",
+    "source_table": 26
+  },
+  {
+    "division": "Nagpur",
+    "kind": "bus_station",
+    "name": "रविनगर",
+    "std": "0712",
+    "phone": "2554038",
+    "mobile": "",
+    "source_table": 26
+  },
+  {
+    "division": "Nagpur",
+    "kind": "bus_station",
+    "name": "कळमेश्वर",
+    "std": "07118",
+    "phone": "271360",
+    "mobile": "",
+    "source_table": 26
+  },
+  {
+    "division": "Nagpur",
+    "kind": "bus_station",
+    "name": "मौदा",
+    "std": "07115",
+    "phone": "281132",
+    "mobile": "",
+    "source_table": 26
+  },
+  {
+    "division": "Nagpur",
+    "kind": "bus_station",
+    "name": "कामठी",
+    "std": "07109",
+    "phone": "288283",
+    "mobile": "",
+    "source_table": 26
+  },
+  {
+    "division": "Nagpur",
+    "kind": "bus_station",
+    "name": "कोंढाळी",
+    "std": "07112",
+    "phone": "258130",
+    "mobile": "",
+    "source_table": 26
+  },
+  {
+    "division": "Nagpur",
+    "kind": "bus_station",
+    "name": "नागपूर २ - आरक्षण बसस्थानक",
+    "std": "0712",
+    "phone": "2726142",
+    "mobile": "",
+    "source_table": 26
+  },
+  {
+    "division": "Wardha",
+    "kind": "depot",
+    "name": "वर्धा",
+    "std": "7152",
+    "phone": "243869",
+    "mobile": "",
+    "source_table": 27
+  },
+  {
+    "division": "Wardha",
+    "kind": "depot",
+    "name": "आर्वी",
+    "std": "7157",
+    "phone": "222062",
+    "mobile": "",
+    "source_table": 27
+  },
+  {
+    "division": "Wardha",
+    "kind": "depot",
+    "name": "हिंगणघाट",
+    "std": "7153",
+    "phone": "244021",
+    "mobile": "",
+    "source_table": 27
+  },
+  {
+    "division": "Wardha",
+    "kind": "depot",
+    "name": "तळेगाव",
+    "std": "7156",
+    "phone": "236868",
+    "mobile": "",
+    "source_table": 27
+  },
+  {
+    "division": "Wardha",
+    "kind": "depot",
+    "name": "पुलगाव",
+    "std": "7158",
+    "phone": "282646",
+    "mobile": "",
+    "source_table": 27
+  },
+  {
+    "division": "Wardha",
+    "kind": "bus_station",
+    "name": "वर्धा",
+    "std": "7152",
+    "phone": "242968",
+    "mobile": "",
+    "source_table": 27
+  },
+  {
+    "division": "Wardha",
+    "kind": "bus_station",
+    "name": "आर्वी",
+    "std": "7157",
+    "phone": "222030",
+    "mobile": "",
+    "source_table": 27
+  },
+  {
+    "division": "Wardha",
+    "kind": "bus_station",
+    "name": "हिंगणघाट",
+    "std": "7153",
+    "phone": "244075",
+    "mobile": "",
+    "source_table": 27
+  },
+  {
+    "division": "Wardha",
+    "kind": "bus_station",
+    "name": "जाम",
+    "std": "7151",
+    "phone": "225424",
+    "mobile": "",
+    "source_table": 27
+  },
+  {
+    "division": "Wardha",
+    "kind": "bus_station",
+    "name": "तळेगाव",
+    "std": "7156",
+    "phone": "236822",
+    "mobile": "",
+    "source_table": 27
+  },
+  {
+    "division": "Wardha",
+    "kind": "bus_station",
+    "name": "पुलगाव",
+    "std": "7158",
+    "phone": "282008",
+    "mobile": "",
+    "source_table": 27
+  },
+  {
+    "division": "Wardha",
+    "kind": "bus_station",
+    "name": "देवली",
+    "std": "7158",
+    "phone": "254136",
+    "mobile": "",
+    "source_table": 27
+  },
+  {
+    "division": "Wardha",
+    "kind": "bus_station",
+    "name": "सेलू",
+    "std": "7155",
+    "phone": "221229",
+    "mobile": "",
+    "source_table": 27
+  },
+  {
+    "division": "Wardha",
+    "kind": "bus_station",
+    "name": "आष्टी",
+    "std": "7156",
+    "phone": "225750",
+    "mobile": "",
+    "source_table": 27
+  },
+  {
+    "division": "Wardha",
+    "kind": "bus_station",
+    "name": "कारंजा घाटगे",
+    "std": "7156",
+    "phone": "245832",
+    "mobile": "",
+    "source_table": 27
+  },
+  {
+    "division": "Chandrapur",
+    "kind": "depot",
+    "name": "चंद्रपूर",
+    "std": "07172",
+    "phone": "251779",
+    "mobile": "",
+    "source_table": 28
+  },
+  {
+    "division": "Chandrapur",
+    "kind": "depot",
+    "name": "राजुरा",
+    "std": "07177",
+    "phone": "272054",
+    "mobile": "",
+    "source_table": 28
+  },
+  {
+    "division": "Chandrapur",
+    "kind": "depot",
+    "name": "चिमूर",
+    "std": "07132",
+    "phone": "232949",
+    "mobile": "",
+    "source_table": 28
+  },
+  {
+    "division": "Chandrapur",
+    "kind": "depot",
+    "name": "वरोरा",
+    "std": "07176",
+    "phone": "282948",
+    "mobile": "",
+    "source_table": 28
+  },
+  {
+    "division": "Chandrapur",
+    "kind": "depot",
+    "name": "",
+    "std": "07170",
+    "phone": "265546",
+    "mobile": "",
+    "source_table": 28
+  },
+  {
+    "division": "Chandrapur",
+    "kind": "depot",
+    "name": "",
+    "std": "07176",
+    "phone": "282948",
+    "mobile": "",
+    "source_table": 28
+  },
+  {
+    "division": "Chandrapur",
+    "kind": "bus_station",
+    "name": "चंद्रपूर",
+    "std": "07172",
+    "phone": "252151",
+    "mobile": "",
+    "source_table": 28
+  },
+  {
+    "division": "Chandrapur",
+    "kind": "bus_station",
+    "name": "वरोरा",
+    "std": "07176",
+    "phone": "282035",
+    "mobile": "",
+    "source_table": 28
+  },
+  {
+    "division": "Chandrapur",
+    "kind": "bus_station",
+    "name": "चिमूर",
+    "std": "07170",
+    "phone": "265542",
+    "mobile": "",
+    "source_table": 28
+  },
+  {
+    "division": "Chandrapur",
+    "kind": "bus_station",
+    "name": "ब्रह्मपुरी",
+    "std": "07177",
+    "phone": "272052",
+    "mobile": "",
+    "source_table": 28
+  },
+  {
+    "division": "Chandrapur",
+    "kind": "bus_station",
+    "name": "मुल",
+    "std": "07174",
+    "phone": "-",
+    "mobile": "",
+    "source_table": 28
+  },
+  {
+    "division": "Chandrapur",
+    "kind": "bus_station",
+    "name": "राजुरा",
+    "std": "07173",
+    "phone": "222146",
+    "mobile": "",
+    "source_table": 28
+  },
+  {
+    "division": "Chandrapur",
+    "kind": "bus_station",
+    "name": "गडचिरोली",
+    "std": "07132",
+    "phone": "232950",
+    "mobile": "",
+    "source_table": 28
+  },
+  {
+    "division": "Chandrapur",
+    "kind": "bus_station",
+    "name": "घुग्गुस",
+    "std": "07172",
+    "phone": "_",
+    "mobile": "",
+    "source_table": 28
+  },
+  {
+    "division": "Chandrapur",
+    "kind": "bus_station",
+    "name": "बल्लारपूर",
+    "std": "07172",
+    "phone": "240342",
+    "mobile": "",
+    "source_table": 28
+  },
+  {
+    "division": "Chandrapur",
+    "kind": "bus_station",
+    "name": "भद्रावती",
+    "std": "071175",
+    "phone": "266316",
+    "mobile": "",
+    "source_table": 28
+  },
+  {
+    "division": "Chandrapur",
+    "kind": "bus_station",
+    "name": "सिंदेवाही",
+    "std": "07178",
+    "phone": "288090",
+    "mobile": "",
+    "source_table": 28
+  },
+  {
+    "division": "Chandrapur",
+    "kind": "bus_station",
+    "name": "भद्रावती",
+    "std": "07175",
+    "phone": "266136",
+    "mobile": "",
+    "source_table": 28
+  },
+  {
+    "division": "Chandrapur",
+    "kind": "bus_station",
+    "name": "गोडपिंपरी",
+    "std": "07171",
+    "phone": "220157",
+    "mobile": "",
+    "source_table": 28
+  },
+  {
+    "division": "Chandrapur",
+    "kind": "bus_station",
+    "name": "वडसा",
+    "std": "07137",
+    "phone": "272060",
+    "mobile": "",
+    "source_table": 28
+  },
+  {
+    "division": "Chandrapur",
+    "kind": "bus_station",
+    "name": "आरमोरी",
+    "std": "07137",
+    "phone": "202040",
+    "mobile": "",
+    "source_table": 28
+  },
+  {
+    "division": "Chandrapur",
+    "kind": "bus_station",
+    "name": "अंचलेश्वर, गंट, चंद्रपूर",
+    "std": "07172",
+    "phone": "-",
+    "mobile": "",
+    "source_table": 28
+  },
+  {
+    "division": "Chandrapur",
+    "kind": "bus_station",
+    "name": "पोभूर्ना",
+    "std": "07172",
+    "phone": "-",
+    "mobile": "",
+    "source_table": 28
+  },
+  {
+    "division": "Chandrapur",
+    "kind": "bus_station",
+    "name": "गडचांदूर",
+    "std": "07173",
+    "phone": "-",
+    "mobile": "",
+    "source_table": 28
+  },
+  {
+    "division": "Bhandara",
+    "kind": "bus_station",
+    "name": "भंडारा",
+    "std": "07184",
+    "phone": "252234",
+    "mobile": "",
+    "source_table": 29
+  },
+  {
+    "division": "Bhandara",
+    "kind": "bus_station",
+    "name": "तुमसर",
+    "std": "07183",
+    "phone": "232343",
+    "mobile": "",
+    "source_table": 29
+  },
+  {
+    "division": "Bhandara",
+    "kind": "bus_station",
+    "name": "साकोली",
+    "std": "07186",
+    "phone": "236144",
+    "mobile": "",
+    "source_table": 29
+  },
+  {
+    "division": "Bhandara",
+    "kind": "bus_station",
+    "name": "पावनी",
+    "std": "07185",
+    "phone": "255245",
+    "mobile": "",
+    "source_table": 29
+  },
+  {
+    "division": "Bhandara",
+    "kind": "bus_station",
+    "name": "तिरोडा",
+    "std": "07198",
+    "phone": "254161",
+    "mobile": "",
+    "source_table": 29
+  },
+  {
+    "division": "Bhandara",
+    "kind": "bus_station",
+    "name": "गोंदिया",
+    "std": "07182",
+    "phone": "250063",
+    "mobile": "",
+    "source_table": 29
+  },
+  {
+    "division": "Bhandara",
+    "kind": "depot",
+    "name": "भंडारा",
+    "std": "07184",
+    "phone": "252423",
+    "mobile": "",
+    "source_table": 29
+  },
+  {
+    "division": "Bhandara",
+    "kind": "depot",
+    "name": "गोंदिया",
+    "std": "07182",
+    "phone": "251391",
+    "mobile": "",
+    "source_table": 29
+  },
+  {
+    "division": "Bhandara",
+    "kind": "depot",
+    "name": "तुमसर",
+    "std": "07183",
+    "phone": "232288",
+    "mobile": "",
+    "source_table": 29
+  },
+  {
+    "division": "Bhandara",
+    "kind": "depot",
+    "name": "तिरोडा",
+    "std": "07198",
+    "phone": "254164",
+    "mobile": "",
+    "source_table": 29
+  },
+  {
+    "division": "Bhandara",
+    "kind": "depot",
+    "name": "साकोली",
+    "std": "07186",
+    "phone": "236113",
+    "mobile": "",
+    "source_table": 29
+  },
+  {
+    "division": "Bhandara",
+    "kind": "depot",
+    "name": "पावनी",
+    "std": "07185",
+    "phone": "255498",
+    "mobile": "",
+    "source_table": 29
+  }
+]

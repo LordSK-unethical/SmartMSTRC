@@ -1,0 +1,818 @@
+[
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/ahmednagar-to-pune-bus-time-table",
+    "slug": "ahmednagar-to-pune",
+    "origin_slug": "Ahmednagar",
+    "destination_slug": "Pune"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/akkalkot-to-pune-bus-time-table",
+    "slug": "akkalkot-to-pune",
+    "origin_slug": "Akkalkot",
+    "destination_slug": "Pune"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/akkalkot-to-solapur-bus-time-table",
+    "slug": "akkalkot-to-solapur",
+    "origin_slug": "Akkalkot",
+    "destination_slug": "Solapur"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/akola-to-amravati-bus-time-table",
+    "slug": "akola-to-amravati",
+    "origin_slug": "Akola",
+    "destination_slug": "Amravati"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/akola-to-nagpur-bus-time-table",
+    "slug": "akola-to-nagpur",
+    "origin_slug": "Akola",
+    "destination_slug": "Nagpur"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/akola-to-pune-bus-time-table",
+    "slug": "akola-to-pune",
+    "origin_slug": "Akola",
+    "destination_slug": "Pune"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/alibaug-to-pune-bus-time-table",
+    "slug": "alibaug-to-pune",
+    "origin_slug": "Alibaug",
+    "destination_slug": "Pune"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/amravati-to-akola-bus-time-table",
+    "slug": "amravati-to-akola",
+    "origin_slug": "Amravati",
+    "destination_slug": "Akola"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/amravati-to-nagpur-bus-time-table",
+    "slug": "amravati-to-nagpur",
+    "origin_slug": "Amravati",
+    "destination_slug": "Nagpur"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/amravati-to-pune-bus-time-table",
+    "slug": "amravati-to-pune",
+    "origin_slug": "Amravati",
+    "destination_slug": "Pune"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/aurangabad-to-jalna-bus-time-table",
+    "slug": "aurangabad-to-jalna",
+    "origin_slug": "Aurangabad",
+    "destination_slug": "Jalna"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/aurangabad-to-mumbai-bus-time-table",
+    "slug": "aurangabad-to-mumbai",
+    "origin_slug": "Aurangabad",
+    "destination_slug": "Mumbai"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/aurangabad-to-nanded-bus-time-table",
+    "slug": "aurangabad-to-nanded",
+    "origin_slug": "Aurangabad",
+    "destination_slug": "Nanded"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/aurangabad-to-pune-bus-time-table",
+    "slug": "aurangabad-to-pune",
+    "origin_slug": "Aurangabad",
+    "destination_slug": "Pune"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/baramati-to-pune-bus-time-table",
+    "slug": "baramati-to-pune",
+    "origin_slug": "Baramati",
+    "destination_slug": "Pune"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/beed-to-pune-bus-time-table",
+    "slug": "beed-to-pune",
+    "origin_slug": "Beed",
+    "destination_slug": "Pune"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/bhandara-to-nagpur-bus-time-table",
+    "slug": "bhandara-to-nagpur",
+    "origin_slug": "Bhandara",
+    "destination_slug": "Nagpur"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/borivali-to-nashik-bus-time-table",
+    "slug": "borivali-to-nashik",
+    "origin_slug": "Borivali",
+    "destination_slug": "Nashik"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/borivali-to-shirdi-bus-time-table",
+    "slug": "borivali-to-shirdi",
+    "origin_slug": "Borivali",
+    "destination_slug": "Shirdi"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/chandrapur-to-nagpur-bus-time-table",
+    "slug": "chandrapur-to-nagpur",
+    "origin_slug": "Chandrapur",
+    "destination_slug": "Nagpur"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/chandrapur-to-pune-bus-time-table",
+    "slug": "chandrapur-to-pune",
+    "origin_slug": "Chandrapur",
+    "destination_slug": "Pune"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/chiplun-to-mumbai-bus-time-table",
+    "slug": "chiplun-to-mumbai",
+    "origin_slug": "Chiplun",
+    "destination_slug": "Mumbai"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/chiplun-to-pune-bus-time-table",
+    "slug": "chiplun-to-pune",
+    "origin_slug": "Chiplun",
+    "destination_slug": "Pune"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/dadar-to-pune-bus-time-table",
+    "slug": "dadar-to-pune",
+    "origin_slug": "Dadar",
+    "destination_slug": "Pune"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/dharashiv-to-pune-bus-time-table",
+    "slug": "dharashiv-to-pune",
+    "origin_slug": "Dharashiv",
+    "destination_slug": "Pune"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/dhule-to-mumbai-bus-time-table",
+    "slug": "dhule-to-mumbai",
+    "origin_slug": "Dhule",
+    "destination_slug": "Mumbai"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/dhule-to-pune-bus-time-table",
+    "slug": "dhule-to-pune",
+    "origin_slug": "Dhule",
+    "destination_slug": "Pune"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/goa-to-mumbai-bus-time-table",
+    "slug": "goa-to-mumbai",
+    "origin_slug": "Goa",
+    "destination_slug": "Mumbai"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/goa-to-pune-bus-time-table",
+    "slug": "goa-to-pune",
+    "origin_slug": "Goa",
+    "destination_slug": "Pune"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/gondia-to-nagpur-bus-time-table",
+    "slug": "gondia-to-nagpur",
+    "origin_slug": "Gondia",
+    "destination_slug": "Nagpur"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/jalgaon-to-mumbai-bus-time-table",
+    "slug": "jalgaon-to-mumbai",
+    "origin_slug": "Jalgaon",
+    "destination_slug": "Mumbai"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/jalgaon-to-pune-bus-time-table",
+    "slug": "jalgaon-to-pune",
+    "origin_slug": "Jalgaon",
+    "destination_slug": "Pune"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/jalna-to-aurangabad-bus-time-table",
+    "slug": "jalna-to-aurangabad",
+    "origin_slug": "Jalna",
+    "destination_slug": "Aurangabad"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/kalyan-to-nashik-bus-time-table",
+    "slug": "kalyan-to-nashik",
+    "origin_slug": "Kalyan",
+    "destination_slug": "Nashik"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/kalyan-to-pune-bus-time-table",
+    "slug": "kalyan-to-pune",
+    "origin_slug": "Kalyan",
+    "destination_slug": "Pune"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/kankavli-to-mumbai-bus-time-table",
+    "slug": "kankavli-to-mumbai",
+    "origin_slug": "Kankavli",
+    "destination_slug": "Mumbai"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/kankavli-to-pune-bus-time-table",
+    "slug": "kankavli-to-pune",
+    "origin_slug": "Kankavli",
+    "destination_slug": "Pune"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/kolhapur-to-mumbai-bus-time-table",
+    "slug": "kolhapur-to-mumbai",
+    "origin_slug": "Kolhapur",
+    "destination_slug": "Mumbai"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/kolhapur-to-pune-bus-time-table",
+    "slug": "kolhapur-to-pune",
+    "origin_slug": "Kolhapur",
+    "destination_slug": "Pune"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/kolhapur-to-solapur-bus-time-table",
+    "slug": "kolhapur-to-solapur",
+    "origin_slug": "Kolhapur",
+    "destination_slug": "Solapur"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/latur-to-mumbai-bus-time-table",
+    "slug": "latur-to-mumbai",
+    "origin_slug": "Latur",
+    "destination_slug": "Mumbai"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/latur-to-pune-bus-time-table",
+    "slug": "latur-to-pune",
+    "origin_slug": "Latur",
+    "destination_slug": "Pune"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/mahabaleshwar-to-pune-bus-time-table",
+    "slug": "mahabaleshwar-to-pune",
+    "origin_slug": "Mahabaleshwar",
+    "destination_slug": "Pune"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/mumbai-to-alibaug-bus-time-table",
+    "slug": "mumbai-to-alibaug",
+    "origin_slug": "Mumbai",
+    "destination_slug": "Alibaug"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/mumbai-to-aurangabad-bus-time-table",
+    "slug": "mumbai-to-aurangabad",
+    "origin_slug": "Mumbai",
+    "destination_slug": "Aurangabad"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/mumbai-to-chiplun-bus-time-table",
+    "slug": "mumbai-to-chiplun",
+    "origin_slug": "Mumbai",
+    "destination_slug": "Chiplun"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/mumbai-to-dhule-bus-time-table",
+    "slug": "mumbai-to-dhule",
+    "origin_slug": "Mumbai",
+    "destination_slug": "Dhule"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/mumbai-to-goa-bus-time-table",
+    "slug": "mumbai-to-goa",
+    "origin_slug": "Mumbai",
+    "destination_slug": "Goa"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/mumbai-to-jalgaon-bus-time-table",
+    "slug": "mumbai-to-jalgaon",
+    "origin_slug": "Mumbai",
+    "destination_slug": "Jalgaon"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/mumbai-to-kankavli-bus-time-table",
+    "slug": "mumbai-to-kankavli",
+    "origin_slug": "Mumbai",
+    "destination_slug": "Kankavli"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/mumbai-to-kolhapur-bus-time-table",
+    "slug": "mumbai-to-kolhapur",
+    "origin_slug": "Mumbai",
+    "destination_slug": "Kolhapur"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/mumbai-to-latur-bus-time-table",
+    "slug": "mumbai-to-latur",
+    "origin_slug": "Mumbai",
+    "destination_slug": "Latur"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/mumbai-to-mahabaleshwar-bus-time-table",
+    "slug": "mumbai-to-mahabaleshwar",
+    "origin_slug": "Mumbai",
+    "destination_slug": "Mahabaleshwar"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/mumbai-to-nanded-bus-time-table",
+    "slug": "mumbai-to-nanded",
+    "origin_slug": "Mumbai",
+    "destination_slug": "Nanded"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/mumbai-to-nashik-bus-time-table",
+    "slug": "mumbai-to-nashik",
+    "origin_slug": "Mumbai",
+    "destination_slug": "Nashik"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/mumbai-to-pandharpur-bus-time-table",
+    "slug": "mumbai-to-pandharpur",
+    "origin_slug": "Mumbai",
+    "destination_slug": "Pandharpur"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/mumbai-to-pune-bus-time-table",
+    "slug": "mumbai-to-pune",
+    "origin_slug": "Mumbai",
+    "destination_slug": "Pune"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/mumbai-to-ratnagiri-bus-time-table",
+    "slug": "mumbai-to-ratnagiri",
+    "origin_slug": "Mumbai",
+    "destination_slug": "Ratnagiri"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/mumbai-to-sangli-bus-time-table",
+    "slug": "mumbai-to-sangli",
+    "origin_slug": "Mumbai",
+    "destination_slug": "Sangli"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/mumbai-to-satara-bus-time-table",
+    "slug": "mumbai-to-satara",
+    "origin_slug": "Mumbai",
+    "destination_slug": "Satara"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/mumbai-to-sawantwadi-bus-time-table",
+    "slug": "mumbai-to-sawantwadi",
+    "origin_slug": "Mumbai",
+    "destination_slug": "Sawantwadi"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/mumbai-to-shegaon-bus-time-table",
+    "slug": "mumbai-to-shegaon",
+    "origin_slug": "Mumbai",
+    "destination_slug": "Shegaon"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/mumbai-to-shirdi-bus-time-table",
+    "slug": "mumbai-to-shirdi",
+    "origin_slug": "Mumbai",
+    "destination_slug": "Shirdi"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/mumbai-to-solapur-bus-time-table",
+    "slug": "mumbai-to-solapur",
+    "origin_slug": "Mumbai",
+    "destination_slug": "Solapur"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/nagpur-to-akola-bus-time-table",
+    "slug": "nagpur-to-akola",
+    "origin_slug": "Nagpur",
+    "destination_slug": "Akola"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/nagpur-to-amravati-bus-time-table",
+    "slug": "nagpur-to-amravati",
+    "origin_slug": "Nagpur",
+    "destination_slug": "Amravati"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/nagpur-to-bhandara-bus-time-table",
+    "slug": "nagpur-to-bhandara",
+    "origin_slug": "Nagpur",
+    "destination_slug": "Bhandara"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/nagpur-to-chandrapur-bus-time-table",
+    "slug": "nagpur-to-chandrapur",
+    "origin_slug": "Nagpur",
+    "destination_slug": "Chandrapur"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/nagpur-to-gondia-bus-time-table",
+    "slug": "nagpur-to-gondia",
+    "origin_slug": "Nagpur",
+    "destination_slug": "Gondia"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/nagpur-to-pune-bus-time-table",
+    "slug": "nagpur-to-pune",
+    "origin_slug": "Nagpur",
+    "destination_slug": "Pune"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/nagpur-to-wardha-bus-time-table",
+    "slug": "nagpur-to-wardha",
+    "origin_slug": "Nagpur",
+    "destination_slug": "Wardha"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/nagpur-to-yavatmal-bus-time-table",
+    "slug": "nagpur-to-yavatmal",
+    "origin_slug": "Nagpur",
+    "destination_slug": "Yavatmal"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/nanded-to-aurangabad-bus-time-table",
+    "slug": "nanded-to-aurangabad",
+    "origin_slug": "Nanded",
+    "destination_slug": "Aurangabad"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/nanded-to-mumbai-bus-time-table",
+    "slug": "nanded-to-mumbai",
+    "origin_slug": "Nanded",
+    "destination_slug": "Mumbai"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/nanded-to-pune-bus-time-table",
+    "slug": "nanded-to-pune",
+    "origin_slug": "Nanded",
+    "destination_slug": "Pune"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/nashik-to-aurangabad-bus-time-table",
+    "slug": "nashik-to-aurangabad",
+    "origin_slug": "Nashik",
+    "destination_slug": "Aurangabad"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/nashik-to-borivali-bus-time-table",
+    "slug": "nashik-to-borivali",
+    "origin_slug": "Nashik",
+    "destination_slug": "Borivali"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/nashik-to-kalyan-bus-time-table",
+    "slug": "nashik-to-kalyan",
+    "origin_slug": "Nashik",
+    "destination_slug": "Kalyan"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/nashik-to-pune-bus-time-table",
+    "slug": "nashik-to-pune",
+    "origin_slug": "Nashik",
+    "destination_slug": "Pune"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/nashik-to-shirdi-bus-time-table",
+    "slug": "nashik-to-shirdi",
+    "origin_slug": "Nashik",
+    "destination_slug": "Shirdi"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/nashik-to-thane-bus-time-table",
+    "slug": "nashik-to-thane",
+    "origin_slug": "Nashik",
+    "destination_slug": "Thane"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/nashik-to-trimbakeshwar-bus-time-table",
+    "slug": "nashik-to-trimbakeshwar",
+    "origin_slug": "Nashik",
+    "destination_slug": "Trimbakeshwar"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/pandharpur-to-mumbai-bus-time-table",
+    "slug": "pandharpur-to-mumbai",
+    "origin_slug": "Pandharpur",
+    "destination_slug": "Mumbai"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/pandharpur-to-pune-bus-time-table",
+    "slug": "pandharpur-to-pune",
+    "origin_slug": "Pandharpur",
+    "destination_slug": "Pune"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/pune-to-ahmednagar-bus-time-table",
+    "slug": "pune-to-ahmednagar",
+    "origin_slug": "Pune",
+    "destination_slug": "Ahmednagar"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/pune-to-akkalkot-bus-time-table",
+    "slug": "pune-to-akkalkot",
+    "origin_slug": "Pune",
+    "destination_slug": "Akkalkot"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/pune-to-akola-bus-time-table",
+    "slug": "pune-to-akola",
+    "origin_slug": "Pune",
+    "destination_slug": "Akola"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/pune-to-alibaug-bus-time-table",
+    "slug": "pune-to-alibaug",
+    "origin_slug": "Pune",
+    "destination_slug": "Alibaug"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/pune-to-amravati-bus-time-table",
+    "slug": "pune-to-amravati",
+    "origin_slug": "Pune",
+    "destination_slug": "Amravati"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/pune-to-aurangabad-bus-time-table",
+    "slug": "pune-to-aurangabad",
+    "origin_slug": "Pune",
+    "destination_slug": "Aurangabad"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/pune-to-baramati-bus-time-table",
+    "slug": "pune-to-baramati",
+    "origin_slug": "Pune",
+    "destination_slug": "Baramati"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/pune-to-beed-bus-time-table",
+    "slug": "pune-to-beed",
+    "origin_slug": "Pune",
+    "destination_slug": "Beed"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/pune-to-chandrapur-bus-time-table",
+    "slug": "pune-to-chandrapur",
+    "origin_slug": "Pune",
+    "destination_slug": "Chandrapur"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/pune-to-chiplun-bus-time-table",
+    "slug": "pune-to-chiplun",
+    "origin_slug": "Pune",
+    "destination_slug": "Chiplun"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/pune-to-dharashiv-bus-time-table",
+    "slug": "pune-to-dharashiv",
+    "origin_slug": "Pune",
+    "destination_slug": "Dharashiv"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/pune-to-dhule-bus-time-table",
+    "slug": "pune-to-dhule",
+    "origin_slug": "Pune",
+    "destination_slug": "Dhule"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/pune-to-goa-bus-time-table",
+    "slug": "pune-to-goa",
+    "origin_slug": "Pune",
+    "destination_slug": "Goa"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/pune-to-jalgaon-bus-time-table",
+    "slug": "pune-to-jalgaon",
+    "origin_slug": "Pune",
+    "destination_slug": "Jalgaon"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/pune-to-kankavli-bus-time-table",
+    "slug": "pune-to-kankavli",
+    "origin_slug": "Pune",
+    "destination_slug": "Kankavli"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/pune-to-kolhapur-bus-time-table",
+    "slug": "pune-to-kolhapur",
+    "origin_slug": "Pune",
+    "destination_slug": "Kolhapur"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/pune-to-latur-bus-time-table",
+    "slug": "pune-to-latur",
+    "origin_slug": "Pune",
+    "destination_slug": "Latur"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/pune-to-mahabaleshwar-bus-time-table",
+    "slug": "pune-to-mahabaleshwar",
+    "origin_slug": "Pune",
+    "destination_slug": "Mahabaleshwar"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/pune-to-mumbai-bus-time-table",
+    "slug": "pune-to-mumbai",
+    "origin_slug": "Pune",
+    "destination_slug": "Mumbai"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/pune-to-nagpur-bus-time-table",
+    "slug": "pune-to-nagpur",
+    "origin_slug": "Pune",
+    "destination_slug": "Nagpur"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/pune-to-nanded-bus-time-table",
+    "slug": "pune-to-nanded",
+    "origin_slug": "Pune",
+    "destination_slug": "Nanded"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/pune-to-nashik-bus-time-table",
+    "slug": "pune-to-nashik",
+    "origin_slug": "Pune",
+    "destination_slug": "Nashik"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/pune-to-pandharpur-bus-time-table",
+    "slug": "pune-to-pandharpur",
+    "origin_slug": "Pune",
+    "destination_slug": "Pandharpur"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/pune-to-sangli-bus-time-table",
+    "slug": "pune-to-sangli",
+    "origin_slug": "Pune",
+    "destination_slug": "Sangli"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/pune-to-satara-bus-time-table",
+    "slug": "pune-to-satara",
+    "origin_slug": "Pune",
+    "destination_slug": "Satara"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/pune-to-shegaon-bus-time-table",
+    "slug": "pune-to-shegaon",
+    "origin_slug": "Pune",
+    "destination_slug": "Shegaon"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/pune-to-shirdi-bus-time-table",
+    "slug": "pune-to-shirdi",
+    "origin_slug": "Pune",
+    "destination_slug": "Shirdi"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/pune-to-solapur-bus-time-table",
+    "slug": "pune-to-solapur",
+    "origin_slug": "Pune",
+    "destination_slug": "Solapur"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/pune-to-tuljapur-bus-time-table",
+    "slug": "pune-to-tuljapur",
+    "origin_slug": "Pune",
+    "destination_slug": "Tuljapur"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/ratnagiri-to-mumbai-bus-time-table",
+    "slug": "ratnagiri-to-mumbai",
+    "origin_slug": "Ratnagiri",
+    "destination_slug": "Mumbai"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/sangli-to-mumbai-bus-time-table",
+    "slug": "sangli-to-mumbai",
+    "origin_slug": "Sangli",
+    "destination_slug": "Mumbai"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/satara-to-mumbai-bus-time-table",
+    "slug": "satara-to-mumbai",
+    "origin_slug": "Satara",
+    "destination_slug": "Mumbai"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/sawantwadi-to-mumbai-bus-time-table",
+    "slug": "sawantwadi-to-mumbai",
+    "origin_slug": "Sawantwadi",
+    "destination_slug": "Mumbai"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/shegaon-to-mumbai-bus-time-table",
+    "slug": "shegaon-to-mumbai",
+    "origin_slug": "Shegaon",
+    "destination_slug": "Mumbai"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/shegaon-to-pune-bus-time-table",
+    "slug": "shegaon-to-pune",
+    "origin_slug": "Shegaon",
+    "destination_slug": "Pune"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/shirdi-to-borivali-bus-time-table",
+    "slug": "shirdi-to-borivali",
+    "origin_slug": "Shirdi",
+    "destination_slug": "Borivali"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/shirdi-to-mumbai-bus-time-table",
+    "slug": "shirdi-to-mumbai",
+    "origin_slug": "Shirdi",
+    "destination_slug": "Mumbai"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/shirdi-to-pune-bus-time-table",
+    "slug": "shirdi-to-pune",
+    "origin_slug": "Shirdi",
+    "destination_slug": "Pune"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/solapur-to-akkalkot-bus-time-table",
+    "slug": "solapur-to-akkalkot",
+    "origin_slug": "Solapur",
+    "destination_slug": "Akkalkot"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/solapur-to-kolhapur-bus-time-table",
+    "slug": "solapur-to-kolhapur",
+    "origin_slug": "Solapur",
+    "destination_slug": "Kolhapur"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/solapur-to-mumbai-bus-time-table",
+    "slug": "solapur-to-mumbai",
+    "origin_slug": "Solapur",
+    "destination_slug": "Mumbai"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/solapur-to-pune-bus-time-table",
+    "slug": "solapur-to-pune",
+    "origin_slug": "Solapur",
+    "destination_slug": "Pune"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/solapur-to-tuljapur-bus-time-table",
+    "slug": "solapur-to-tuljapur",
+    "origin_slug": "Solapur",
+    "destination_slug": "Tuljapur"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/swargate-to-dadar-bus-time-table",
+    "slug": "swargate-to-dadar",
+    "origin_slug": "Swargate",
+    "destination_slug": "Dadar"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/thane-to-nashik-bus-time-table",
+    "slug": "thane-to-nashik",
+    "origin_slug": "Thane",
+    "destination_slug": "Nashik"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/thane-to-pune-bus-time-table",
+    "slug": "thane-to-pune",
+    "origin_slug": "Thane",
+    "destination_slug": "Pune"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/thane-to-shirdi-bus-time-table",
+    "slug": "thane-to-shirdi",
+    "origin_slug": "Thane",
+    "destination_slug": "Shirdi"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/trimbakeshwar-to-nashik-bus-time-table",
+    "slug": "trimbakeshwar-to-nashik",
+    "origin_slug": "Trimbakeshwar",
+    "destination_slug": "Nashik"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/tuljapur-to-pune-bus-time-table",
+    "slug": "tuljapur-to-pune",
+    "origin_slug": "Tuljapur",
+    "destination_slug": "Pune"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/tuljapur-to-solapur-bus-time-table",
+    "slug": "tuljapur-to-solapur",
+    "origin_slug": "Tuljapur",
+    "destination_slug": "Solapur"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/wardha-to-nagpur-bus-time-table",
+    "slug": "wardha-to-nagpur",
+    "origin_slug": "Wardha",
+    "destination_slug": "Nagpur"
+  },
+  {
+    "url": "https://msrtc.shivrajsinh.in/routes/yavatmal-to-nagpur-bus-time-table",
+    "slug": "yavatmal-to-nagpur",
+    "origin_slug": "Yavatmal",
+    "destination_slug": "Nagpur"
+  }
+]

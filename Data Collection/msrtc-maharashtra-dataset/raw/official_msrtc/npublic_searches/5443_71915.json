@@ -1,0 +1,14 @@
+{
+  "from_id": "5443",
+  "to_id": "71915",
+  "from_key": "MUMBAI_CENTRAL",
+  "to_key": "MAPUSA",
+  "from_label": "मुंबई सेंट्रल MCT-MUMBAI CENTRAL-MUMBAI-MUMBAI",
+  "to_label": "म्हापसा MPSA-MAPUSA-GOA-GOA",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 0,
+  "services": [],
+  "route_details": {},
+  "no_services_message": true
+}

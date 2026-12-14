@@ -1,0 +1,36 @@
+{
+  "from_id": "8922",
+  "to_id": "74760",
+  "from_key": "SHIVAJINAGAR",
+  "to_key": "INDORE",
+  "from_label": "नविन शिवाजीनगर पुणे SNGR-NEW SHIVAJI NAGAR PUNE-HAVELI-PUNE",
+  "to_label": "इंदौर INDR-INDORE-MP-MP",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 1,
+  "services": [
+    {
+      "row_index": 0,
+      "btn_id": "datatable-avl-bus-services:0:j_idt210",
+      "service_no": "L5617/3 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_0_j_idt210\",{id:\"datatable-avl-bus-services:0:j_idt210\"});});",
+      "bus_type": "ORDINARY INTERSTATE EXPRESS",
+      "fare_inr": 1210.0,
+      "route_name": "NEW SHIVAJI NAGAR PUNE TO INDORE VIA SANGAMNER",
+      "starting_point": "NEW SHIVAJI NAGAR PUNE",
+      "ending_point": "INDORE",
+      "departure_time": "06:00",
+      "arrival_time": "20:15",
+      "duration_raw": "14:15"
+    }
+  ],
+  "route_details": {
+    "L5617/3 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_0_j_idt210\",{id:\"datatable-avl-bus-services:0:j_idt210\"});});": {
+      "route_name": "NEW SHIVAJI NAGAR PUNE TO INDORE VIA SANGAMNER",
+      "bus_type": "ORDINARY INTERSTATE EXPRESS",
+      "starting_point": "NEW SHIVAJI NAGAR PUNE",
+      "ending_point": "INDORE",
+      "stops": []
+    }
+  },
+  "no_services_message": false
+}

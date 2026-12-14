@@ -1,0 +1,98 @@
+[
+  {
+    "division_mr": "मुंबई",
+    "route_mr": "दादर (मुंबई)-पुणे रेल्वे स्टेशन (औंध )",
+    "daily_trips": "20",
+    "category": "AC-SHIVNERI"
+  },
+  {
+    "division_mr": "मुंबई",
+    "route_mr": "दादर - मुंबई - पुणे रेल्वे स्टेशन( चिंचवड)",
+    "daily_trips": "36",
+    "category": "AC-SHIVNERI"
+  },
+  {
+    "division_mr": "मुंबई",
+    "route_mr": "दादर - स्वारगेट (पुणे )",
+    "daily_trips": "36",
+    "category": "AC-SHIVNERI"
+  },
+  {
+    "division_mr": "ठाणे",
+    "route_mr": "ठाणे-पुणे (स्वारगेट)",
+    "daily_trips": "36",
+    "category": "AC-SHIVNERI"
+  },
+  {
+    "division_mr": "ठाणे",
+    "route_mr": "बोरीवली - स्वारगेट",
+    "daily_trips": "24",
+    "category": "AC-SHIVNERI"
+  },
+  {
+    "division_mr": "ठाणे",
+    "route_mr": "ठाणे-पुणे ( रेल्वे- स्टेशन )",
+    "daily_trips": "6",
+    "category": "AC-SHIVNERI"
+  },
+  {
+    "division_mr": "पुणे",
+    "route_mr": "पुणे रेल्वे स्टेशन - दादर(मुंबई)",
+    "daily_trips": "86",
+    "category": "AC-SHIVNERI"
+  },
+  {
+    "division_mr": "पुणे",
+    "route_mr": "पुणे (शिवाजीनगर)-नाशिक",
+    "daily_trips": "2 2",
+    "category": "AC-SHIVNERI"
+  },
+  {
+    "division_mr": "पुणे",
+    "route_mr": "पुणे (स्वारगेट)-ठाणे",
+    "daily_trips": "40",
+    "category": "AC-SHIVNERI"
+  },
+  {
+    "division_mr": "पुणे",
+    "route_mr": "पुणे (स्वारगेट) बोरीवली (मुंबई)",
+    "daily_trips": "34",
+    "category": "AC-SHIVNERI"
+  },
+  {
+    "division_mr": "पुणे",
+    "route_mr": "पुणे (शिवाजीनगर)-छत्रपती संभाजीनगर",
+    "daily_trips": "12",
+    "category": "AC-SHIVNERI"
+  },
+  {
+    "division_mr": "स्वारगेट – दादर (मुंबई)",
+    "route_mr": "४०",
+    "daily_trips": "",
+    "category": "AC-SHIVNERI"
+  },
+  {
+    "division_mr": "स्वारगेट – दादर (मुंबई)",
+    "route_mr": "पुणे शिवाजीनगर नाशिक (जनशिवनेरी)",
+    "daily_trips": "2 2",
+    "category": "AC-SHIVNERI"
+  },
+  {
+    "division_mr": "स्वारगेट – दादर (मुंबई)",
+    "route_mr": "पुणे रेल्वे स्टेशन - कोल्हापूर",
+    "daily_trips": "6",
+    "category": "AC-SHIVNERI"
+  },
+  {
+    "division_mr": "छत्रपती संभाजीनगर",
+    "route_mr": "छत्रपती संभाजीनगर - पुणे- शिवाजीनगर",
+    "daily_trips": "2",
+    "category": "AC-SHIVNERI"
+  },
+  {
+    "division_mr": "नाशिक",
+    "route_mr": "नाशिक – पुणे (जनशिवनेरी)",
+    "daily_trips": "2 2",
+    "category": "AC-SHIVNERI"
+  }
+]

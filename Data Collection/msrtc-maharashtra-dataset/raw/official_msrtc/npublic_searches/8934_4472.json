@@ -1,0 +1,14 @@
+{
+  "from_id": "8934",
+  "to_id": "4472",
+  "from_key": "SWARGATE",
+  "to_key": "THANE_CBS",
+  "from_label": "स्वारगेट पुणे SWR-SWARGATE, PUNE-HAVELI-PUNE",
+  "to_label": "ठाणे सी. बी. एस THNCBS-THANE CBS-THANE-THANE",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 0,
+  "services": [],
+  "route_details": {},
+  "no_services_message": true
+}

@@ -1,0 +1,14 @@
+{
+  "from_id": "5528",
+  "to_id": "9968",
+  "from_key": "PAREL",
+  "to_key": "JUNNAR",
+  "from_label": "संत मडकेबुवा चौक परळ SMCP-SANT MADKEBUWA CHOWK PAREL-MUMBAI-MUMBAI",
+  "to_label": "जुन्नर JNR-JUNNAR-JUNNAR-PUNE",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 0,
+  "services": [],
+  "route_details": {},
+  "no_services_message": true
+}

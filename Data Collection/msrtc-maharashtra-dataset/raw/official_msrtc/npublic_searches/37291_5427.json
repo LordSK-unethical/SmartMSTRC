@@ -1,0 +1,14 @@
+{
+  "from_id": "37291",
+  "to_id": "5427",
+  "from_key": "GANGAPUR",
+  "to_key": "KURLA",
+  "from_label": "गंगापूर GGP-GANGAPUR-GANGAPUR-CHHATRAPATI SAMBHAJINAGAR",
+  "to_label": "कुर्ला नेहरु नगर KNN-KURLA NEHRU NAGAR-MUMBAI-MUMBAI",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 0,
+  "services": [],
+  "route_details": {},
+  "no_services_message": true
+}

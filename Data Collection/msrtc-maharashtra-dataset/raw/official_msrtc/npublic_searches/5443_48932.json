@@ -1,0 +1,129 @@
+{
+  "from_id": "5443",
+  "to_id": "48932",
+  "from_key": "MUMBAI_CENTRAL",
+  "to_key": "SOLAPUR",
+  "from_label": "मुंबई सेंट्रल MCT-MUMBAI CENTRAL-MUMBAI-MUMBAI",
+  "to_label": "सोलापूर SLP-SOLAPUR-SOLAPUR-SOLAPUR",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 6,
+  "services": [
+    {
+      "row_index": 0,
+      "btn_id": "datatable-avl-bus-services:0:j_idt210",
+      "service_no": "L1818/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_0_j_idt210\",{id:\"datatable-avl-bus-services:0:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 805.0,
+      "route_name": "MUMBAI CENTRAL TO TULJAPUR VIA SOLAPUR",
+      "starting_point": "MUMBAI CENTRAL",
+      "ending_point": "SOLAPUR",
+      "departure_time": "07:00",
+      "arrival_time": "17:10",
+      "duration_raw": "10:10"
+    },
+    {
+      "row_index": 1,
+      "btn_id": "datatable-avl-bus-services:1:j_idt210",
+      "service_no": "L6958/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_1_j_idt210\",{id:\"datatable-avl-bus-services:1:j_idt210\"});});",
+      "bus_type": "ORDINARY INTERSTATE EXPRESS",
+      "fare_inr": 805.0,
+      "route_name": "MUMBAI CENTRAL TO SOLAPUR VIA INDAPUR",
+      "starting_point": "MUMBAI CENTRAL",
+      "ending_point": "SOLAPUR",
+      "departure_time": "08:00",
+      "arrival_time": "17:45",
+      "duration_raw": "09:45"
+    },
+    {
+      "row_index": 2,
+      "btn_id": "datatable-avl-bus-services:2:j_idt210",
+      "service_no": "L1846/2 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_2_j_idt210\",{id:\"datatable-avl-bus-services:2:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 805.0,
+      "route_name": "MUMBAI CENTRAL TO OMERGA VIA SOLAPUR",
+      "starting_point": "MUMBAI CENTRAL",
+      "ending_point": "SOLAPUR",
+      "departure_time": "16:00",
+      "arrival_time": "02:35",
+      "duration_raw": "10:35"
+    },
+    {
+      "row_index": 3,
+      "btn_id": "datatable-avl-bus-services:3:j_idt210",
+      "service_no": "L2237/3 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_3_j_idt210\",{id:\"datatable-avl-bus-services:3:j_idt210\"});});",
+      "bus_type": "SLEEPER SEATER ORDINARY",
+      "fare_inr": 1095.0,
+      "route_name": "MUMBAI CENTRAL TO GANGAPUR VIA AKKALKOT",
+      "starting_point": "MUMBAI CENTRAL",
+      "ending_point": "SOLAPUR",
+      "departure_time": "18:30",
+      "arrival_time": "03:54",
+      "duration_raw": "09:24"
+    },
+    {
+      "row_index": 4,
+      "btn_id": "datatable-avl-bus-services:4:j_idt210",
+      "service_no": "L0024/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_4_j_idt210\",{id:\"datatable-avl-bus-services:4:j_idt210\"});});",
+      "bus_type": "ORDINARY INTERSTATE EXPRESS",
+      "fare_inr": 805.0,
+      "route_name": "MUMBAI CENTRAL TO SOLAPUR VIA INDAPUR",
+      "starting_point": "MUMBAI CENTRAL",
+      "ending_point": "SOLAPUR",
+      "departure_time": "20:00",
+      "arrival_time": "05:45",
+      "duration_raw": "09:45"
+    },
+    {
+      "row_index": 5,
+      "btn_id": "datatable-avl-bus-services:5:j_idt210",
+      "service_no": "L7702/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_5_j_idt210\",{id:\"datatable-avl-bus-services:5:j_idt210\"});});",
+      "bus_type": "SLEEPER ORDINARY",
+      "fare_inr": 1180.0,
+      "route_name": "MUMBAI CENTRAL TO SOLAPUR VIA CHANDNI CHOWK",
+      "starting_point": "MUMBAI CENTRAL",
+      "ending_point": "SOLAPUR",
+      "departure_time": "21:30",
+      "arrival_time": "06:40",
+      "duration_raw": "09:10"
+    }
+  ],
+  "route_details": {
+    "L1818/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_0_j_idt210\",{id:\"datatable-avl-bus-services:0:j_idt210\"});});": {
+      "route_name": "MUMBAI CENTRAL TO TULJAPUR VIA SOLAPUR",
+      "bus_type": "ORDINARY",
+      "starting_point": "MUMBAI CENTRAL",
+      "ending_point": "SOLAPUR",
+      "stops": []
+    },
+    "L6958/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_1_j_idt210\",{id:\"datatable-avl-bus-services:1:j_idt210\"});});": {
+      "route_name": "MUMBAI CENTRAL TO SOLAPUR VIA INDAPUR",
+      "bus_type": "ORDINARY INTERSTATE EXPRESS",
+      "starting_point": "MUMBAI CENTRAL",
+      "ending_point": "SOLAPUR",
+      "stops": []
+    },
+    "L1846/2 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_2_j_idt210\",{id:\"datatable-avl-bus-services:2:j_idt210\"});});": {
+      "route_name": "MUMBAI CENTRAL TO OMERGA VIA SOLAPUR",
+      "bus_type": "ORDINARY",
+      "starting_point": "MUMBAI CENTRAL",
+      "ending_point": "SOLAPUR",
+      "stops": []
+    },
+    "L2237/3 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_3_j_idt210\",{id:\"datatable-avl-bus-services:3:j_idt210\"});});": {
+      "route_name": "MUMBAI CENTRAL TO GANGAPUR VIA AKKALKOT",
+      "bus_type": "SLEEPER SEATER ORDINARY",
+      "starting_point": "MUMBAI CENTRAL",
+      "ending_point": "SOLAPUR",
+      "stops": []
+    },
+    "L7702/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_5_j_idt210\",{id:\"datatable-avl-bus-services:5:j_idt210\"});});": {
+      "route_name": "MUMBAI CENTRAL TO SOLAPUR VIA CHANDNI CHOWK",
+      "bus_type": "SLEEPER ORDINARY",
+      "starting_point": "MUMBAI CENTRAL",
+      "ending_point": "SOLAPUR",
+      "stops": []
+    }
+  },
+  "no_services_message": false
+}

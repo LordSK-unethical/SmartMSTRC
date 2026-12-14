@@ -1,0 +1,76 @@
+{
+  "from_id": "8934",
+  "to_id": "8041",
+  "from_key": "SWARGATE",
+  "to_key": "BOISAR",
+  "from_label": "स्वारगेट पुणे SWR-SWARGATE, PUNE-HAVELI-PUNE",
+  "to_label": "बोईसर BSR-BOISAR-PALGHAR-PALGHAR",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 3,
+  "services": [
+    {
+      "row_index": 0,
+      "btn_id": "datatable-avl-bus-services:0:j_idt210",
+      "service_no": "L2615/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_0_j_idt210\",{id:\"datatable-avl-bus-services:0:j_idt210\"});});",
+      "bus_type": "SLEEPER SEATER ORDINARY",
+      "fare_inr": 690.0,
+      "route_name": "TULJAPUR TO BOISAR",
+      "starting_point": "SWARGATE, PUNE",
+      "ending_point": "BOISAR",
+      "departure_time": "00:23",
+      "arrival_time": "05:10",
+      "duration_raw": "04:47"
+    },
+    {
+      "row_index": 1,
+      "btn_id": "datatable-avl-bus-services:1:j_idt210",
+      "service_no": "L2522/2 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_1_j_idt210\",{id:\"datatable-avl-bus-services:1:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 510.0,
+      "route_name": "KOLHAPUR TO BOISAR VIA PALGHAR",
+      "starting_point": "SWARGATE, PUNE",
+      "ending_point": "BOISAR",
+      "departure_time": "11:25",
+      "arrival_time": "16:44",
+      "duration_raw": "05:19"
+    },
+    {
+      "row_index": 2,
+      "btn_id": "datatable-avl-bus-services:2:j_idt210",
+      "service_no": "L2608/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_2_j_idt210\",{id:\"datatable-avl-bus-services:2:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 500.0,
+      "route_name": "GONDAVALE TO BOISAR VIA SWARGATE, PUNE",
+      "starting_point": "SWARGATE, PUNE",
+      "ending_point": "BOISAR",
+      "departure_time": "12:04",
+      "arrival_time": "18:10",
+      "duration_raw": "06:06"
+    }
+  ],
+  "route_details": {
+    "L2615/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_0_j_idt210\",{id:\"datatable-avl-bus-services:0:j_idt210\"});});": {
+      "route_name": "TULJAPUR TO BOISAR",
+      "bus_type": "SLEEPER SEATER ORDINARY",
+      "starting_point": "SWARGATE, PUNE",
+      "ending_point": "BOISAR",
+      "stops": []
+    },
+    "L2522/2 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_1_j_idt210\",{id:\"datatable-avl-bus-services:1:j_idt210\"});});": {
+      "route_name": "KOLHAPUR TO BOISAR VIA PALGHAR",
+      "bus_type": "ORDINARY",
+      "starting_point": "SWARGATE, PUNE",
+      "ending_point": "BOISAR",
+      "stops": []
+    },
+    "L2608/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_2_j_idt210\",{id:\"datatable-avl-bus-services:2:j_idt210\"});});": {
+      "route_name": "GONDAVALE TO BOISAR VIA SWARGATE, PUNE",
+      "bus_type": "ORDINARY",
+      "starting_point": "SWARGATE, PUNE",
+      "ending_point": "BOISAR",
+      "stops": []
+    }
+  },
+  "no_services_message": false
+}

@@ -1,0 +1,14 @@
+{
+  "from_id": "17330",
+  "to_id": "18468",
+  "from_key": "TARAKPUR",
+  "to_key": "KOPARGAON",
+  "from_label": "तारकपुर TKPR-TARAKPUR-AHMEDNAGAR-AHMEDNAGAR",
+  "to_label": "कोपरगाव KOP-KOPARGAON-KOPARGAON-AHMEDNAGAR",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 0,
+  "services": [],
+  "route_details": {},
+  "no_services_message": true
+}

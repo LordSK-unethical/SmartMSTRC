@@ -1,0 +1,36 @@
+{
+  "from_id": "5427",
+  "to_id": "86352",
+  "from_key": "KURLA",
+  "to_key": "DHARASHIV",
+  "from_label": "कुर्ला नेहरु नगर KNN-KURLA NEHRU NAGAR-MUMBAI-MUMBAI",
+  "to_label": "धाराशिव DRSHV-DHARASHIV-DHARASHIV-DHARASHIV",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 1,
+  "services": [
+    {
+      "row_index": 0,
+      "btn_id": "datatable-avl-bus-services:0:j_idt210",
+      "service_no": "L1642/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_0_j_idt210\",{id:\"datatable-avl-bus-services:0:j_idt210\"});});",
+      "bus_type": "SLEEPER ORDINARY",
+      "fare_inr": 1180.0,
+      "route_name": "MUMBAI CENTRAL TO DHARASHIV VIA SION",
+      "starting_point": "KURLA NEHRU NAGAR",
+      "ending_point": "DHARASHIV",
+      "departure_time": "18:20",
+      "arrival_time": "05:14",
+      "duration_raw": "10:54"
+    }
+  ],
+  "route_details": {
+    "L1642/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_0_j_idt210\",{id:\"datatable-avl-bus-services:0:j_idt210\"});});": {
+      "route_name": "MUMBAI CENTRAL TO DHARASHIV VIA SION",
+      "bus_type": "SLEEPER ORDINARY",
+      "starting_point": "KURLA NEHRU NAGAR",
+      "ending_point": "DHARASHIV",
+      "stops": []
+    }
+  },
+  "no_services_message": false
+}

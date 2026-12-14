@@ -1,0 +1,49 @@
+{
+  "from_id": "85069",
+  "to_id": "8922",
+  "from_key": "NAGPUR",
+  "to_key": "SHIVAJINAGAR",
+  "from_label": "नागपुर NGPCBS-NAGPUR-NAGPUR-NAGPUR",
+  "to_label": "नविन शिवाजीनगर पुणे SNGR-NEW SHIVAJI NAGAR PUNE-HAVELI-PUNE",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 2,
+  "services": [
+    {
+      "row_index": 0,
+      "btn_id": "datatable-avl-bus-services:0:j_idt210",
+      "service_no": "V4605/2 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_0_j_idt210\",{id:\"datatable-avl-bus-services:0:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 1420.0,
+      "route_name": "NAGPUR TO NEW SHIVAJI NAGAR PUNE VIA CHATRAPATI SAMBHAJI NAGAR",
+      "starting_point": "NAGPUR",
+      "ending_point": "NEW SHIVAJI NAGAR PUNE",
+      "departure_time": "11:35",
+      "arrival_time": "04:25",
+      "duration_raw": "16:50"
+    },
+    {
+      "row_index": 1,
+      "btn_id": "datatable-avl-bus-services:1:j_idt210",
+      "service_no": "V4625/3 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_1_j_idt210\",{id:\"datatable-avl-bus-services:1:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 1420.0,
+      "route_name": "NAGPUR TO NEW SHIVAJI NAGAR PUNE VIA CHATRAPATI SAMBHAJI NAGAR",
+      "starting_point": "NAGPUR",
+      "ending_point": "NEW SHIVAJI NAGAR PUNE",
+      "departure_time": "17:00",
+      "arrival_time": "09:50",
+      "duration_raw": "16:50"
+    }
+  ],
+  "route_details": {
+    "V4605/2 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_0_j_idt210\",{id:\"datatable-avl-bus-services:0:j_idt210\"});});": {
+      "route_name": "NAGPUR TO NEW SHIVAJI NAGAR PUNE VIA CHATRAPATI SAMBHAJI NAGAR",
+      "bus_type": "ORDINARY",
+      "starting_point": "NAGPUR",
+      "ending_point": "NEW SHIVAJI NAGAR PUNE",
+      "stops": []
+    }
+  },
+  "no_services_message": false
+}

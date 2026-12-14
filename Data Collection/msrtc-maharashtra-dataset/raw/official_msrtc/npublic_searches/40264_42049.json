@@ -1,0 +1,36 @@
+{
+  "from_id": "40264",
+  "to_id": "42049",
+  "from_key": "LATUR",
+  "to_key": "UDGIR",
+  "from_label": "लातूर LTR-LATUR-LATUR-LATUR",
+  "to_label": "उदगीर UDG-UDGIR-UDGIR-LATUR",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 1,
+  "services": [
+    {
+      "row_index": 0,
+      "btn_id": "datatable-avl-bus-services:0:j_idt210",
+      "service_no": "L284/2/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_0_j_idt210\",{id:\"datatable-avl-bus-services:0:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 145.0,
+      "route_name": "GANGAPUR TO UDGIR VIA KEJ",
+      "starting_point": "LATUR",
+      "ending_point": "UDGIR",
+      "departure_time": "17:36",
+      "arrival_time": "19:30",
+      "duration_raw": "01:53"
+    }
+  ],
+  "route_details": {
+    "L284/2/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_0_j_idt210\",{id:\"datatable-avl-bus-services:0:j_idt210\"});});": {
+      "route_name": "GANGAPUR TO UDGIR VIA KEJ",
+      "bus_type": "ORDINARY",
+      "starting_point": "LATUR",
+      "ending_point": "UDGIR",
+      "stops": []
+    }
+  },
+  "no_services_message": false
+}

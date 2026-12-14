@@ -1,0 +1,36 @@
+{
+  "from_id": "48932",
+  "to_id": "86352",
+  "from_key": "SOLAPUR",
+  "to_key": "DHARASHIV",
+  "from_label": "सोलापूर SLP-SOLAPUR-SOLAPUR-SOLAPUR",
+  "to_label": "धाराशिव DRSHV-DHARASHIV-DHARASHIV-DHARASHIV",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 1,
+  "services": [
+    {
+      "row_index": 0,
+      "btn_id": "datatable-avl-bus-services:0:j_idt210",
+      "service_no": "L279/2/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_0_j_idt210\",{id:\"datatable-avl-bus-services:0:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 145.0,
+      "route_name": "AKKALKOT TO GANGAPUR",
+      "starting_point": "SOLAPUR",
+      "ending_point": "DHARASHIV",
+      "departure_time": "08:14",
+      "arrival_time": "09:53",
+      "duration_raw": "01:38"
+    }
+  ],
+  "route_details": {
+    "L279/2/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_0_j_idt210\",{id:\"datatable-avl-bus-services:0:j_idt210\"});});": {
+      "route_name": "AKKALKOT TO GANGAPUR",
+      "bus_type": "ORDINARY",
+      "starting_point": "SOLAPUR",
+      "ending_point": "DHARASHIV",
+      "stops": []
+    }
+  },
+  "no_services_message": false
+}

@@ -1,0 +1,14 @@
+{
+  "from_id": "60272",
+  "to_id": "61336",
+  "from_key": "NANDURBAR",
+  "to_key": "SHAHADA",
+  "from_label": "नंदुरबार NBR-NANDURBAR-NANDURBAR-NANDURBAR",
+  "to_label": "शहादा SHHD-SHAHADA-SHAHADA-NANDURBAR",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 0,
+  "services": [],
+  "route_details": {},
+  "no_services_message": true
+}

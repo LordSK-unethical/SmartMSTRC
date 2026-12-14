@@ -1,0 +1,14 @@
+{
+  "from_id": "73235",
+  "to_id": "48932",
+  "from_key": "BIJAPUR",
+  "to_key": "SOLAPUR",
+  "from_label": "विजयापुरा BJP-BIJAPUR-KAR-KAR",
+  "to_label": "सोलापूर SLP-SOLAPUR-SOLAPUR-SOLAPUR",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 0,
+  "services": [],
+  "route_details": {},
+  "no_services_message": true
+}

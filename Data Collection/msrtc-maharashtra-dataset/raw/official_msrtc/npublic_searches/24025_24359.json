@@ -1,0 +1,14 @@
+{
+  "from_id": "24025",
+  "to_id": "24359",
+  "from_key": "ICHALKARANJI",
+  "to_key": "KOLHAPUR",
+  "from_label": "इचलकरंजी ICHL-ICHALKARANJI-HATKANANGALE-KOLHAPUR",
+  "to_label": "कोल्हापूर KLPCBS-KOLHAPUR-KARVIR-KOLHAPUR",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 0,
+  "services": [],
+  "route_details": {},
+  "no_services_message": true
+}

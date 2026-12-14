@@ -1,0 +1,56 @@
+{
+  "from_id": "71045",
+  "to_id": "83193",
+  "from_key": "HYDERABAD",
+  "to_key": "NANDED",
+  "from_label": "हैद्राबाद HYBD-HYDERABAD-TELANGANA-TELANGANA",
+  "to_label": "नांदेड NND-NANDED-NANDED-NANDED",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 2,
+  "services": [
+    {
+      "row_index": 0,
+      "btn_id": "datatable-avl-bus-services:0:j_idt210",
+      "service_no": "L1917/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_0_j_idt210\",{id:\"datatable-avl-bus-services:0:j_idt210\"});});",
+      "bus_type": "ORDINARY INTERSTATE EXPRESS",
+      "fare_inr": 530.0,
+      "route_name": "HYDERABAD TO PARBHANI",
+      "starting_point": "HYDERABAD",
+      "ending_point": "NANDED",
+      "departure_time": "06:30",
+      "arrival_time": "13:45",
+      "duration_raw": "07:15"
+    },
+    {
+      "row_index": 1,
+      "btn_id": "datatable-avl-bus-services:1:j_idt210",
+      "service_no": "L1902/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_1_j_idt210\",{id:\"datatable-avl-bus-services:1:j_idt210\"});});",
+      "bus_type": "ORDINARY INTERSTATE EXPRESS",
+      "fare_inr": 510.0,
+      "route_name": "HYDERABAD TO HINGOLI",
+      "starting_point": "HYDERABAD",
+      "ending_point": "NANDED",
+      "departure_time": "10:00",
+      "arrival_time": "17:56",
+      "duration_raw": "07:56"
+    }
+  ],
+  "route_details": {
+    "L1917/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_0_j_idt210\",{id:\"datatable-avl-bus-services:0:j_idt210\"});});": {
+      "route_name": "HYDERABAD TO PARBHANI",
+      "bus_type": "ORDINARY INTERSTATE EXPRESS",
+      "starting_point": "HYDERABAD",
+      "ending_point": "NANDED",
+      "stops": []
+    },
+    "L1902/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_1_j_idt210\",{id:\"datatable-avl-bus-services:1:j_idt210\"});});": {
+      "route_name": "HYDERABAD TO HINGOLI",
+      "bus_type": "ORDINARY INTERSTATE EXPRESS",
+      "starting_point": "HYDERABAD",
+      "ending_point": "NANDED",
+      "stops": []
+    }
+  },
+  "no_services_message": false
+}

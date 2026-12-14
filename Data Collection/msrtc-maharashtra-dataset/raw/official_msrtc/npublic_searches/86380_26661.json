@@ -1,0 +1,156 @@
+{
+  "from_id": "86380",
+  "to_id": "26661",
+  "from_key": "WASHIM",
+  "to_key": "RISOD",
+  "from_label": "वाशिम WSM-WASHIM-WASHIM-WASHIM",
+  "to_label": "रिसोड RSD-RISOD-RISOD-WASHIM",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 7,
+  "services": [
+    {
+      "row_index": 0,
+      "btn_id": "datatable-avl-bus-services:0:j_idt210",
+      "service_no": "L9221/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_0_j_idt210\",{id:\"datatable-avl-bus-services:0:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 90.0,
+      "route_name": "WASHIM TO PIMPRI CHINCHWAD",
+      "starting_point": "WASHIM",
+      "ending_point": "RISOD",
+      "departure_time": "06:30",
+      "arrival_time": "07:20",
+      "duration_raw": "00:50"
+    },
+    {
+      "row_index": 1,
+      "btn_id": "datatable-avl-bus-services:1:j_idt210",
+      "service_no": "L9245/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_1_j_idt210\",{id:\"datatable-avl-bus-services:1:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 90.0,
+      "route_name": "WASHIM TO SHIRDI",
+      "starting_point": "WASHIM",
+      "ending_point": "RISOD",
+      "departure_time": "08:30",
+      "arrival_time": "09:20",
+      "duration_raw": "00:50"
+    },
+    {
+      "row_index": 2,
+      "btn_id": "datatable-avl-bus-services:2:j_idt210",
+      "service_no": "S256193/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_2_j_idt210\",{id:\"datatable-avl-bus-services:2:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 90.0,
+      "route_name": "WASHIM TO RISOD VIA RITHAD",
+      "starting_point": "WASHIM",
+      "ending_point": "RISOD",
+      "departure_time": "11:30",
+      "arrival_time": "12:45",
+      "duration_raw": "01:15"
+    },
+    {
+      "row_index": 3,
+      "btn_id": "datatable-avl-bus-services:3:j_idt210",
+      "service_no": "M10825/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_3_j_idt210\",{id:\"datatable-avl-bus-services:3:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 90.0,
+      "route_name": "WASHIM TO CIDCO CHATRAPATI SAMBHAJI NAGAR VIA LONAR",
+      "starting_point": "WASHIM",
+      "ending_point": "RISOD",
+      "departure_time": "11:30",
+      "arrival_time": "12:20",
+      "duration_raw": "00:50"
+    },
+    {
+      "row_index": 4,
+      "btn_id": "datatable-avl-bus-services:4:j_idt210",
+      "service_no": "L9239/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_4_j_idt210\",{id:\"datatable-avl-bus-services:4:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 90.0,
+      "route_name": "KARANJA TO CIDCO CHATRAPATI SAMBHAJI NAGAR VIA RISOD",
+      "starting_point": "WASHIM",
+      "ending_point": "RISOD",
+      "departure_time": "12:45",
+      "arrival_time": "13:35",
+      "duration_raw": "00:50"
+    },
+    {
+      "row_index": 5,
+      "btn_id": "datatable-avl-bus-services:5:j_idt210",
+      "service_no": "L9262/2 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_5_j_idt210\",{id:\"datatable-avl-bus-services:5:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 90.0,
+      "route_name": "CHANDRAPUR TO RISOD",
+      "starting_point": "WASHIM",
+      "ending_point": "RISOD",
+      "departure_time": "15:00",
+      "arrival_time": "15:50",
+      "duration_raw": "00:50"
+    },
+    {
+      "row_index": 6,
+      "btn_id": "datatable-avl-bus-services:6:j_idt210",
+      "service_no": "L9302/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_6_j_idt210\",{id:\"datatable-avl-bus-services:6:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 90.0,
+      "route_name": "NAGPUR TO RISOD",
+      "starting_point": "WASHIM",
+      "ending_point": "RISOD",
+      "departure_time": "15:10",
+      "arrival_time": "16:00",
+      "duration_raw": "00:50"
+    }
+  ],
+  "route_details": {
+    "L9221/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_0_j_idt210\",{id:\"datatable-avl-bus-services:0:j_idt210\"});});": {
+      "route_name": "WASHIM TO PIMPRI CHINCHWAD",
+      "bus_type": "ORDINARY",
+      "starting_point": "WASHIM",
+      "ending_point": "RISOD",
+      "stops": []
+    },
+    "L9245/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_1_j_idt210\",{id:\"datatable-avl-bus-services:1:j_idt210\"});});": {
+      "route_name": "WASHIM TO SHIRDI",
+      "bus_type": "ORDINARY",
+      "starting_point": "WASHIM",
+      "ending_point": "RISOD",
+      "stops": []
+    },
+    "S256193/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_2_j_idt210\",{id:\"datatable-avl-bus-services:2:j_idt210\"});});": {
+      "route_name": "WASHIM TO RISOD VIA RITHAD",
+      "bus_type": "ORDINARY",
+      "starting_point": "WASHIM",
+      "ending_point": "RISOD",
+      "stops": []
+    },
+    "M10825/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_3_j_idt210\",{id:\"datatable-avl-bus-services:3:j_idt210\"});});": {
+      "route_name": "WASHIM TO CIDCO CHATRAPATI SAMBHAJI NAGAR VIA LONAR",
+      "bus_type": "ORDINARY",
+      "starting_point": "WASHIM",
+      "ending_point": "RISOD",
+      "stops": []
+    },
+    "L9239/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_4_j_idt210\",{id:\"datatable-avl-bus-services:4:j_idt210\"});});": {
+      "route_name": "KARANJA TO CIDCO CHATRAPATI SAMBHAJI NAGAR VIA RISOD",
+      "bus_type": "ORDINARY",
+      "starting_point": "WASHIM",
+      "ending_point": "RISOD",
+      "stops": []
+    },
+    "L9262/2 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_5_j_idt210\",{id:\"datatable-avl-bus-services:5:j_idt210\"});});": {
+      "route_name": "CHANDRAPUR TO RISOD",
+      "bus_type": "ORDINARY",
+      "starting_point": "WASHIM",
+      "ending_point": "RISOD",
+      "stops": []
+    },
+    "L9302/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_6_j_idt210\",{id:\"datatable-avl-bus-services:6:j_idt210\"});});": {
+      "route_name": "NAGPUR TO RISOD",
+      "bus_type": "ORDINARY",
+      "starting_point": "WASHIM",
+      "ending_point": "RISOD",
+      "stops": []
+    }
+  },
+  "no_services_message": false
+}

@@ -1,0 +1,14 @@
+{
+  "from_id": "4472",
+  "to_id": "8236",
+  "from_key": "THANE_CBS",
+  "to_key": "PALGHAR",
+  "from_label": "ठाणे सी. बी. एस THNCBS-THANE CBS-THANE-THANE",
+  "to_label": "पालघर PGR-PALGHAR-PALGHAR-PALGHAR",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 0,
+  "services": [],
+  "route_details": {},
+  "no_services_message": true
+}

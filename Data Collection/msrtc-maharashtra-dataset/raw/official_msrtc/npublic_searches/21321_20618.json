@@ -1,0 +1,14 @@
+{
+  "from_id": "21321",
+  "to_id": "20618",
+  "from_key": "SANGAMNER",
+  "to_key": "SHIRDI",
+  "from_label": "संगमनेर SMR-SANGAMNER-SANGAMNER-AHMEDNAGAR",
+  "to_label": "शिर्डी SRDI-SHIRDI-RAHATA-AHMEDNAGAR",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 0,
+  "services": [],
+  "route_details": {},
+  "no_services_message": true
+}

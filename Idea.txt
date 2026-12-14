@@ -1,0 +1,55 @@
+
+For Mobile Client
+
+Tech Stack :- 
+1. Flutter and Dart for UI 
+2. FastAPI for Server Communication 
+
+Features :-
+1. Users can enter their current location and destination, the app should show them busses 
+starting from their current location to destination or busses passing through their current location
+to their location and their fares also the bus types if possible vehicle registeration number too.
+2. Users should be able to track their own busses location through the mobile app 
+3. USers should be able to navigate to the nearest MSRTC ST stand.
+4. Users should be able to pay for the tickets using the mobile app 
+------------------------------------------------------------------------------------------------------
+
+For Conductor Client
+
+Tech Stack :- 
+1. Flutter and Dart for UI 
+2. FastAPI for Server Communication 
+
+Features :- 
+1. Conductor should be able to issue tickets for their route.
+2. App should be able to accept online payments
+3. In the background the app should be able to keep a headcount of that particular bus and sync it with 
+the backend Server
+4. Breakdown Alert 
+-------------------------------------------------------------------------------------------------------
+
+For backend Server
+
+Tech Stack :- 
+1. CLI for UI
+2. Python for the Server
+3. PostgresSQL for DataBase 
+
+Features :- 
+1. Collect and provide the live location of the bus to the Clients.
+2. Sync and accurate headcount of every bus Using the Conductor client and display it on the Mobile Client.
+3. Accept User Query and return busses for their route using the Query. 
+4. (Prototype) manipulate location of the Bus and display it on the Clients.
+------------------------------------------------------------------------------------------------------
+
+For Admin Dashboard :- 
+
+Tech Stack :- 
+1. React & TypeScript for UI 
+2. FastAPI for Communication
+
+Features :-
+1. live location tracking of all the buses on a map 
+2. metrics like - Depot-Wise Turnout Ratio, Live Breakdown & SOS Tracker, Live Revenue Ticker, Driver & Conductor Duty Roster,
+Attendance & Absenteeism Heatmap, Driver Behavior Scoring
+-------------------------------------------------------------------------------------------------------

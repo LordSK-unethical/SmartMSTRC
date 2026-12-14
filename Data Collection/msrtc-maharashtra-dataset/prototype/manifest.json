@@ -1,0 +1,55 @@
+{
+ "dataset": "Smart MSRTC Maharashtra — prototype-ready export",
+ "generated": "2026-12-02",
+ "split_rule": "Group A = completeness_status=='complete_verified' AND >=2 geolocated stops; Group B = every other preserved route. Nothing deleted.",
+ "source_of_truth": "json/*.json (full statewide catalogue)",
+ "group_a": {
+  "routes": 450,
+  "route_stops": 18885,
+  "stops": 4027,
+  "stops_with_coordinates": 118,
+  "services": 1154,
+  "fares": 508,
+  "prototype_status": "verified"
+ },
+ "group_b": {
+  "routes": 1990,
+  "route_stops": 6718,
+  "stops": 1469,
+  "services": 3165,
+  "fares": 1706
+ },
+ "split_completeness": {
+  "routes_a_plus_b": 2440,
+  "route_stops_a_plus_b": 25603,
+  "services_a_plus_b": 4319,
+  "fares_a_plus_b": 2214,
+  "stops_referenced_by_any_route": 4665,
+  "stops_not_referenced_by_any_route": 3451,
+  "note": "Groups split routes/route_stops/services/fares exhaustively (A+B == full catalogue). Stops are split by the routes that reference them; a stop served by both an A and a B route appears in both stop tables. Stops referenced by no route_stop remain only in json/stops.json."
+ },
+ "full_catalogue": {
+  "routes": 2440,
+  "stops": 8116,
+  "route_stops": 25603,
+  "services": 4319,
+  "fares": 2214,
+  "depots": 278,
+  "districts": 36,
+  "sources": 46
+ },
+ "geographic": {
+  "geolocated_stops": 139,
+  "geolocated_stops_used_by_group_a": 118,
+  "quarantined_matches_excluded": 23
+ },
+ "status_vocabulary": [
+  "verified",
+  "sourced_unverified",
+  "provisional",
+  "derived",
+  "needs_review",
+  "unresolved",
+  "quarantined"
+ ]
+}

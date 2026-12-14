@@ -1,0 +1,89 @@
+{
+  "from_id": "60272",
+  "to_id": "72946",
+  "from_key": "NANDURBAR",
+  "to_key": "SURAT",
+  "from_label": "नंदुरबार NBR-NANDURBAR-NANDURBAR-NANDURBAR",
+  "to_label": "सूरत SRT-SURAT-GUJ-GUJ",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 4,
+  "services": [
+    {
+      "row_index": 0,
+      "btn_id": "datatable-avl-bus-services:0:j_idt210",
+      "service_no": "M9623/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_0_j_idt210\",{id:\"datatable-avl-bus-services:0:j_idt210\"});});",
+      "bus_type": "ORDINARY INTERSTATE EXPRESS",
+      "fare_inr": 275.0,
+      "route_name": "SHAHADA TO SURAT VIA KATHARDE DIGAR",
+      "starting_point": "NANDURBAR",
+      "ending_point": "SURAT",
+      "departure_time": "07:39",
+      "arrival_time": "11:45",
+      "duration_raw": "04:05"
+    },
+    {
+      "row_index": 1,
+      "btn_id": "datatable-avl-bus-services:1:j_idt210",
+      "service_no": "M12661/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_1_j_idt210\",{id:\"datatable-avl-bus-services:1:j_idt210\"});});",
+      "bus_type": "ORDINARY INTERSTATE EXPRESS",
+      "fare_inr": 270.0,
+      "route_name": "DONDAICHA TO UDHANA",
+      "starting_point": "NANDURBAR",
+      "ending_point": "SURAT",
+      "departure_time": "08:06",
+      "arrival_time": "12:26",
+      "duration_raw": "04:20"
+    },
+    {
+      "row_index": 2,
+      "btn_id": "datatable-avl-bus-services:2:j_idt210",
+      "service_no": "L8327/2 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_2_j_idt210\",{id:\"datatable-avl-bus-services:2:j_idt210\"});});",
+      "bus_type": "ORDINARY INTERSTATE EXPRESS",
+      "fare_inr": 260.0,
+      "route_name": "CHOPADA TO UDHANA",
+      "starting_point": "NANDURBAR",
+      "ending_point": "SURAT",
+      "departure_time": "10:36",
+      "arrival_time": "14:28",
+      "duration_raw": "03:52"
+    },
+    {
+      "row_index": 3,
+      "btn_id": "datatable-avl-bus-services:3:j_idt210",
+      "service_no": "M12663/0 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_3_j_idt210\",{id:\"datatable-avl-bus-services:3:j_idt210\"});});",
+      "bus_type": "ORDINARY INTERSTATE EXPRESS",
+      "fare_inr": 270.0,
+      "route_name": "DONDAICHA TO UDHANA",
+      "starting_point": "NANDURBAR",
+      "ending_point": "SURAT",
+      "departure_time": "12:21",
+      "arrival_time": "16:41",
+      "duration_raw": "04:20"
+    }
+  ],
+  "route_details": {
+    "M9623/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_0_j_idt210\",{id:\"datatable-avl-bus-services:0:j_idt210\"});});": {
+      "route_name": "SHAHADA TO SURAT VIA KATHARDE DIGAR",
+      "bus_type": "ORDINARY INTERSTATE EXPRESS",
+      "starting_point": "NANDURBAR",
+      "ending_point": "SURAT",
+      "stops": []
+    },
+    "M12661/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_1_j_idt210\",{id:\"datatable-avl-bus-services:1:j_idt210\"});});": {
+      "route_name": "DONDAICHA TO UDHANA",
+      "bus_type": "ORDINARY INTERSTATE EXPRESS",
+      "starting_point": "NANDURBAR",
+      "ending_point": "SURAT",
+      "stops": []
+    },
+    "L8327/2 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_2_j_idt210\",{id:\"datatable-avl-bus-services:2:j_idt210\"});});": {
+      "route_name": "CHOPADA TO UDHANA",
+      "bus_type": "ORDINARY INTERSTATE EXPRESS",
+      "starting_point": "NANDURBAR",
+      "ending_point": "SURAT",
+      "stops": []
+    }
+  },
+  "no_services_message": false
+}

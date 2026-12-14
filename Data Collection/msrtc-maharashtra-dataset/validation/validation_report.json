@@ -1,0 +1,40 @@
+{
+  "stats": {
+    "stops": 8116,
+    "routes": 2440,
+    "route_stops": 25603,
+    "services": 4319,
+    "fares": 2214,
+    "depots": 278,
+    "districts": 36,
+    "sources": 46
+  },
+  "errors": [],
+  "warnings": [
+    {
+      "code": "DUP_ROUTE_STOP",
+      "message": "routes with a stop appearing more than once: 104",
+      "count": 104
+    },
+    {
+      "code": "DISTRICT_STATE_CONFLICT",
+      "message": "stops whose district is a non-Maharashtra district but state=Maharashtra (preserved): 9",
+      "count": 9
+    },
+    {
+      "code": "NULL_DISTRICT",
+      "message": "stops with null district (source gap, preserved): 2003",
+      "count": 2003
+    },
+    {
+      "code": "GEOM_ENDPOINT",
+      "message": "RTE_NP_TARAKPUR_NEW_SHIVAJI_NA_7496A1: geometry start endpoint not corroborated by any input stop coordinate (an input stop has no coordinate in the catalogue)",
+      "count": 1
+    },
+    {
+      "code": "GEOM_ENDPOINT",
+      "message": "RTE_NP_KOLHAPUR_RATNAGIRI_93C4B9: geometry start endpoint not corroborated by any input stop coordinate (an input stop has no coordinate in the catalogue)",
+      "count": 1
+    }
+  ]
+}

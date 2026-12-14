@@ -1,0 +1,14 @@
+{
+  "from_id": "27083",
+  "to_id": "59524",
+  "from_key": "AMRAVATI",
+  "to_key": "YAVATMAL",
+  "from_label": "अमरावती AMT-AMRAVATI-AMRAVATI-AMRAVATI",
+  "to_label": "य.माळ YTL-YAVATMAL-YAVATMAL-YAVATMAL",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 0,
+  "services": [],
+  "route_details": {},
+  "no_services_message": false
+}

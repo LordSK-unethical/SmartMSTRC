@@ -1,0 +1,2738 @@
+{
+  "generated_at": "2026-12-02T12:52:08.980428+00:00",
+  "verified_coord_pool": {
+    "seed_stop_coords": 10,
+    "verified_matches_added": 184,
+    "total": 194
+  },
+  "complete_verified_routes": 552,
+  "eligible_ge_2_verified_stops": 479,
+  "eligible_after_excluding_unusable": 475,
+  "excluded_unusable_route_ids": [
+    "RTE_NP_KOLHAPUR_DADAR_EAST_0AF242",
+    "RTE_NP_KOLHAPUR_DADAR_EAST_C3CF6F",
+    "RTE_NP_KOLHAPUR_DADAR_EAST_FDD6D4",
+    "RTE_NP_KOLHAPUR_RATNAGIRI_58AB4B"
+  ],
+  "eligibility_change_correction_driven": {
+    "newly_eligible_from_correction": [
+      "RTE_DADAR_EAST_PUNE_RLY_STN",
+      "RTE_NP_AHERI_GADCHIROLI_4E8CDA",
+      "RTE_NP_AHERI_GADCHIROLI_6F60BA",
+      "RTE_NP_AHERI_GADCHIROLI_B60FAB",
+      "RTE_NP_AKOLA_BULDHANA_181000",
+      "RTE_NP_AKOLA_BULDHANA_7DD0E8",
+      "RTE_NP_AKOLA_BULDHANA_EC1CA0",
+      "RTE_NP_AKOLA_MURTIZAPUR_8D669E",
+      "RTE_NP_ALIBAG_MAHAD_910F1C",
+      "RTE_NP_AMRAVATI_AKOLA_3D858D",
+      "RTE_NP_AMRAVATI_AKOLA_840300",
+      "RTE_NP_AMRAVATI_AKOLA_933464",
+      "RTE_NP_AMRAVATI_AKOLA_AEF6FB",
+      "RTE_NP_AMRAVATI_AKOLA_D1B4E5",
+      "RTE_NP_AMRAVATI_BULDHANA_1CD414",
+      "RTE_NP_AMRAVATI_BULDHANA_255688",
+      "RTE_NP_AMRAVATI_BULDHANA_54CF15",
+      "RTE_NP_AMRAVATI_BULDHANA_812923",
+      "RTE_NP_AMRAVATI_NAGPUR_838D9A",
+      "RTE_NP_AMRAVATI_NAGPUR_87723D",
+      "RTE_NP_AMRAVATI_NAGPUR_A41095",
+      "RTE_NP_AMRAVATI_NAGPUR_B9E696",
+      "RTE_NP_AMRAVATI_NAGPUR_DC2A20",
+      "RTE_NP_AMRAVATI_PARATWADA_8A347B",
+      "RTE_NP_AMRAVATI_WARDHA_73C6D4",
+      "RTE_NP_AMRAVATI_WARDHA_E32B91",
+      "RTE_NP_AMRAVATI_WARDHA_E3AFBA",
+      "RTE_NP_AMRAVATI_WARUD_1C3EAF",
+      "RTE_NP_AMRAVATI_WARUD_BDE088",
+      "RTE_NP_AMRAVATI_WARUD_D9CDF7",
+      "RTE_NP_AMRAVATI_WASHIM_184ED0",
+      "RTE_NP_AMRAVATI_WASHIM_4A4013",
+      "RTE_NP_AMRAVATI_WASHIM_8CA12B",
+      "RTE_NP_AMRAVATI_WASHIM_CF53A1",
+      "RTE_NP_BEED_CHATRAPATI_SAM_4D243E",
+      "RTE_NP_BHANDARA_NAGPUR_080D4C",
+      "RTE_NP_BHANDARA_SAKOLI_69794E",
+      "RTE_NP_BHANDARA_SAKOLI_FDB018",
+      "RTE_NP_BORIVALI_NANCY_MAHAD_43770F",
+      "RTE_NP_BORIVALI_NANCY_MAHAD_6FD3A5",
+      "RTE_NP_BORIVALI_NANCY_MAHAD_A3B314",
+      "RTE_NP_BORIVALI_NANCY_RATNAGIRI_E35FC4",
+      "RTE_NP_BULDHANA_KHAMGAON_266162",
+      "RTE_NP_BULDHANA_SHEGAON_D5B4CF",
+      "RTE_NP_CHANDRAPUR_BALLARPUR_0E061F",
+      "RTE_NP_CHANDRAPUR_BALLARPUR_0F02DC",
+      "RTE_NP_CHANDRAPUR_BALLARPUR_478833",
+      "RTE_NP_CHANDRAPUR_GADCHIROLI_DCA195",
+      "RTE_NP_CHANDRAPUR_NAGPUR_3BBDB8",
+      "RTE_NP_CHANDRAPUR_NAGPUR_557BA7",
+      "RTE_NP_CHANDRAPUR_WARDHA_370D22",
+      "RTE_NP_CHANDRAPUR_WARDHA_39C280",
+      "RTE_NP_CHANDRAPUR_WARORA_201BD0",
+      "RTE_NP_CHANDRAPUR_WARORA_58EF6A",
+      "RTE_NP_CHANDRAPUR_WARORA_5DC136",
+      "RTE_NP_CHANDRAPUR_WARORA_73730D",
+      "RTE_NP_CHANDRAPUR_YAVATMAL_0510D3",
+      "RTE_NP_CHATRAPATI_SAM_AKOLA_A803D6",
+      "RTE_NP_CHATRAPATI_SAM_AMRAVATI_268F0B",
+      "RTE_NP_CHATRAPATI_SAM_AMRAVATI_DA912E",
+      "RTE_NP_CHATRAPATI_SAM_BEED_A1B3CE",
+      "RTE_NP_CHATRAPATI_SAM_HINGOLI_E93992",
+      "RTE_NP_CHATRAPATI_SAM_JALNA_5688AB",
+      "RTE_NP_CHATRAPATI_SAM_JALNA_8954F1",
+      "RTE_NP_CHATRAPATI_SAM_NAGPUR_278403",
+      "RTE_NP_CHATRAPATI_SAM_NASHIK_CBS_7DE09F",
+      "RTE_NP_CHATRAPATI_SAM_NEW_SHIVAJI_NA_607800",
+      "RTE_NP_CHATRAPATI_SAM_PAITHAN_839301",
+      "RTE_NP_CHATRAPATI_SAM_PAITHAN_B93557",
+      "RTE_NP_CHATRAPATI_SAM_PARBHANI_FED9F2",
+      "RTE_NP_CHATRAPATI_SAM_SILLOD_4877BE",
+      "RTE_NP_CHATRAPATI_SAM_TARAKPUR_20A4A0",
+      "RTE_NP_CHATRAPATI_SAM_TARAKPUR_B6BDB6",
+      "RTE_NP_CHATRAPATI_SAM_VAIJAPUR_880E35",
+      "RTE_NP_DADAR_EAST_SWARGATE_PUNE_ED6307",
+      "RTE_NP_DHARASHIV_CHATRAPATI_SAM_27AF7A",
+      "RTE_NP_DHARASHIV_SOLAPUR_8D004C",
+      "RTE_NP_DHARASHIV_TULJAPUR_559BD0",
+      "RTE_NP_DHULE_JALGAON_5B73F9",
+      "RTE_NP_DHULE_JALGAON_5EB152",
+      "RTE_NP_DHULE_NASHIK_CBS_B4067E",
+      "RTE_NP_GADCHIROLI_AHERI_063342",
+      "RTE_NP_GADCHIROLI_AHERI_4E7E99",
+      "RTE_NP_GADCHIROLI_AHERI_574959",
+      "RTE_NP_HINGOLI_NANDED_05A6CF",
+      "RTE_NP_HINGOLI_NANDED_06BF44",
+      "RTE_NP_HINGOLI_NANDED_AA7302",
+      "RTE_NP_HINGOLI_PARBHANI_72F948",
+      "RTE_NP_HINGOLI_WASHIM_0D0E8D",
+      "RTE_NP_HINGOLI_WASHIM_15A257",
+      "RTE_NP_JALGAON_AKOLA_6151B2",
+      "RTE_NP_JALGAON_AKOLA_789CBD",
+      "RTE_NP_JALGAON_AKOLA_9088A6",
+      "RTE_NP_JALGAON_BHUSAWAL_58EA89",
+      "RTE_NP_JALGAON_CHATRAPATI_SAM_3D8DBB",
+      "RTE_NP_JALGAON_NAGPUR_2F204B",
+      "RTE_NP_JALGAON_NASHIK_CBS_508439",
+      "RTE_NP_JALGAON_NASHIK_CBS_914649",
+      "RTE_NP_JALGAON_NASHIK_CBS_D03856",
+      "RTE_NP_JALNA_AMBAD_03F587",
+      "RTE_NP_JALNA_BULDHANA_9DD943",
+      "RTE_NP_JALNA_CHATRAPATI_SAM_F2E0C8",
+      "RTE_NP_KHAMGAON_SHEGAON_203275",
+      "RTE_NP_KOLHAPUR_RATNAGIRI_0443BA",
+      "RTE_NP_KOLHAPUR_RATNAGIRI_226E45",
+      "RTE_NP_KOLHAPUR_RATNAGIRI_5D690F",
+      "RTE_NP_KOLHAPUR_RATNAGIRI_606414",
+      "RTE_NP_KOLHAPUR_RATNAGIRI_8985BC",
+      "RTE_NP_KOLHAPUR_SOLAPUR_10ED89",
+      "RTE_NP_KOLHAPUR_SOLAPUR_5BCA34",
+      "RTE_NP_KOLHAPUR_SOLAPUR_65668D",
+      "RTE_NP_KURLA_NEHRU_NA_CHIPLUN_4928DF",
+      "RTE_NP_KURLA_NEHRU_NA_CHIPLUN_65906D",
+      "RTE_NP_KURLA_NEHRU_NA_CHIPLUN_F8B505",
+      "RTE_NP_KURLA_NEHRU_NA_RATNAGIRI_438A0F",
+      "RTE_NP_LATUR_NANDED_F9C80C",
+      "RTE_NP_LATUR_PARBHANI_3A9DF9",
+      "RTE_NP_LATUR_PARBHANI_752A7B",
+      "RTE_NP_LATUR_PARBHANI_D73404",
+      "RTE_NP_MAHAD_MUMBAI_CENTRAL_370B0E",
+      "RTE_NP_MAHAD_MUMBAI_CENTRAL_A0D274",
+      "RTE_NP_MALEGAON_NASHIK_CBS_0ACA77",
+      "RTE_NP_MALEGAON_NASHIK_CBS_2E2CEC",
+      "RTE_NP_MALEGAON_NASHIK_CBS_4D7AD0",
+      "RTE_NP_MALEGAON_NASHIK_CBS_797C2F",
+      "RTE_NP_MALEGAON_NASHIK_CBS_C20E7C",
+      "RTE_NP_MUMBAI_CENTRAL_MAHAD_543F9A",
+      "RTE_NP_MUMBAI_CENTRAL_MAHAD_7A9C35",
+      "RTE_NP_MUMBAI_CENTRAL_MAHAD_867072",
+      "RTE_NP_MUMBAI_CENTRAL_SHIRDI_FD8C13",
+      "RTE_NP_NAGPUR_AKOLA_36817C",
+      "RTE_NP_NAGPUR_AKOLA_A706E5",
+      "RTE_NP_NAGPUR_AKOLA_E3DA37",
+      "RTE_NP_NAGPUR_AMRAVATI_623F20",
+      "RTE_NP_NAGPUR_AMRAVATI_B61CAD",
+      "RTE_NP_NAGPUR_AMRAVATI_E4ABE9",
+      "RTE_NP_NAGPUR_AMRAVATI_E6B76C",
+      "RTE_NP_NAGPUR_BHANDARA_2D0BAE",
+      "RTE_NP_NAGPUR_BHANDARA_72A6EE",
+      "RTE_NP_NAGPUR_CHANDRAPUR_07B0F7",
+      "RTE_NP_NAGPUR_CHANDRAPUR_5A4DB1",
+      "RTE_NP_NAGPUR_CHANDRAPUR_E64D4D",
+      "RTE_NP_NAGPUR_CHATRAPATI_SAM_021701",
+      "RTE_NP_NAGPUR_CHATRAPATI_SAM_4547F5",
+      "RTE_NP_NAGPUR_CHATRAPATI_SAM_5B1094",
+      "RTE_NP_NAGPUR_HYDERABAD_1B6C50",
+      "RTE_NP_NAGPUR_KATOL_1DB6EC",
+      "RTE_NP_NAGPUR_KATOL_4225BB",
+      "RTE_NP_NAGPUR_KATOL_A3419B",
+      "RTE_NP_NAGPUR_KATOL_BD5B2E",
+      "RTE_NP_NAGPUR_KATOL_CFC040",
+      "RTE_NP_NAGPUR_KATOL_EB54AF",
+      "RTE_NP_NAGPUR_UMRED_712404",
+      "RTE_NP_NANDED_AMRAVATI_0B4AFB",
+      "RTE_NP_NANDED_AMRAVATI_C7916C",
+      "RTE_NP_NANDED_AMRAVATI_D5FDCF",
+      "RTE_NP_NANDED_AMRAVATI_EE16E8",
+      "RTE_NP_NANDED_AMRAVATI_FCFDDF",
+      "RTE_NP_NANDED_HINGOLI_33F67B",
+      "RTE_NP_NASHIK_CBS_CHATRAPATI_SAM_9F6EE0",
+      "RTE_NP_NASHIK_CBS_DHULE_C98BA0",
+      "RTE_NP_NASHIK_CBS_JALGAON_418BDD",
+      "RTE_NP_NASHIK_CBS_JALGAON_D8F644",
+      "RTE_NP_NASHIK_CBS_MALEGAON_41DCBB",
+      "RTE_NP_NASHIK_CBS_MALEGAON_85A19E",
+      "RTE_NP_NASHIK_CBS_MALEGAON_991CF5",
+      "RTE_NP_NASHIK_CBS_NEW_SHIVAJI_NA_725FDE",
+      "RTE_NP_NASHIK_CBS_PALGHAR_24ACA3",
+      "RTE_NP_NASHIK_CBS_TARAKPUR_CDD94F",
+      "RTE_NP_NASHIK_CBS_TARAKPUR_F1137E",
+      "RTE_NP_NEW_SHIVAJI_NA_CHATRAPATI_SAM_A3F2F5",
+      "RTE_NP_NEW_SHIVAJI_NA_CHATRAPATI_SAM_BD91B8",
+      "RTE_NP_NEW_SHIVAJI_NA_DHARASHIV_6AFFBD",
+      "RTE_NP_NEW_SHIVAJI_NA_HINGOLI_772B49",
+      "RTE_NP_NEW_SHIVAJI_NA_JALNA_1FCF73",
+      "RTE_NP_NEW_SHIVAJI_NA_JALNA_30E042",
+      "RTE_NP_NEW_SHIVAJI_NA_LATUR_4C52E5",
+      "RTE_NP_NEW_SHIVAJI_NA_LATUR_68186F",
+      "RTE_NP_NEW_SHIVAJI_NA_NASHIK_CBS_4223EF",
+      "RTE_NP_NEW_SHIVAJI_NA_TARAKPUR_61222C",
+      "RTE_NP_NEW_SHIVAJI_NA_TARAKPUR_732DD8",
+      "RTE_NP_PAITHAN_CHATRAPATI_SAM_2A20C6",
+      "RTE_NP_PAITHAN_CHATRAPATI_SAM_6A195B",
+      "RTE_NP_PALGHAR_NASHIK_CBS_7FCB4D",
+      "RTE_NP_PANVEL_MAHAD_201658",
+      "RTE_NP_PANVEL_MAHAD_2740F5",
+      "RTE_NP_PANVEL_MAHAD_648374",
+      "RTE_NP_PANVEL_MAHAD_89C81F",
+      "RTE_NP_PANVEL_MAHAD_9BA6C3",
+      "RTE_NP_PANVEL_MAHAD_CC638F",
+      "RTE_NP_PARATWADA_AMRAVATI_F45C8F",
+      "RTE_NP_PARBHANI_CHATRAPATI_SAM_3C5DD0",
+      "RTE_NP_SANGLI_MIRAJ_DF9DF8",
+      "RTE_NP_SANGLI_PANDHARPUR_20585D",
+      "RTE_NP_SANGLI_PANDHARPUR_62348C",
+      "RTE_NP_SANGLI_PANDHARPUR_9A4463",
+      "RTE_NP_SANGLI_PANDHARPUR_A25282",
+      "RTE_NP_SANGLI_PANDHARPUR_C6E3D4",
+      "RTE_NP_SANGLI_SOLAPUR_47ED39",
+      "RTE_NP_SANGLI_SOLAPUR_4C68BD",
+      "RTE_NP_SANGLI_SOLAPUR_846A75",
+      "RTE_NP_SANGLI_SOLAPUR_C27154",
+      "RTE_NP_SANGLI_SOLAPUR_D567E1",
+      "RTE_NP_SHIRDI_SURAT_750C97",
+      "RTE_NP_SHIRDI_SURAT_95F202",
+      "RTE_NP_SOLAPUR_NANDED_305992",
+      "RTE_NP_SOLAPUR_PANDHARPUR_FD54C6",
+      "RTE_NP_SOLAPUR_SANGOLA_EF83A7",
+      "RTE_NP_TARAKPUR_NEW_SHIVAJI_NA_441D91",
+      "RTE_NP_TARAKPUR_SANGAMNER_2E60E5",
+      "RTE_NP_TARAKPUR_SANGAMNER_7390F4",
+      "RTE_NP_TARAKPUR_SANGAMNER_76C704",
+      "RTE_NP_TARAKPUR_SANGAMNER_A6A98C",
+      "RTE_NP_TARAKPUR_SANGAMNER_D7174D",
+      "RTE_NP_THANE_CBS_ALIBAG_305C93",
+      "RTE_NP_THANE_CBS_CHATRAPATI_SAM_55CC52",
+      "RTE_NP_THANE_CBS_CHATRAPATI_SAM_D33602",
+      "RTE_NP_THANE_CBS_DHULE_27DF42",
+      "RTE_NP_THANE_CBS_DHULE_BC7158",
+      "RTE_NP_THANE_CBS_NASHIK_CBS_4A178C",
+      "RTE_NP_THANE_CBS_NASHIK_CBS_9CA5BC",
+      "RTE_NP_THANE_CBS_RATNAGIRI_81A45F",
+      "RTE_NP_THANE_CBS_SHIRDI_6F6BD5",
+      "RTE_NP_TULJAPUR_DHARASHIV_0618F3",
+      "RTE_NP_WARDHA_ARVI_8E48E6",
+      "RTE_NP_WARDHA_HINGANGHAT_22D728",
+      "RTE_NP_WARDHA_HINGANGHAT_B20723",
+      "RTE_NP_WARDHA_HINGANGHAT_B550E6",
+      "RTE_NP_WASHIM_KARANJA_827C10",
+      "RTE_NP_WASHIM_KARANJA_94F829",
+      "RTE_NP_WASHIM_KARANJA_D961AE",
+      "RTE_NP_YAVATMAL_ADILABAD_E8F138",
+      "RTE_NP_YAVATMAL_WANI_A0CA7F",
+      "RTE_NP_YAVATMAL_WANI_DC1889"
+    ],
+    "no_longer_eligible_after_correction": [
+      "RTE_NP_AMRAVATI_NAGPUR_A681AC",
+      "RTE_NP_SOLAPUR_HYDERABAD_75420C"
+    ]
+  },
+  "sensitivity_withholding_implausible_coords": {
+    "note": "If the verified coordinates flagged as geometrically inconsistent with their district are withheld, route eligibility would be:",
+    "implausible_verified_coords": [
+      "DEPOT_PUNE_SHIVAJIN",
+      "DEPOT_PUNE_TALEGAON",
+      "STOP_NP_11172_SHIVAJI_NAGAR",
+      "STOP_NP_16416_PALI",
+      "STOP_NP_16994_CHIKHLI",
+      "STOP_NP_17097_KHANDALA",
+      "STOP_NP_19070_WADALA",
+      "STOP_NP_22197_KHANDALA",
+      "STOP_NP_22773_MALEGAON",
+      "STOP_NP_26880_MALEGAON",
+      "STOP_NP_29331_LONI",
+      "STOP_NP_30828_TALEGAON_RLY_STN",
+      "STOP_NP_33329_SHIVAJI_NAGAR",
+      "STOP_NP_34027_PRIMARY_HEALTH_CENTRE",
+      "STOP_NP_39248_KHANDALA",
+      "STOP_NP_42504_NATEPUTE",
+      "STOP_NP_43806_KHARDI",
+      "STOP_NP_45725_SELU",
+      "STOP_NP_47565_KHARDI",
+      "STOP_NP_55016_JAMB",
+      "STOP_NP_8470_AMBOLI",
+      "STOP_NP_87890_LONI",
+      "STOP_TALEGAON_BS"
+    ],
+    "eligible_ge_2_verified_stops": 450,
+    "eligible_after_excluding_unusable": 446,
+    "routes_lost_vs_headline": [
+      "RTE_NP_AKOLA_HINGOLI_A3745B",
+      "RTE_NP_AMRAVATI_AKOLA_933464",
+      "RTE_NP_AMRAVATI_WARUD_1C3EAF",
+      "RTE_NP_AMRAVATI_WASHIM_4A4013",
+      "RTE_NP_AMRAVATI_WASHIM_8CA12B",
+      "RTE_NP_AMRAVATI_WASHIM_CF53A1",
+      "RTE_NP_CHATRAPATI_SAM_NASHIK_CBS_7DE09F",
+      "RTE_NP_CHATRAPATI_SAM_VAIJAPUR_880E35",
+      "RTE_NP_HINGOLI_NANDED_05A6CF",
+      "RTE_NP_HINGOLI_NANDED_06BF44",
+      "RTE_NP_HINGOLI_NANDED_AA7302",
+      "RTE_NP_HINGOLI_WASHIM_0D0E8D",
+      "RTE_NP_HINGOLI_WASHIM_15A257",
+      "RTE_NP_JALGAON_NASHIK_CBS_D03856",
+      "RTE_NP_LATUR_NANDED_F9C80C",
+      "RTE_NP_MALEGAON_NASHIK_CBS_4D7AD0",
+      "RTE_NP_NANDED_AMRAVATI_0B4AFB",
+      "RTE_NP_NANDED_AMRAVATI_C7916C",
+      "RTE_NP_NANDED_AMRAVATI_FCFDDF",
+      "RTE_NP_NANDED_HINGOLI_33F67B",
+      "RTE_NP_SANGLI_PANDHARPUR_9A4463",
+      "RTE_NP_SANGLI_PANDHARPUR_A25282",
+      "RTE_NP_SHIRDI_SURAT_750C97",
+      "RTE_NP_SOLAPUR_HYDERABAD_7E2229",
+      "RTE_NP_THANE_CBS_CHATRAPATI_SAM_55CC52",
+      "RTE_NP_THANE_CBS_CHATRAPATI_SAM_D33602",
+      "RTE_NP_WASHIM_KARANJA_94F829",
+      "RTE_NP_WASHIM_KARANJA_D961AE",
+      "RTE_NP_YAVATMAL_ADILABAD_E8F138"
+    ]
+  },
+  "prior_osrm_test_batch": {
+    "note": "prior cache was a limited test batch, not the full eligible set",
+    "cache_entries": [
+      "RTE_NP_BARAMATI_SWARGATE_PUNE_650DEA",
+      "RTE_NP_BARAMATI_SWARGATE_PUNE_F99F07",
+      "RTE_NP_KOLHAPUR_DADAR_EAST_0AF242",
+      "RTE_NP_KOLHAPUR_DADAR_EAST_44D5E5",
+      "RTE_NP_KOLHAPUR_DADAR_EAST_C3CF6F",
+      "RTE_NP_KOLHAPUR_DADAR_EAST_FDD6D4",
+      "RTE_NP_KOLHAPUR_MUMBAI_CENTRAL_0FC17A",
+      "RTE_NP_KOLHAPUR_RATNAGIRI_226E45",
+      "RTE_NP_KOLHAPUR_RATNAGIRI_58AB4B",
+      "RTE_NP_KOLHAPUR_RATNAGIRI_93C4B9",
+      "RTE_NP_KOLHAPUR_SATARA_0B233F",
+      "RTE_NP_TARAKPUR_NEW_SHIVAJI_NA_7496A1"
+    ],
+    "cache_entries_not_in_current_target_set": [
+      "RTE_NP_BARAMATI_SWARGATE_PUNE_650DEA",
+      "RTE_NP_BARAMATI_SWARGATE_PUNE_F99F07"
+    ]
+  },
+  "eligible_routes": [
+    {
+      "route_id": "RTE_NP_DADAR_EAST_KOLHAPUR_91DD08",
+      "verified_stops": 10,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_KOLHAPUR_MUMBAI_CENTRAL_4E7098",
+      "verified_stops": 10,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_MUMBAI_CENTRAL_KOLHAPUR_06AEA2",
+      "verified_stops": 10,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NEW_SHIVAJI_NA_DHULE_5DB9C5",
+      "verified_stops": 10,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NEW_SHIVAJI_NA_DHULE_77FFF9",
+      "verified_stops": 10,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NEW_SHIVAJI_NA_DHULE_BBF73A",
+      "verified_stops": 10,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NEW_SHIVAJI_NA_SHIRDI_5C4D23",
+      "verified_stops": 10,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_TARAKPUR_SANGAMNER_A6A98C",
+      "verified_stops": 10,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_DADAR_EAST_SANGLI_49FF78",
+      "verified_stops": 9,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_KANKAVALI_SWARGATE_PUNE_E798D0",
+      "verified_stops": 9,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_KOLHAPUR_DADAR_EAST_0AF242",
+      "verified_stops": 9,
+      "operationally_unusable": true
+    },
+    {
+      "route_id": "RTE_NP_KURLA_NEHRU_NA_SWARGATE_PUNE_539C51",
+      "verified_stops": 9,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SANGLI_SWARGATE_PUNE_576BC0",
+      "verified_stops": 9,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SAWANTWADI_SWARGATE_PUNE_A96F38",
+      "verified_stops": 9,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SWARGATE_PUNE_KANKAVALI_DB8A33",
+      "verified_stops": 9,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SWARGATE_PUNE_KUDAL_D7529A",
+      "verified_stops": 9,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SWARGATE_PUNE_PANJIM_0FC1B0",
+      "verified_stops": 9,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SWARGATE_PUNE_SAWANTWADI_C5E06C",
+      "verified_stops": 9,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_AKOLA_MURTIZAPUR_B92237",
+      "verified_stops": 8,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_AMRAVATI_NEW_SHIVAJI_NA_5E0CC1",
+      "verified_stops": 8,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_CHATRAPATI_SAM_NEW_SHIVAJI_NA_7C30A7",
+      "verified_stops": 8,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_JALNA_CHATRAPATI_SAM_F705EE",
+      "verified_stops": 8,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_KOLHAPUR_DADAR_EAST_C3CF6F",
+      "verified_stops": 8,
+      "operationally_unusable": true
+    },
+    {
+      "route_id": "RTE_NP_KOLHAPUR_DADAR_EAST_FDD6D4",
+      "verified_stops": 8,
+      "operationally_unusable": true
+    },
+    {
+      "route_id": "RTE_NP_NASHIK_CBS_NEW_SHIVAJI_NA_4D9BFE",
+      "verified_stops": 8,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NEW_SHIVAJI_NA_AKOLA_12FFF2",
+      "verified_stops": 8,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NEW_SHIVAJI_NA_AMRAVATI_6265CA",
+      "verified_stops": 8,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NEW_SHIVAJI_NA_DHULE_877025",
+      "verified_stops": 8,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NEW_SHIVAJI_NA_SHIRDI_0F1713",
+      "verified_stops": 8,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NEW_SHIVAJI_NA_SHIRDI_90E6E9",
+      "verified_stops": 8,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SANGLI_SWARGATE_PUNE_F4126F",
+      "verified_stops": 8,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SWARGATE_PUNE_KANKAVALI_B90505",
+      "verified_stops": 8,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SWARGATE_PUNE_KUDAL_42FBB9",
+      "verified_stops": 8,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SWARGATE_PUNE_PANJIM_CF03E6",
+      "verified_stops": 8,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SWARGATE_PUNE_SAWANTWADI_7601CD",
+      "verified_stops": 8,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_TARAKPUR_SANGAMNER_D7174D",
+      "verified_stops": 8,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_THANE_CBS_RATNAGIRI_81A45F",
+      "verified_stops": 8,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_BORIVALI_NANCY_RATNAGIRI_E35FC4",
+      "verified_stops": 7,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_DADAR_EAST_SATARA_79C0B8",
+      "verified_stops": 7,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_KOLHAPUR_DADAR_EAST_44D5E5",
+      "verified_stops": 7,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_KOLHAPUR_MUMBAI_CENTRAL_0FC17A",
+      "verified_stops": 7,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_KURLA_NEHRU_NA_RATNAGIRI_438A0F",
+      "verified_stops": 7,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_KURLA_NEHRU_NA_SOLAPUR_B7A2DA",
+      "verified_stops": 7,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_MUMBAI_CENTRAL_SATARA_4027FF",
+      "verified_stops": 7,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_MUMBAI_CENTRAL_SATARA_744379",
+      "verified_stops": 7,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NASHIK_CBS_NEW_SHIVAJI_NA_3A4057",
+      "verified_stops": 7,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NEW_SHIVAJI_NA_SHIRDI_814D24",
+      "verified_stops": 7,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_PANDHARPUR_SWARGATE_PUNE_DE7A4A",
+      "verified_stops": 7,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_PUNE_RLY_STN_KOLHAPUR_B6EC48",
+      "verified_stops": 7,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SATARA_PHALTAN_79B866",
+      "verified_stops": 7,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SWARGATE_PUNE_ALIBAG_96333D",
+      "verified_stops": 7,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SWARGATE_PUNE_BELGAUM_D2CAD3",
+      "verified_stops": 7,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SWARGATE_PUNE_INDAPUR_D3FC7E",
+      "verified_stops": 7,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SWARGATE_PUNE_SANGLI_48C2DB",
+      "verified_stops": 7,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SWARGATE_PUNE_SATARA_CAAA4D",
+      "verified_stops": 7,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SWARGATE_PUNE_SATARA_D7DF24",
+      "verified_stops": 7,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SWARGATE_PUNE_VASAI_06CF51",
+      "verified_stops": 7,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_TARAKPUR_SANGAMNER_7390F4",
+      "verified_stops": 7,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_TARAKPUR_SANGAMNER_76C704",
+      "verified_stops": 7,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_VASAI_SWARGATE_PUNE_B0E6AD",
+      "verified_stops": 7,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_AMRAVATI_WASHIM_3C5503",
+      "verified_stops": 6,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_BHANDARA_NAGPUR_5A1610",
+      "verified_stops": 6,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_CHATRAPATI_SAM_TARAKPUR_20A4A0",
+      "verified_stops": 6,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_DADAR_EAST_SWARGATE_PUNE_B65265",
+      "verified_stops": 6,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_GONDIA_BHANDARA_234851",
+      "verified_stops": 6,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_GONDIA_NAGPUR_F86E24",
+      "verified_stops": 6,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_HINGOLI_PARBHANI_C8BD97",
+      "verified_stops": 6,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_KOLHAPUR_RATNAGIRI_606414",
+      "verified_stops": 6,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NAGPUR_WARDHA_036199",
+      "verified_stops": 6,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NAGPUR_WASHIM_C4585B",
+      "verified_stops": 6,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NAGPUR_YAVATMAL_7D76E5",
+      "verified_stops": 6,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NEW_SHIVAJI_NA_CHATRAPATI_SAM_BD91B8",
+      "verified_stops": 6,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NEW_SHIVAJI_NA_JALNA_30E042",
+      "verified_stops": 6,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NEW_SHIVAJI_NA_JALNA_48C2CF",
+      "verified_stops": 6,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NEW_SHIVAJI_NA_NASHIK_CBS_6BAE80",
+      "verified_stops": 6,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NEW_SHIVAJI_NA_TARAKPUR_732DD8",
+      "verified_stops": 6,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_PANVEL_MAHAD_9BA6C3",
+      "verified_stops": 6,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_PARBHANI_HINGOLI_597328",
+      "verified_stops": 6,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_PUNE_RLY_STN_NASHIK_CBS_5BED14",
+      "verified_stops": 6,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_PUSAD_YAVATMAL_1D4F66",
+      "verified_stops": 6,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SWARGATE_PUNE_CHIPLUN_6C0169",
+      "verified_stops": 6,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SWARGATE_PUNE_CHIPLUN_A6EB8E",
+      "verified_stops": 6,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SWARGATE_PUNE_DADAR_EAST_4B578E",
+      "verified_stops": 6,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SWARGATE_PUNE_KURLA_NEHRU_NA_7E4F51",
+      "verified_stops": 6,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SWARGATE_PUNE_KURLA_NEHRU_NA_CEFD7E",
+      "verified_stops": 6,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SWARGATE_PUNE_PANVEL_21E807",
+      "verified_stops": 6,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_TARAKPUR_SANGAMNER_2E60E5",
+      "verified_stops": 6,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_YAVATMAL_PUSAD_49AE8B",
+      "verified_stops": 6,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_AMRAVATI_AKOLA_1870F5",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_AMRAVATI_AKOLA_AEF6FB",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_AMRAVATI_WARDHA_73C6D4",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_AMRAVATI_WASHIM_184ED0",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_BORIVALI_NANCY_MAHAD_A3B314",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_BORIVALI_SUKUR_SWARGATE_PUNE_3144C9",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_CHANDRAPUR_BALLARPUR_0F02DC",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_CHATRAPATI_SAM_AKOLA_A803D6",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_CHATRAPATI_SAM_AMRAVATI_268F0B",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_CHATRAPATI_SAM_BEED_4F52AA",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_CHATRAPATI_SAM_DHARASHIV_12E2B0",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_CHATRAPATI_SAM_HINGOLI_E93992",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_CHATRAPATI_SAM_JALNA_5688AB",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_CHATRAPATI_SAM_NAGPUR_F3C788",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_CHATRAPATI_SAM_TARAKPUR_2A338E",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_DHARASHIV_SOLAPUR_1B4D90",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_DHARASHIV_TULJAPUR_F97555",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_DHULE_JALGAON_5EB152",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_DHULE_NASHIK_CBS_B4067E",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_GONDIA_BHANDARA_BFCC67",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_GONDIA_NAGPUR_EAFCBE",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_HINGOLI_PARBHANI_72F948",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_JALGAON_AKOLA_789CBD",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_JALGAON_BHUSAWAL_58EA89",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_JALGAON_NAGPUR_2F204B",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_JALGAON_NASHIK_CBS_914649",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_KOLHAPUR_RATNAGIRI_5D690F",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_KOLHAPUR_SOLAPUR_5BCA34",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_KOLHAPUR_SOLAPUR_65668D",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_KOLHAPUR_SWARGATE_PUNE_822402",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_KURLA_NEHRU_NA_CHIPLUN_4928DF",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_KURLA_NEHRU_NA_CHIPLUN_F8B505",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_LATUR_NANDED_067261",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_MALEGAON_NASHIK_CBS_0ACA77",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_MALEGAON_NASHIK_CBS_797C2F",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_MUMBAI_CENTRAL_MAHAD_867072",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NAGPUR_AKOLA_A706E5",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NAGPUR_AMRAVATI_E4ABE9",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NAGPUR_AMRAVATI_E6B76C",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NAGPUR_CHATRAPATI_SAM_021701",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NAGPUR_CHATRAPATI_SAM_9AF740",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NAGPUR_GONDIA_448E78",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NAGPUR_WASHIM_3C9FDC",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NANDED_NAGPUR_175BD5",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NANDED_YAVATMAL_23169D",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NASHIK_CBS_PALGHAR_24ACA3",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NASHIK_CBS_TARAKPUR_CDD94F",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NASHIK_CBS_TARAKPUR_F1137E",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NEW_SHIVAJI_NA_BEED_71DBB5",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NEW_SHIVAJI_NA_BULDHANA_073388",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NEW_SHIVAJI_NA_CHATRAPATI_SAM_A3F2F5",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NEW_SHIVAJI_NA_HINGOLI_772B49",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NEW_SHIVAJI_NA_JALNA_1FCF73",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NEW_SHIVAJI_NA_NANDURBAR_C0DD79",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NEW_SHIVAJI_NA_PARBHANI_3CEA23",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NEW_SHIVAJI_NA_TARAKPUR_61222C",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_PALGHAR_NASHIK_CBS_7FCB4D",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_PANDHARPUR_SOLAPUR_9DDB77",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_PANVEL_MAHAD_CC638F",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_PUSAD_YAVATMAL_360CB2",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SANGLI_MIRAJ_994EEF",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SANGLI_MIRAJ_DF9DF8",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SANGLI_PANDHARPUR_62348C",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SANGLI_SOLAPUR_4C68BD",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SANGLI_SOLAPUR_D567E1",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SHIRDI_SURAT_95F202",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SOLAPUR_AKKALKOT_5FE70C",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SOLAPUR_BEED_CE1BEB",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SOLAPUR_LATUR_C73391",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SOLAPUR_NANDED_920E41",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SOLAPUR_PANDHARPUR_630134",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SOLAPUR_PANDHARPUR_FD54C6",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SWARGATE_PUNE_CHIPLUN_67F13D",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SWARGATE_PUNE_KOLHAPUR_92CFE0",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SWARGATE_PUNE_KOLHAPUR_D1C321",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SWARGATE_PUNE_PANDHARPUR_CF66BE",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SWARGATE_PUNE_RATNAGIRI_EA5159",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SWARGATE_PUNE_SANGLI_C04CB8",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_TARAKPUR_NEW_SHIVAJI_NA_441D91",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_THANE_CBS_DHULE_BC7158",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_THANE_CBS_NASHIK_CBS_4A178C",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_TULJAPUR_SOLAPUR_7269BA",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_TULJAPUR_SOLAPUR_8E83D4",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_YAVATMAL_PUSAD_277D2D",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_YAVATMAL_PUSAD_B5DB06",
+      "verified_stops": 5,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_AKOLA_MURTIZAPUR_8D669E",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_ALIBAG_MAHAD_910F1C",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_AMRAVATI_BULDHANA_812923",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_BHANDARA_TUMSAR_035F27",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_BHANDARA_TUMSAR_B5589C",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_BORIVALI_NANCY_MAHAD_6FD3A5",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_CHANDRAPUR_BALLARPUR_478833",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_CHANDRAPUR_GADCHIROLI_E2D49B",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_CHANDRAPUR_NAGPUR_3BBDB8",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_CHANDRAPUR_NAGPUR_AEBB53",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_CHANDRAPUR_WARDHA_39C280",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_CHANDRAPUR_WARORA_201BD0",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_CHANDRAPUR_WARORA_58EF6A",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_CHANDRAPUR_WARORA_5DC136",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_CHANDRAPUR_WARORA_780AE8",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_CHANDRAPUR_YAVATMAL_0510D3",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_CHATRAPATI_SAM_AMRAVATI_DA912E",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_CHATRAPATI_SAM_JALNA_8954F1",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_CHATRAPATI_SAM_NAGPUR_278403",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_DADAR_EAST_PUNE_RLY_STN_F35400",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_DHARASHIV_SOLAPUR_8D004C",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_DHARASHIV_TULJAPUR_559BD0",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_GADCHIROLI_NAGPUR_762097",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_GADCHIROLI_NAGPUR_CF98A4",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_GADCHIROLI_NAGPUR_F2E8A3",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_HINGOLI_PARBHANI_92B16E",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_JALGAON_AKOLA_6151B2",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_KHAMGAON_SHEGAON_203275",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_KOLHAPUR_RATNAGIRI_0443BA",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_KOLHAPUR_RATNAGIRI_226E45",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_KOLHAPUR_RATNAGIRI_58AB4B",
+      "verified_stops": 4,
+      "operationally_unusable": true
+    },
+    {
+      "route_id": "RTE_NP_KOLHAPUR_RATNAGIRI_93C4B9",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_KOLHAPUR_SOLAPUR_10ED89",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_KURLA_NEHRU_NA_CHIPLUN_65906D",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_LATUR_PARBHANI_C33B2C",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_MALEGAON_NASHIK_CBS_C20E7C",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_MUMBAI_CENTRAL_MAHAD_543F9A",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NAGPUR_AKOLA_E3DA37",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NAGPUR_CHATRAPATI_SAM_4547F5",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NAGPUR_CHATRAPATI_SAM_5B1094",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NAGPUR_GADCHIROLI_00C197",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NAGPUR_GADCHIROLI_E119FF",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NAGPUR_GADCHIROLI_E60EE2",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NAGPUR_KATOL_A3419B",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NAGPUR_UMRED_2F3A61",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NAGPUR_UMRED_5440C9",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NAGPUR_WARDHA_20A397",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NAGPUR_WARDHA_EE8ED8",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NAGPUR_YAVATMAL_2AA790",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NAGPUR_YAVATMAL_92E2A4",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NANDED_AMRAVATI_D5FDCF",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NANDED_NAGPUR_CA13CE",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NANDED_NAGPUR_FFF647",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NANDED_YAVATMAL_DB2670",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NASHIK_CBS_JALGAON_D8F644",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NASHIK_CBS_MALEGAON_41DCBB",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NASHIK_CBS_MALEGAON_991CF5",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NASHIK_CBS_NEW_SHIVAJI_NA_E253AF",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NASHIK_CBS_SINNAR_15F8F7",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NEW_SHIVAJI_NA_NASHIK_CBS_05D454",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NEW_SHIVAJI_NA_NASHIK_CBS_2F4F93",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_PANDHARPUR_SOLAPUR_2D0BC7",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_PANDHARPUR_SWARGATE_PUNE_4D2C22",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_PANDHARPUR_SWARGATE_PUNE_A826B6",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_PANVEL_MAHAD_648374",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_PANVEL_MAHAD_89C81F",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_PUSAD_YAVATMAL_4DF153",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_PUSAD_YAVATMAL_D3553C",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SANGLI_PANDHARPUR_20585D",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SANGLI_SOLAPUR_47ED39",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SANGLI_SOLAPUR_846A75",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SATARA_SWARGATE_PUNE_C4BB96",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SOLAPUR_HYDERABAD_F31225",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SWARGATE_PUNE_ALIBAG_335A0F",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SWARGATE_PUNE_BORIVALI_SUKUR_D3E67D",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SWARGATE_PUNE_MAHABALESHWAR_39A827",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SWARGATE_PUNE_MAHABALESHWAR_EAB84B",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SWARGATE_PUNE_PANDHARPUR_2C5486",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SWARGATE_PUNE_PANDHARPUR_AB3EF0",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SWARGATE_PUNE_PANVEL_2C76D6",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SWARGATE_PUNE_SATARA_B7D129",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_THANE_CBS_ALIBAG_305C93",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_WARDHA_HINGANGHAT_AC41A7",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_WARDHA_HINGANGHAT_B20723",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_WARDHA_NAGPUR_CDD864",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_WARDHA_NAGPUR_FFAE80",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_YAVATMAL_NAGPUR_D7507D",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_YAVATMAL_NAGPUR_D8A735",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_YAVATMAL_PUSAD_3FE5A2",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_YAVATMAL_PUSAD_5D1B24",
+      "verified_stops": 4,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_DADAR_EAST_PUNE_RLY_STN",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_AHERI_GADCHIROLI_78F99D",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_AKOLA_BULDHANA_181000",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_AKOLA_BULDHANA_7DD0E8",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_AKOLA_BULDHANA_E6A23A",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_AKOLA_BULDHANA_EC1CA0",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_AKOLA_MURTIZAPUR_B3FB97",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_AKOLA_MURTIZAPUR_E26158",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_AMRAVATI_AKOLA_3D858D",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_AMRAVATI_AKOLA_D1B4E5",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_AMRAVATI_BULDHANA_1CD414",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_AMRAVATI_BULDHANA_255688",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_AMRAVATI_BULDHANA_54CF15",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_AMRAVATI_BULDHANA_69F864",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_AMRAVATI_WASHIM_CF53A1",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_BEED_CHATRAPATI_SAM_4D243E",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_BHANDARA_GONDIA_2B574F",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_BHANDARA_GONDIA_50F4A1",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_BHANDARA_NAGPUR_52A5A7",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_BHANDARA_SAKOLI_842D6F",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_BULDHANA_KHAMGAON_266162",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_BULDHANA_KHAMGAON_9AD413",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_BULDHANA_KHAMGAON_BB70CC",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_BULDHANA_SHEGAON_D5B4CF",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_CHANDRAPUR_BALLARPUR_0E061F",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_CHANDRAPUR_BALLARPUR_40271D",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_CHANDRAPUR_BALLARPUR_FD6529",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_CHANDRAPUR_GADCHIROLI_135698",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_CHANDRAPUR_WARDHA_83A3B1",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_CHANDRAPUR_YAVATMAL_1A4818",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_CHANDRAPUR_YAVATMAL_2A2F7A",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_CHATRAPATI_SAM_NANDED_EDAE16",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_CHATRAPATI_SAM_PARBHANI_D86F5D",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_CHATRAPATI_SAM_TARAKPUR_B6BDB6",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_DHARASHIV_CHATRAPATI_SAM_27AF7A",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_GADCHIROLI_AHERI_063342",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_GADCHIROLI_AHERI_C7750C",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_GADCHIROLI_NAGPUR_728ED2",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_GONDIA_BHANDARA_3AFF4A",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_GONDIA_BHANDARA_B2E7D0",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_GONDIA_NAGPUR_38F4EC",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_GONDIA_NAGPUR_932B25",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_GONDIA_NAGPUR_F09FD0",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_HINGOLI_NANDED_06BF44",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_HINGOLI_WASHIM_15A257",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_JALGAON_AKOLA_9088A6",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_JALNA_AMBAD_03F587",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_JALNA_PARBHANI_E6097D",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_KOLHAPUR_RATNAGIRI_8985BC",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_KOLHAPUR_SATARA_0B233F",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_KOLHAPUR_SWARGATE_PUNE_AB983B",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_LATUR_BEED_7A7AE0",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_LATUR_NANDED_F9C80C",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_LATUR_PARBHANI_7FF179",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_MAHAD_MUMBAI_CENTRAL_370B0E",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_MAHAD_MUMBAI_CENTRAL_A0D274",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_MUMBAI_CENTRAL_MAHAD_7A9C35",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_MUMBAI_CENTRAL_SHIRDI_FD8C13",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NAGPUR_AMRAVATI_B61CAD",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NAGPUR_BHANDARA_464779",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NAGPUR_CHANDRAPUR_5A4DB1",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NAGPUR_GONDIA_017617",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NAGPUR_GONDIA_64FCA5",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NAGPUR_GONDIA_686039",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NAGPUR_GONDIA_C2E4AF",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NAGPUR_KATOL_1DB6EC",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NAGPUR_KATOL_4225BB",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NAGPUR_KATOL_CFC040",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NAGPUR_WARDHA_493BFD",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NAGPUR_YAVATMAL_39575D",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NANDED_AMRAVATI_EE16E8",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NANDED_AMRAVATI_FCFDDF",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NANDED_HINGOLI_33F67B",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NEW_SHIVAJI_NA_BEED_229EF0",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NEW_SHIVAJI_NA_BEED_C9220C",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NEW_SHIVAJI_NA_LATUR_4C52E5",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NEW_SHIVAJI_NA_LATUR_68186F",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_PAITHAN_CHATRAPATI_SAM_2A20C6",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_PANVEL_MAHAD_2740F5",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_PARBHANI_CHATRAPATI_SAM_80D33C",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SANGLI_PANDHARPUR_C6E3D4",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SANGLI_SOLAPUR_C27154",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SWARGATE_PUNE_DADAR_EAST_582981",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SWARGATE_PUNE_SANGLI_CFD7E4",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SWARGATE_PUNE_SOLAPUR_8785DF",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_TARAKPUR_NEW_SHIVAJI_NA_7496A1",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_THANE_CBS_CHATRAPATI_SAM_D33602",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_THANE_CBS_SHIRDI_6F6BD5",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_TULJAPUR_DHARASHIV_0618F3",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_TULJAPUR_SWARGATE_PUNE_9BC739",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_WARDHA_NAGPUR_878FF4",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_WARDHA_NAGPUR_B25EAE",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_WASHIM_KARANJA_827C10",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_WASHIM_KARANJA_8A33A3",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_WASHIM_KARANJA_D961AE",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_YAVATMAL_NAGPUR_533074",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_YAVATMAL_NAGPUR_608026",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_YAVATMAL_NAGPUR_72FAC9",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_YAVATMAL_NAGPUR_776E1E",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_YAVATMAL_WANI_0D32BB",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_YAVATMAL_WANI_8B951C",
+      "verified_stops": 3,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_AHERI_GADCHIROLI_4E8CDA",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_AHERI_GADCHIROLI_6F60BA",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_AHERI_GADCHIROLI_B60FAB",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_AKOLA_HINGOLI_A3745B",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_AMRAVATI_AKOLA_840300",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_AMRAVATI_AKOLA_933464",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_AMRAVATI_NAGPUR_838D9A",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_AMRAVATI_NAGPUR_87723D",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_AMRAVATI_NAGPUR_A41095",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_AMRAVATI_NAGPUR_B9E696",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_AMRAVATI_NAGPUR_DC2A20",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_AMRAVATI_PARATWADA_7F68C0",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_AMRAVATI_PARATWADA_8A347B",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_AMRAVATI_WARDHA_E32B91",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_AMRAVATI_WARDHA_E3AFBA",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_AMRAVATI_WARUD_1C3EAF",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_AMRAVATI_WARUD_BDE088",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_AMRAVATI_WARUD_D9CDF7",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_AMRAVATI_WASHIM_4A4013",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_AMRAVATI_WASHIM_8CA12B",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_BHANDARA_GONDIA_3F379B",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_BHANDARA_GONDIA_54F52A",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_BHANDARA_NAGPUR_080D4C",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_BHANDARA_SAKOLI_34CBB7",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_BHANDARA_SAKOLI_69794E",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_BHANDARA_SAKOLI_F83685",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_BHANDARA_SAKOLI_FDB018",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_BORIVALI_NANCY_MAHAD_43770F",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_CHANDRAPUR_GADCHIROLI_DCA195",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_CHANDRAPUR_NAGPUR_557BA7",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_CHANDRAPUR_WARDHA_370D22",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_CHANDRAPUR_WARORA_73730D",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_CHATRAPATI_SAM_BEED_A1B3CE",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_CHATRAPATI_SAM_NASHIK_CBS_7DE09F",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_CHATRAPATI_SAM_NEW_SHIVAJI_NA_607800",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_CHATRAPATI_SAM_PAITHAN_839301",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_CHATRAPATI_SAM_PAITHAN_B93557",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_CHATRAPATI_SAM_PARBHANI_FED9F2",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_CHATRAPATI_SAM_SILLOD_4877BE",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_CHATRAPATI_SAM_VAIJAPUR_880E35",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_DADAR_EAST_SWARGATE_PUNE_ED6307",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_DHULE_JALGAON_5B73F9",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_GADCHIROLI_AHERI_4E7E99",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_GADCHIROLI_AHERI_574959",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_GONDIA_BHANDARA_0B5C10",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_GONDIA_BHANDARA_BBE48D",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_GONDIA_NAGPUR_D74632",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_HINGOLI_NANDED_05A6CF",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_HINGOLI_NANDED_AA7302",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_HINGOLI_WASHIM_0D0E8D",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_JALGAON_CHATRAPATI_SAM_3D8DBB",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_JALGAON_NASHIK_CBS_508439",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_JALGAON_NASHIK_CBS_D03856",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_JALNA_BULDHANA_9DD943",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_JALNA_CHATRAPATI_SAM_120084",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_JALNA_CHATRAPATI_SAM_F2E0C8",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_JALNA_PARBHANI_332EAD",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_JALNA_PARBHANI_CF9389",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_LATUR_PARBHANI_3A9DF9",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_LATUR_PARBHANI_752A7B",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_LATUR_PARBHANI_D73404",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_MALEGAON_NASHIK_CBS_2E2CEC",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_MALEGAON_NASHIK_CBS_4D7AD0",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NAGPUR_AKOLA_36817C",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NAGPUR_AMRAVATI_623F20",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NAGPUR_AMRAVATI_F69227",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NAGPUR_BHANDARA_27F4F9",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NAGPUR_BHANDARA_2D0BAE",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NAGPUR_BHANDARA_72A6EE",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NAGPUR_BHANDARA_D8D816",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NAGPUR_CHANDRAPUR_07B0F7",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NAGPUR_CHANDRAPUR_E64D4D",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NAGPUR_GONDIA_B42F5A",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NAGPUR_GONDIA_B5B199",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NAGPUR_HYDERABAD_1B6C50",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NAGPUR_KATOL_BD5B2E",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NAGPUR_KATOL_EB54AF",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NAGPUR_UMRED_712404",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NANDED_AMRAVATI_0B4AFB",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NANDED_AMRAVATI_C7916C",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NANDED_NAGPUR_B70C32",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NANDED_YAVATMAL_75178E",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NASHIK_CBS_CHATRAPATI_SAM_9F6EE0",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NASHIK_CBS_DHULE_C98BA0",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NASHIK_CBS_JALGAON_418BDD",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NASHIK_CBS_MALEGAON_85A19E",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NASHIK_CBS_NEW_SHIVAJI_NA_725FDE",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NEW_SHIVAJI_NA_DHARASHIV_6AFFBD",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NEW_SHIVAJI_NA_NASHIK_CBS_4223EF",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_NEW_SHIVAJI_NA_NASHIK_CBS_A847C8",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_PAITHAN_CHATRAPATI_SAM_6A195B",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_PANVEL_MAHAD_201658",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_PARATWADA_AMRAVATI_F45C8F",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_PARBHANI_CHATRAPATI_SAM_3C5DD0",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_PUNE_RLY_STN_DADAR_EAST_0EA488",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_PUNE_RLY_STN_DADAR_EAST_4F126D",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SANGLI_PANDHARPUR_9A4463",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SANGLI_PANDHARPUR_A25282",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SATARA_SWARGATE_PUNE_FE0E38",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SHIRDI_SURAT_750C97",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SOLAPUR_HYDERABAD_7E2229",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SOLAPUR_NANDED_305992",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SOLAPUR_SANGOLA_EF83A7",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SWARGATE_PUNE_BARAMATI_1F38FD",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_SWARGATE_PUNE_SATARA_49463B",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_THANE_CBS_CHATRAPATI_SAM_55CC52",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_THANE_CBS_DHULE_27DF42",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_THANE_CBS_NASHIK_CBS_9CA5BC",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_WARDHA_ARVI_8E48E6",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_WARDHA_HINGANGHAT_22D728",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_WARDHA_HINGANGHAT_B550E6",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_WASHIM_KARANJA_94F829",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_YAVATMAL_ADILABAD_E8F138",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_YAVATMAL_WANI_A0CA7F",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    },
+    {
+      "route_id": "RTE_NP_YAVATMAL_WANI_DC1889",
+      "verified_stops": 2,
+      "operationally_unusable": false
+    }
+  ]
+}

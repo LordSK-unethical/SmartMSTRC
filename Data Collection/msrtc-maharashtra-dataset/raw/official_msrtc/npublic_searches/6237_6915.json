@@ -1,0 +1,14 @@
+{
+  "from_id": "6237",
+  "to_id": "6915",
+  "from_key": "KUDAL",
+  "to_key": "MALVAN",
+  "from_label": "कुडाळ KDL-KUDAL-KUDAL-SINDHUDURG",
+  "to_label": "मालवण MLV-MALVAN-MALVAN-SINDHUDURG",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 0,
+  "services": [],
+  "route_details": {},
+  "no_services_message": true
+}

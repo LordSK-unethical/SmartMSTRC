@@ -1,0 +1,162 @@
+{
+  "from_id": "5335",
+  "to_id": "48932",
+  "from_key": "DADAR_EAST",
+  "to_key": "SOLAPUR",
+  "from_label": "दादर पूर्व DDRE-DADAR EAST-MUMBAI-MUMBAI",
+  "to_label": "सोलापूर SLP-SOLAPUR-SOLAPUR-SOLAPUR",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 8,
+  "services": [
+    {
+      "row_index": 0,
+      "btn_id": "datatable-avl-bus-services:0:j_idt210",
+      "service_no": "L1818/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_0_j_idt210\",{id:\"datatable-avl-bus-services:0:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 795.0,
+      "route_name": "MUMBAI CENTRAL TO TULJAPUR VIA SOLAPUR",
+      "starting_point": "DADAR EAST",
+      "ending_point": "SOLAPUR",
+      "departure_time": "07:09",
+      "arrival_time": "17:10",
+      "duration_raw": "10:01"
+    },
+    {
+      "row_index": 1,
+      "btn_id": "datatable-avl-bus-services:1:j_idt210",
+      "service_no": "L6958/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_1_j_idt210\",{id:\"datatable-avl-bus-services:1:j_idt210\"});});",
+      "bus_type": "ORDINARY INTERSTATE EXPRESS",
+      "fare_inr": 795.0,
+      "route_name": "MUMBAI CENTRAL TO SOLAPUR VIA INDAPUR",
+      "starting_point": "DADAR EAST",
+      "ending_point": "SOLAPUR",
+      "departure_time": "08:10",
+      "arrival_time": "17:45",
+      "duration_raw": "09:34"
+    },
+    {
+      "row_index": 2,
+      "btn_id": "datatable-avl-bus-services:2:j_idt210",
+      "service_no": "L2431/3 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_2_j_idt210\",{id:\"datatable-avl-bus-services:2:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 795.0,
+      "route_name": "PAREL TO LATUR VIA TULJAPUR",
+      "starting_point": "DADAR EAST",
+      "ending_point": "SOLAPUR",
+      "departure_time": "08:47",
+      "arrival_time": "17:52",
+      "duration_raw": "09:04"
+    },
+    {
+      "row_index": 3,
+      "btn_id": "datatable-avl-bus-services:3:j_idt210",
+      "service_no": "L10133/0 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_3_j_idt210\",{id:\"datatable-avl-bus-services:3:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 795.0,
+      "route_name": "PAREL TO LATUR VIA TULJAPUR",
+      "starting_point": "DADAR EAST",
+      "ending_point": "SOLAPUR",
+      "departure_time": "15:02",
+      "arrival_time": "00:10",
+      "duration_raw": "09:07"
+    },
+    {
+      "row_index": 4,
+      "btn_id": "datatable-avl-bus-services:4:j_idt210",
+      "service_no": "L1846/2 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_4_j_idt210\",{id:\"datatable-avl-bus-services:4:j_idt210\"});});",
+      "bus_type": "ORDINARY",
+      "fare_inr": 795.0,
+      "route_name": "MUMBAI CENTRAL TO OMERGA VIA SOLAPUR",
+      "starting_point": "DADAR EAST",
+      "ending_point": "SOLAPUR",
+      "departure_time": "16:11",
+      "arrival_time": "02:35",
+      "duration_raw": "10:23"
+    },
+    {
+      "row_index": 5,
+      "btn_id": "datatable-avl-bus-services:5:j_idt210",
+      "service_no": "L2237/3 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_5_j_idt210\",{id:\"datatable-avl-bus-services:5:j_idt210\"});});",
+      "bus_type": "SLEEPER SEATER ORDINARY",
+      "fare_inr": 1080.0,
+      "route_name": "MUMBAI CENTRAL TO GANGAPUR VIA AKKALKOT",
+      "starting_point": "DADAR EAST",
+      "ending_point": "SOLAPUR",
+      "departure_time": "18:40",
+      "arrival_time": "03:54",
+      "duration_raw": "09:13"
+    },
+    {
+      "row_index": 6,
+      "btn_id": "datatable-avl-bus-services:6:j_idt210",
+      "service_no": "L0024/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_6_j_idt210\",{id:\"datatable-avl-bus-services:6:j_idt210\"});});",
+      "bus_type": "ORDINARY INTERSTATE EXPRESS",
+      "fare_inr": 795.0,
+      "route_name": "MUMBAI CENTRAL TO SOLAPUR VIA INDAPUR",
+      "starting_point": "DADAR EAST",
+      "ending_point": "SOLAPUR",
+      "departure_time": "20:10",
+      "arrival_time": "05:45",
+      "duration_raw": "09:34"
+    },
+    {
+      "row_index": 7,
+      "btn_id": "datatable-avl-bus-services:7:j_idt210",
+      "service_no": "L7702/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_7_j_idt210\",{id:\"datatable-avl-bus-services:7:j_idt210\"});});",
+      "bus_type": "SLEEPER ORDINARY",
+      "fare_inr": 1165.0,
+      "route_name": "MUMBAI CENTRAL TO SOLAPUR VIA CHANDNI CHOWK",
+      "starting_point": "DADAR EAST",
+      "ending_point": "SOLAPUR",
+      "departure_time": "21:37",
+      "arrival_time": "06:40",
+      "duration_raw": "09:02"
+    }
+  ],
+  "route_details": {
+    "L1818/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_0_j_idt210\",{id:\"datatable-avl-bus-services:0:j_idt210\"});});": {
+      "route_name": "MUMBAI CENTRAL TO TULJAPUR VIA SOLAPUR",
+      "bus_type": "ORDINARY",
+      "starting_point": "DADAR EAST",
+      "ending_point": "SOLAPUR",
+      "stops": []
+    },
+    "L6958/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_1_j_idt210\",{id:\"datatable-avl-bus-services:1:j_idt210\"});});": {
+      "route_name": "MUMBAI CENTRAL TO SOLAPUR VIA INDAPUR",
+      "bus_type": "ORDINARY INTERSTATE EXPRESS",
+      "starting_point": "DADAR EAST",
+      "ending_point": "SOLAPUR",
+      "stops": []
+    },
+    "L2431/3 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_2_j_idt210\",{id:\"datatable-avl-bus-services:2:j_idt210\"});});": {
+      "route_name": "PAREL TO LATUR VIA TULJAPUR",
+      "bus_type": "ORDINARY",
+      "starting_point": "DADAR EAST",
+      "ending_point": "SOLAPUR",
+      "stops": []
+    },
+    "L1846/2 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_4_j_idt210\",{id:\"datatable-avl-bus-services:4:j_idt210\"});});": {
+      "route_name": "MUMBAI CENTRAL TO OMERGA VIA SOLAPUR",
+      "bus_type": "ORDINARY",
+      "starting_point": "DADAR EAST",
+      "ending_point": "SOLAPUR",
+      "stops": []
+    },
+    "L2237/3 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_5_j_idt210\",{id:\"datatable-avl-bus-services:5:j_idt210\"});});": {
+      "route_name": "MUMBAI CENTRAL TO GANGAPUR VIA AKKALKOT",
+      "bus_type": "SLEEPER SEATER ORDINARY",
+      "starting_point": "DADAR EAST",
+      "ending_point": "SOLAPUR",
+      "stops": []
+    },
+    "L7702/1 $(function(){PrimeFaces.cw(\"CommandLink\",\"widget_datatable_avl_bus_services_7_j_idt210\",{id:\"datatable-avl-bus-services:7:j_idt210\"});});": {
+      "route_name": "MUMBAI CENTRAL TO SOLAPUR VIA CHANDNI CHOWK",
+      "bus_type": "SLEEPER ORDINARY",
+      "starting_point": "DADAR EAST",
+      "ending_point": "SOLAPUR",
+      "stops": []
+    }
+  },
+  "no_services_message": false
+}

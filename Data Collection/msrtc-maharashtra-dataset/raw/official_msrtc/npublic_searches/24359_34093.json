@@ -1,0 +1,14 @@
+{
+  "from_id": "24359",
+  "to_id": "34093",
+  "from_key": "KOLHAPUR",
+  "to_key": "SANGLI",
+  "from_label": "कोल्हापूर KLPCBS-KOLHAPUR-KARVIR-KOLHAPUR",
+  "to_label": "सांगली SGL-SANGLI-MIRAJ-SANGLI",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 0,
+  "services": [],
+  "route_details": {},
+  "no_services_message": true
+}

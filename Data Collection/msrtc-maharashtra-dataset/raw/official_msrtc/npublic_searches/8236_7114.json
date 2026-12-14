@@ -1,0 +1,14 @@
+{
+  "from_id": "8236",
+  "to_id": "7114",
+  "from_key": "PALGHAR",
+  "to_key": "DAHANU",
+  "from_label": "पालघर PGR-PALGHAR-PALGHAR-PALGHAR",
+  "to_label": "डहाणू DHN-DAHANU-DAHANU-THANE",
+  "travel_date": "03/12/2026",
+  "accessed_date": "2026-12-02",
+  "services_count": 0,
+  "services": [],
+  "route_details": {},
+  "no_services_message": true
+}
